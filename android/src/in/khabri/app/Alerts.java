@@ -15,6 +15,7 @@ import java.io.IOException;
 import java.nio.charset.StandardCharsets;
 import java.util.ArrayList;
 import java.util.Calendar;
+import java.util.Collections;
 import java.util.HashSet;
 import java.util.List;
 import java.util.Set;
@@ -26,6 +27,7 @@ import org.json.JSONObject;
 /** Looks for stocks that were not on the list before and shows one notification for each. */
 final class Alerts {
     private static final String DAY = "new2", NIGHT = "night";
+    private static final int SAMPLE = 2;
     private static final TimeZone INDIA = TimeZone.getTimeZone("Asia/Kolkata");
     // Minutes after midnight, India time, a little after each update is published.
     private static final int[] READY = {20, 555, 740, 980, 1160, 1280};
@@ -127,7 +129,17 @@ final class Alerts {
         post(c, 1, hi ? "खबरी की सूचनाएँ चालू हैं" : "Khabri alerts are on", t, t);
     }
 
-    private static void post(Context c, int id, String title, String line, String full) {
+    /** The pop-up with the same sound and vibration as a new stock. Asked for by a touch, so it sounds at night too. */
+    static void sample(Context c) {
+        boolean hi = hindi(c);
+        String t = hi ? "यह सिर्फ नमूना है। नए शेयर की सूचना ऐसे ही आएगी।" : "This is only a sample. A new stock will arrive like this.";
+        post(c, SAMPLE, hi ? "खबरी का नमूना" : "Khabri sample", t, t, false);
+        Popup.show(c, Collections.singleton(SAMPLE));
+    }
+
+    private static void post(Context c, int id, String title, String line, String full) { post(c, id, title, line, full, night()); }
+
+    private static void post(Context c, int id, String title, String line, String full, boolean quiet) {
         NotificationManager nm = c.getSystemService(NotificationManager.class);
         boolean hi = hindi(c);
         nm.deleteNotificationChannel("new"); // 1.3 and older: no vibration, and Android never lets an app change that later
@@ -136,7 +148,7 @@ final class Alerts {
         nm.createNotificationChannel(day);
         nm.createNotificationChannel(new NotificationChannel(NIGHT, hi ? "नए शेयर, रात में (बिना आवाज़)" : "New stocks at night (silent)", NotificationManager.IMPORTANCE_LOW));
         PendingIntent open = PendingIntent.getActivity(c, 0, openApp(c), PendingIntent.FLAG_IMMUTABLE | PendingIntent.FLAG_UPDATE_CURRENT);
-        nm.notify(id, new Notification.Builder(c, night() ? NIGHT : DAY)
+        nm.notify(id, new Notification.Builder(c, quiet ? NIGHT : DAY)
             .setSmallIcon(R.drawable.note).setColor(0xFF1240E0)
             .setContentTitle(title).setContentText(line)
             .setStyle(new Notification.BigTextStyle().bigText(full))

@@ -20,7 +20,6 @@ import android.webkit.WebView;
 import android.webkit.WebViewClient;
 import java.io.ByteArrayInputStream;
 import java.io.IOException;
-import java.util.Collections;
 import org.json.JSONException;
 
 public final class MainActivity extends Activity {
@@ -68,7 +67,7 @@ public final class MainActivity extends Activity {
     @Override protected void onActivityResult(int code, int result, Intent i) {
         if (code == 2) start();
         if (code == 3 && Popup.allowed(this)) {
-            Popup.show(this, Collections.emptySet());
+            Alerts.sample(this);
             if (web != null) load();
         }
     }
@@ -172,7 +171,7 @@ public final class MainActivity extends Activity {
             Uri u = r.getUrl();
             if (HOST.equals(u.getHost())) {
                 if (!"/popup".equals(u.getPath())) return false;
-                if (Popup.allowed(MainActivity.this)) Popup.show(MainActivity.this, Collections.emptySet()); else askPopup();
+                if (Popup.allowed(MainActivity.this)) Alerts.sample(MainActivity.this); else askPopup();
                 return true;
             }
             if (u.toString().startsWith(PUBLIC_PAGE)) load();
