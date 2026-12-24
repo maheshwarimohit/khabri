@@ -38,7 +38,7 @@ public final class MainActivity extends Activity {
     // A name that is never looked up: every request to it is answered by the app.
     private static final String HOST = "khabri.invalid", HOME = "https://" + HOST + "/index.html";
     private static final String PUBLIC_PAGE = "https://claude.ai/artifact/QAYcabFzdGCPN5hBJAqJf7";
-    private static final long OLD = 5 * 60_000;
+    private static final long OLD = 5 * 60_000, PAGE_WAIT = 3_000;
     static volatile boolean front;
     private static WeakReference<MainActivity> current = new WeakReference<>(null);
     private WebView web;
@@ -277,7 +277,7 @@ public final class MainActivity extends Activity {
             Uri u = r.getUrl();
             if (!HOST.equals(u.getHost())) return null;
             try {
-                if ("/index.html".equals(u.getPath())) return answer("text/html", dress(Feed.saved(MainActivity.this, Feed.PAGE)));
+                if ("/index.html".equals(u.getPath())) return answer("text/html", dress(Feed.newest(MainActivity.this, Feed.PAGE, PAGE_WAIT)));
                 if ("/data.json".equals(u.getPath())) {
                     byte[] b = Feed.newest(MainActivity.this, Feed.DATA);
                     // They are looking at the list now, so these need no alert later.

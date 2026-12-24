@@ -68,6 +68,16 @@ final class Feed {
         try { return download(c, name); } catch (IOException e) { return saved(c, name); }
     }
 
+    /** The newest copy if it arrives within the wait, else the saved one. A late download is still saved for next time. */
+    static byte[] newest(Context c, String name, long wait) throws IOException {
+        Thread t = new Thread(() -> {
+            try { download(c, name); } catch (IOException keepSaved) { }
+        });
+        t.start();
+        try { t.join(wait); } catch (InterruptedException useSaved) { Thread.currentThread().interrupt(); }
+        return saved(c, name);
+    }
+
     private static byte[] readAll(InputStream in) throws IOException {
         ByteArrayOutputStream o = new ByteArrayOutputStream();
         byte[] buf = new byte[8192];
