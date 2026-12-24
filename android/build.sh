@@ -4,7 +4,7 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 SIGN=$1; V=14-robolectric-10818077; JAR=lib/android-all-$V.jar
-mkdir -p lib; [ -f $JAR ] || curl -sfo $JAR https://repo1.maven.org/maven2/org/robolectric/android-all/$V/android-all-$V.jar
+mkdir -p lib; [ -f $JAR ] || curl -fsSo $JAR https://repo1.maven.org/maven2/org/robolectric/android-all/$V/android-all-$V.jar
 rm -rf out assets; mkdir -p out/gen out/classes assets
 cp ../index.html ../data.json assets/
 aapt package -f -m -J out/gen -M AndroidManifest.xml -S res -A assets -I $JAR -0 arsc -F out/raw.apk
