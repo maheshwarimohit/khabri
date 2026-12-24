@@ -91,8 +91,12 @@ final class Alerts {
         if (seen != null) now.addAll(seen);
         p.edit().putStringSet("seen", now).commit();
         if (!alert) return;
-        for (JSONObject s : fresh) show(c, s);
-        if (!night() && !MainActivity.front) Popup.show(c, fresh);
+        Set<Integer> notes = new HashSet<>();
+        for (JSONObject s : fresh) {
+            show(c, s);
+            notes.add(id(s));
+        }
+        if (!notes.isEmpty() && !night() && !MainActivity.front) Popup.show(c, notes);
     }
 
     static int id(JSONObject s) { return (s.optString("symbol") + "|" + s.optString("filed")).hashCode(); }

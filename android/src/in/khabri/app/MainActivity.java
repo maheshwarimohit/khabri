@@ -20,11 +20,8 @@ import android.webkit.WebView;
 import android.webkit.WebViewClient;
 import java.io.ByteArrayInputStream;
 import java.io.IOException;
-import java.nio.charset.StandardCharsets;
 import java.util.Collections;
-import org.json.JSONArray;
 import org.json.JSONException;
-import org.json.JSONObject;
 
 public final class MainActivity extends Activity {
     // A name that is never looked up: every request to it is answered by the app.
@@ -71,7 +68,7 @@ public final class MainActivity extends Activity {
     @Override protected void onActivityResult(int code, int result, Intent i) {
         if (code == 2) start();
         if (code == 3 && Popup.allowed(this)) {
-            sample();
+            Popup.show(this, Collections.emptySet());
             if (web != null) load();
         }
     }
@@ -96,24 +93,15 @@ public final class MainActivity extends Activity {
     private void askPopup() {
         boolean hi = Alerts.hindi(this);
         new AlertDialog.Builder(this)
-            .setTitle(hi ? "नए शेयर बड़े कार्ड में देखें?" : "Show new stocks in a pop-up?")
-            .setMessage(hi ? "नया शेयर जुड़ने पर स्क्रीन पर एक कार्ड आएगा, चाहे कोई और ऐप खुला हो। अगली स्क्रीन पर Khabri चुनें और अनुमति चालू करें।"
-                : "When a new stock is added, a card will appear on the screen, even while another app is open. On the next screen, choose Khabri and turn the permission on.")
+            .setTitle(hi ? "नया शेयर आने पर पॉप-अप देखें?" : "Show a pop-up for new stocks?")
+            .setMessage(hi ? "नया शेयर जुड़ने पर स्क्रीन पर खबरी का पॉप-अप आएगा, चाहे कोई और ऐप खुला हो। अगली स्क्रीन पर Khabri चुनें और अनुमति चालू करें।"
+                : "When a new stock is added, a Khabri pop-up will appear on the screen, even while another app is open. On the next screen, choose Khabri and turn the permission on.")
             .setPositiveButton(hi ? "चालू करें" : "Turn on", (d, i) -> {
                 try {
                     startActivityForResult(new Intent(Settings.ACTION_MANAGE_OVERLAY_PERMISSION, Uri.parse("package:" + getPackageName())), 3);
                 } catch (ActivityNotFoundException | SecurityException notOnThisPhone) { }
             })
             .setNegativeButton(hi ? "अभी नहीं" : "Not now", null).show();
-    }
-
-    /** Shows the newest stock on the saved list as a sample. */
-    private void sample() {
-        try {
-            JSONArray s = new JSONObject(new String(Feed.saved(this, Feed.DATA), StandardCharsets.UTF_8))
-                .getJSONArray("lists").getJSONObject(0).getJSONArray("stocks");
-            if (s.length() > 0) Popup.show(this, Collections.singletonList(s.getJSONObject(s.length() - 1)));
-        } catch (IOException | JSONException noSample) { }
     }
 
     @Override protected void onResume() {
@@ -184,7 +172,7 @@ public final class MainActivity extends Activity {
             Uri u = r.getUrl();
             if (HOST.equals(u.getHost())) {
                 if (!"/popup".equals(u.getPath())) return false;
-                if (Popup.allowed(MainActivity.this)) sample(); else askPopup();
+                if (Popup.allowed(MainActivity.this)) Popup.show(MainActivity.this, Collections.emptySet()); else askPopup();
                 return true;
             }
             if (u.toString().startsWith(PUBLIC_PAGE)) load();
