@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-24T20:50",
+ "checked": "2026-12-25T00:04",
  "prices": {
   "AEROFLEX": {
    "price": 531.1,
@@ -59,6 +59,11 @@
   "STLTECH": {
    "price": 577.2,
    "prev": 560.05,
+   "at": "2026-12-24T16:00"
+  },
+  "RAMKY": {
+   "price": 326.6,
+   "prev": 332.95,
    "at": "2026-12-24T16:00"
   }
  },
@@ -167,6 +172,14 @@
    ]
   },
   "VINATIORGA": {
+   "at": "2026-12-24",
+   "series": "EQ",
+   "limit": "20",
+   "tight": false,
+   "suspended": false,
+   "watch": []
+  },
+  "RAMKY": {
    "at": "2026-12-24",
    "series": "EQ",
    "limit": "20",
@@ -842,6 +855,63 @@
       "debt": "ok",
       "cost": "warn"
      }
+    },
+    {
+     "symbol": "RAMKY",
+     "name": "Ramky Infrastructure",
+     "news": "Signed a deal to build and run a textile park in Lucknow",
+     "filed": "2026-12-24T21:22",
+     "link": "https://nsearchives.nseindia.in/corporate/RAMKY_24122026212042_Intimation_Signed.pdf",
+     "prev_close": 326.6,
+     "listed_price": 326.6,
+     "listed_at": "2026-12-25T00:04",
+     "about": "Builds and runs industrial parks, water plants and other public works.",
+     "happened": "Its subsidiary signed an agreement with a company owned by the central and Uttar Pradesh governments. It will build a large textile park in Lucknow in 5 years and then run it for 45 years.",
+     "how_big": "The project is estimated at ₹1,947 crore. That is about 85% of what the whole company is worth on the stock market. The government side will give up to ₹500 crore of this as a grant.",
+     "catch": "The ₹1,947 crore is the cost of the project, not money the company will receive. It has to arrange whatever the grant does not cover, and earns it back slowly from the businesses that use the park.",
+     "watch": "How the company arranges the money, when work starts, and the first textile companies to sign up.",
+     "amount": "₹1,947 crore project",
+     "amount_note": "This is the cost to build it, about 85% of what the company is worth",
+     "strength": {
+      "amount_cr": 1947,
+      "years": 5,
+      "firm": "done",
+      "money": null,
+      "label": "medium",
+      "points": [
+       2,
+       2,
+       0
+      ],
+      "missing": [
+       "money"
+      ]
+     },
+     "strength_why": "The agreement is signed and very large for this company, but it does not say when the park will start earning.",
+     "hi": {
+      "news": "लखनऊ में टेक्सटाइल पार्क बनाने और चलाने का सौदा पक्का",
+      "amount": "₹1,947 करोड़ का प्रोजेक्ट",
+      "amount_note": "यह इसे बनाने का खर्च है, कंपनी की कुल कीमत का लगभग 85%",
+      "about": "इंडस्ट्रियल पार्क, पानी के प्लांट और दूसरे सरकारी काम बनाती और चलाती है।",
+      "happened": "इसकी सहायक कंपनी ने केंद्र और उत्तर प्रदेश सरकार की एक कंपनी के साथ समझौता किया है। यह लखनऊ में एक बड़ा टेक्सटाइल पार्क 5 साल में बनाएगी और फिर 45 साल तक चलाएगी।",
+      "how_big": "प्रोजेक्ट का अनुमानित खर्च ₹1,947 करोड़ है। यह शेयर बाज़ार में पूरी कंपनी की कीमत का लगभग 85% है। इसमें से ₹500 करोड़ तक सरकार की तरफ़ से मदद के रूप में मिलेंगे।",
+      "catch": "₹1,947 करोड़ प्रोजेक्ट का खर्च है, कंपनी को मिलने वाला पैसा नहीं। सरकारी मदद के बाद जो पैसा कम पड़ेगा, उसका इंतज़ाम कंपनी को करना है, और कमाई पार्क इस्तेमाल करने वाली कंपनियों से धीरे-धीरे होगी।",
+      "watch": "कंपनी पैसे का इंतज़ाम कैसे करती है, काम कब शुरू होता है, और कौन सी टेक्सटाइल कंपनियाँ सबसे पहले जुड़ती हैं।",
+      "strength_why": "समझौता हो चुका है और कंपनी के हिसाब से बहुत बड़ा है, पर यह नहीं बताया गया कि पार्क से कमाई कब शुरू होगी।"
+     },
+     "checks": {
+      "company_cr": 2260,
+      "traded_cr": 1.23,
+      "loans_cr": 1318,
+      "own_cr": 2293,
+      "loans_at": "2026-09-30",
+      "lender": false,
+      "price_times": 9.0,
+      "price_why": null,
+      "few": "warn",
+      "debt": "ok",
+      "cost": "ok"
+     }
     }
    ],
    "left_out": [
@@ -899,6 +969,11 @@
      "name": "TruAlt Bioenergy",
      "why": "The government approved up to ₹75 crore of help for its gas plants in principle, but it is paid in stages and only if targets are met. The share price had already risen a lot on 24 December.",
      "why_hi": "सरकार ने इसके गैस प्लांट के लिए ₹75 करोड़ तक की मदद को शुरुआती मंज़ूरी दी है, पर पैसा किस्तों में और लक्ष्य पूरे होने पर ही मिलेगा। शेयर का भाव 24 दिसंबर को पहले ही काफी बढ़ चुका था।"
+    },
+    {
+     "name": "Sterling and Wilson Renewable Energy",
+     "why": "It received the full ₹128 crore it was owed under an old claim, but this was already promised by March 2027 and is not new business.",
+     "why_hi": "इसे एक पुराने दावे के पूरे ₹128 करोड़ मिल गए, पर यह पैसा मार्च 2027 तक मिलना पहले से तय था और यह नया कारोबार नहीं है।"
     }
    ],
    "note_hi": "ये शेयर खबर आने के बाद जोड़े गए, इसलिए ज़्यादातर के भाव पहले ही बदल चुके थे।"
