@@ -21,17 +21,7 @@ final class Feed {
 
     /** Downloads a file and saves it. Throws, and keeps the saved copy, if it can't or the file looks wrong. */
     static byte[] download(Context c, String name) throws IOException {
-        HttpURLConnection h = (HttpURLConnection) new URL(base + name).openConnection();
-        h.setConnectTimeout(4000);
-        h.setReadTimeout(8000);
-        h.setUseCaches(false);
-        byte[] b;
-        try {
-            if (h.getResponseCode() != 200) throw new IOException("HTTP " + h.getResponseCode());
-            try (InputStream in = h.getInputStream()) { b = readAll(in); }
-        } finally {
-            h.disconnect();
-        }
+        byte[] b = get(name);
         String s = new String(b, StandardCharsets.UTF_8);
         if (name.equals(DATA)) {
             try {
@@ -48,6 +38,19 @@ final class Feed {
             if (!tmp.renameTo(new File(c.getFilesDir(), name))) throw new IOException("not saved");
         }
         return b;
+    }
+
+    static byte[] get(String name) throws IOException {
+        HttpURLConnection h = (HttpURLConnection) new URL(base + name).openConnection();
+        h.setConnectTimeout(4000);
+        h.setReadTimeout(8000);
+        h.setUseCaches(false);
+        try {
+            if (h.getResponseCode() != 200) throw new IOException("HTTP " + h.getResponseCode());
+            try (InputStream in = h.getInputStream()) { return readAll(in); }
+        } finally {
+            h.disconnect();
+        }
     }
 
     static byte[] saved(Context c, String name) throws IOException {

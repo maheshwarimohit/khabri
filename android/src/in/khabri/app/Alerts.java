@@ -27,7 +27,7 @@ import org.json.JSONObject;
 /** Looks for stocks that were not on the list before and shows one notification for each. */
 final class Alerts {
     private static final String DAY = "new2", NIGHT = "night";
-    private static final int SAMPLE = 2;
+    private static final int SAMPLE = 2, UPDATED = 3;
     private static final TimeZone INDIA = TimeZone.getTimeZone("Asia/Kolkata");
     // Minutes after midnight, India time, a little after each update is published.
     private static final int[] READY = {20, 555, 740, 980, 1160, 1280};
@@ -72,6 +72,7 @@ final class Alerts {
     static void check(Context c) throws IOException {
         byte[] b = Feed.download(c, Feed.DATA);
         try { Feed.download(c, Feed.PAGE); } catch (IOException keepSavedPage) { }
+        try { Updater.check(c); } catch (IOException nextTime) { }
         try { compare(c, b, true); } catch (JSONException e) { throw new IOException(e); }
     }
 
@@ -137,6 +138,14 @@ final class Alerts {
         Popup.show(c, Collections.singleton(SAMPLE));
     }
 
+    static void updated(Context c) {
+        boolean hi = hindi(c);
+        String t = hi ? "खोलने के लिए दबाएँ।" : "Tap to open it.";
+        post(c, UPDATED, hi ? "खबरी अपडेट हो गया है" : "Khabri has been updated", t, t, true);
+    }
+
+    static void clearUpdated(Context c) { c.getSystemService(NotificationManager.class).cancel(UPDATED); }
+
     private static void post(Context c, int id, String title, String line, String full) { post(c, id, title, line, full, night()); }
 
     private static void post(Context c, int id, String title, String line, String full, boolean quiet) {
@@ -146,7 +155,7 @@ final class Alerts {
         NotificationChannel day = new NotificationChannel(DAY, hi ? "नए शेयर" : "New stocks", NotificationManager.IMPORTANCE_HIGH);
         day.enableVibration(true);
         nm.createNotificationChannel(day);
-        nm.createNotificationChannel(new NotificationChannel(NIGHT, hi ? "नए शेयर, रात में (बिना आवाज़)" : "New stocks at night (silent)", NotificationManager.IMPORTANCE_LOW));
+        nm.createNotificationChannel(new NotificationChannel(NIGHT, hi ? "बिना आवाज़ की सूचनाएँ" : "Silent messages", NotificationManager.IMPORTANCE_LOW));
         PendingIntent open = PendingIntent.getActivity(c, 0, openApp(c), PendingIntent.FLAG_IMMUTABLE | PendingIntent.FLAG_UPDATE_CURRENT);
         nm.notify(id, new Notification.Builder(c, quiet ? NIGHT : DAY)
             .setSmallIcon(R.drawable.note).setColor(0xFF1240E0)
