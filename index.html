@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>Khabri</title>
-<meta name="claude:search" content="Khabri (खबरी), a daily watchlist of Indian (NSE) stocks picked from company filings. Each stock shows a headline and the amount in large type, then in plain words what the company does, what happened, how big it is, what to be careful about, what to look for next and the latest saved price, a news strength label (strong, medium or weak) with its reason, and warnings for few buyers and sellers, high debt or an expensive share. Step back through earlier lists. A switch at the top changes the whole page between English and Hindi (हिन्दी). Plain white page with black text and blue links. Also: stock news tracker, shortlist dashboard.">
+<meta name="claude:search" content="Khabri (खबरी), a daily watchlist of Indian (NSE) stocks picked from company filings. Each stock shows a headline and the amount in large type, then in plain words what the company does, what happened, how big it is, what to be careful about, what to look for next and the latest saved price, a news strength label (strong, medium or weak) with its reason, and warnings for few buyers and sellers, high debt or an expensive share, and NSE tags such as BE, ASM, ESM or a tight daily price limit. Step back through earlier lists. A switch at the top changes the whole page between English and Hindi (हिन्दी). Plain white page with black text and blue links. Also: stock news tracker, shortlist dashboard.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;500;600&family=Space+Grotesk:wght@600&display=swap">
 <style>
@@ -27,6 +27,7 @@ article:last-child{padding-bottom:0}
 .head{font-weight:600;font-size:18px;line-height:1.3}.amt{font:600 28px/1.15 "Space Grotesk",Inter,"Noto Sans Devanagari",sans-serif;color:var(--blue);margin:8px 0 4px}
 .mark{margin-top:16px}.tag{display:inline-block;font-weight:600;padding:3px 12px;border:1.5px solid var(--blue);border-radius:4px;color:var(--blue);margin-bottom:4px}.tag.strong{background:var(--blue);color:#fff}.tag.weak,.tag.unknown{border-color:#8b92a6;color:var(--soft)}
 .gap{font-weight:600;font-size:15px;color:var(--care)}
+.tagged{margin-top:16px;font-weight:600}.tagged+.warn{margin-top:6px}
 .warn{list-style:none;margin:14px 0 0;padding:0;display:grid;grid-template-columns:minmax(0,1fr);gap:10px}.warn li{padding-left:12px;border-left:3px solid var(--line);color:var(--soft);font-size:15px}.warn .bad{border-color:var(--care);color:var(--ink);font-size:16px}.warn .bad b{color:var(--care)}
 .name{display:flex;align-items:flex-start;gap:2px;margin-top:-11px}.name time{flex:none;padding-top:7px;font-size:14px;line-height:1.35;color:var(--soft);white-space:nowrap}.name h3{padding-top:11px}.copy{flex:none;display:inline-flex;align-items:center;justify-content:center;gap:5px;min-width:44px;height:44px;padding:0 8px;color:var(--blue);background:none;border:0;border-radius:4px;cursor:pointer}.copy.ok{color:var(--up)}
 .meta{grid-column:1/-1;max-width:none;display:flex;flex-wrap:wrap;align-items:center;gap:0 24px;font-size:15px;color:var(--soft)}
@@ -91,12 +92,29 @@ en:{title:'Khabri',refresh:'Refresh',newer:'A newer update should be ready.',lat
  loss:['Expensive share','The company lost money over the last year, so there is no profit behind the price.'],usual_loss:['Expensive share','Its usual business lost money over the last year. It shows a profit only because of other items, such as one-time gains or tax adjustments.'],
  names:{few:'few buyers and sellers',debt:'high debt',cost:'an expensive share'},fine:a=>`No warning for ${a}.`,or:' or ',
  miss:{few:'Buyers and sellers: figure not available.',debt:'Debt: figure not available.',cost:'Whether the share is expensive: figure not available.',no_year:'Whether the share is expensive: not available, because NSE does not have a full year of its results.',one_time:'Whether the share is expensive: cannot be judged, because its profit last year was unusual.',lender:'Debt: not checked, because lending borrowed money is its business.'},
+ tagged:d=>`NSE tags on ${d}`,notag:'NSE tags: not available.',
+ series:{EQ:['EQ','A normal share, with no special trading rule.'],
+  BE:['BE','You cannot buy and sell it on the same day. You must take delivery of what you buy, and already own what you sell.'],
+  BZ:['BZ','The company has not followed some exchange rules. You cannot buy and sell the share on the same day.'],
+  SM:['SM',"A small company on the exchange's separate small-company list. Its shares are usually sold only in fixed bundles."],
+  ST:['ST',"A small company on the exchange's separate small-company list. You cannot buy and sell the share on the same day."],
+  SZ:['SZ','A small company that has not followed some exchange rules. You cannot buy and sell the share on the same day.']},
+ mark:{asm_long:n=>[`ASM (long-term), stage ${n} of 4`,'NSE is watching this share closely because its price or trading was unusual. '+(n==4?'This is the strictest stage. ':'')+'You must pay the full amount upfront.'],
+  asm_short:n=>[`ASM (short-term), stage ${n} of 2`,'NSE is watching this share closely because its price or trading was unusual lately. You may have to pay more money upfront.'],
+  esm:n=>[`ESM, stage ${n} of 2`,'NSE is watching this smaller company closely because its price was unusual. You must pay the full amount upfront.'+(n==2?' It can be traded only in set sessions.':'')],
+  gsm:n=>[n?`GSM, stage ${n} of 4`:'GSM, early stage','NSE asks people to be extra careful with this share.'+(n?' Strict trading limits apply.':'')],
+  insolvency:n=>['Insolvency note'+(n?`, stage ${n}`:''),n?'The company is in insolvency (bankruptcy) proceedings, and strict trading limits apply.':'NSE marks this company because of insolvency (bankruptcy) proceedings, which can be old or current.'],
+  pledge:()=>['Pledged shares',"A large part of the company's shares has been promised to lenders as security for loans."],
+  other:()=>['Another NSE alert','NSE has another alert on this share. Your broker or the NSE website can tell you more.']},
+ limit:n=>[`${n}% daily limit`,`Its price can go up or down by at most ${n}% in a day. If it hits the limit, you may not be able to buy or sell.`],
+ halted:['Trading stopped','NSE has stopped trading in this share.'],
  how:'How we decide news strength and warnings',
  rules:[['News strength','Every news gets up to 2 points for each of three things. Is the amount large next to what the whole company is worth (5% or more gets 1 point, 20% or more gets 2; for a long deal we count only three years of it)? Is the deal final? Does the money start within a year?'],
   ['Strong, Medium or Weak','Strong needs at least 5 of the 6 points and a large amount. Medium needs at least 3 points, or 4 if the amount is small or not given. Anything less is Weak. If a company shares an order and does not say how much is its own, it loses a point for size, unless even a 10% share would be large enough. "Details missing" means the company has not told us something, not that the news is bad. For company results, we look at how much profit and sales grew instead of an amount.'],
   ['Few buyers and sellers','Less than ₹2 crore of its shares were traded on NSE on a usual day in the 20 trading days before the news.'],
   ['High debt',"The company's loans are as large as, or larger than, the owners' own money in it, in its latest half-year accounts."],
   ['Expensive share','The price is 50 times the yearly profit per share or more, or the company is losing money. We use the price before the news.'],
+  ['NSE tags','These come from the lists NSE puts out after each trading day. We look them up again at every update. A daily limit is shown only when it is 10% or less.'],
   ['When a figure is missing','We say so. We never guess.']],
  copy:n=>`Copy the name ${n}`,copied:n=>`Copied: ${n}`,nocopy:'Could not copy. Press and hold the name to copy it.',prev:'Earlier list',nxt:'Later list',pick:'List date'},
 hi:{title:'खबरी',refresh:'ताज़ा करें',newer:'नई जानकारी आ चुकी होगी।',latest:'नई सूची देखें',earlier:'पुरानी सूचियाँ',date:'तारीख',stock:'शेयर',news:'खबर',left:'जो खबरें देखीं, पर सूची में नहीं जोड़ीं',
@@ -116,12 +134,29 @@ hi:{title:'खबरी',refresh:'ताज़ा करें',newer:'नई �
  loss:['शेयर महँगा','पिछले एक साल में कंपनी को घाटा हुआ है, यानी इस भाव के पीछे कोई मुनाफ़ा नहीं है।'],usual_loss:['शेयर महँगा','पिछले एक साल में इसके रोज़ के कारोबार में घाटा हुआ है। मुनाफ़ा सिर्फ दूसरी वजहों से दिख रहा है, जैसे एक बार की कमाई या टैक्स का हिसाब।'],
  names:{few:'कम खरीदने-बेचने वाले',debt:'ज़्यादा कर्ज़',cost:'महँगा शेयर'},fine:a=>`इनकी कोई चेतावनी नहीं: ${a}।`,or:', ',
  miss:{few:'खरीदने-बेचने वाले कितने हैं: आँकड़ा उपलब्ध नहीं।',debt:'कर्ज़: आँकड़ा उपलब्ध नहीं।',cost:'शेयर महँगा है या नहीं: आँकड़ा उपलब्ध नहीं।',no_year:'शेयर महँगा है या नहीं: पता नहीं, क्योंकि NSE पर इसके पूरे एक साल के नतीजे नहीं हैं।',one_time:'शेयर महँगा है या नहीं: कह नहीं सकते, क्योंकि पिछले साल का मुनाफ़ा आम सालों जैसा नहीं था।',lender:'कर्ज़: नहीं जाँचा, क्योंकि उधार लेकर कर्ज़ देना ही इसका कारोबार है।'},
+ tagged:d=>`NSE के टैग (${d})`,notag:'NSE के टैग: उपलब्ध नहीं।',
+ series:{EQ:['EQ','आम शेयर, खरीदने-बेचने का कोई खास नियम नहीं।'],
+  BE:['BE','इसे एक ही दिन में खरीदकर बेच नहीं सकते। जो खरीदें, उसे अपने खाते में लेना होता है, और वही बेच सकते हैं जो पहले से आपके पास हो।'],
+  BZ:['BZ','कंपनी ने शेयर बाज़ार के कुछ नियम नहीं माने हैं। इसे एक ही दिन में खरीदकर बेच नहीं सकते।'],
+  SM:['SM','छोटी कंपनी, जो शेयर बाज़ार की छोटी कंपनियों वाली अलग सूची में है। इसके शेयर आम तौर पर तय संख्या के बंडल में ही बिकते हैं।'],
+  ST:['ST','छोटी कंपनी, जो शेयर बाज़ार की छोटी कंपनियों वाली अलग सूची में है। इसे एक ही दिन में खरीदकर बेच नहीं सकते।'],
+  SZ:['SZ','छोटी कंपनी, जिसने शेयर बाज़ार के कुछ नियम नहीं माने हैं। इसे एक ही दिन में खरीदकर बेच नहीं सकते।']},
+ mark:{asm_long:n=>[`ASM (लंबे समय की), 4 में से चरण ${n}`,'भाव या खरीद-बिक्री में असामान्य हलचल की वजह से NSE इस शेयर पर खास नज़र रख रहा है। '+(n==4?'यह सबसे सख्त चरण है। ':'')+'पूरा पैसा पहले देना होता है।'],
+  asm_short:n=>[`ASM (कम समय की), 2 में से चरण ${n}`,'हाल में भाव या खरीद-बिक्री में असामान्य हलचल की वजह से NSE इस शेयर पर खास नज़र रख रहा है। पहले ज़्यादा पैसा देना पड़ सकता है।'],
+  esm:n=>[`ESM, 2 में से चरण ${n}`,'भाव में असामान्य हलचल की वजह से NSE इस छोटी कंपनी पर खास नज़र रख रहा है। पूरा पैसा पहले देना होता है।'+(n==2?' इसकी खरीद-बिक्री सिर्फ तय समय पर होती है।':'')],
+  gsm:n=>[n?`GSM, 4 में से चरण ${n}`:'GSM, शुरुआती चरण','NSE इस शेयर में ज़्यादा सावधानी रखने को कहता है।'+(n?' खरीद-बिक्री पर सख्त नियम लागू हैं।':'')],
+  insolvency:n=>['दिवालिया मामले का निशान'+(n?`, चरण ${n}`:''),n?'कंपनी पर दिवालिया होने की कार्रवाई चल रही है, और खरीद-बिक्री पर सख्त नियम लागू हैं।':'NSE ने यह निशान दिवालिया होने की कार्रवाई की वजह से लगाया है। यह कार्रवाई पुरानी भी हो सकती है और अभी की भी।'],
+  pledge:()=>['गिरवी रखे शेयर','कंपनी के शेयरों का बड़ा हिस्सा कर्ज़ के बदले गिरवी रखा है।'],
+  other:()=>['NSE की एक और चेतावनी','NSE ने इस शेयर पर एक और चेतावनी लगाई है। ज़्यादा जानकारी आपका ब्रोकर या NSE की वेबसाइट दे सकती है।']},
+ limit:n=>[`रोज़ की सीमा ${n}%`,`इसका भाव एक दिन में ${n}% से ज़्यादा बढ़ या गिर नहीं सकता। सीमा पर पहुँचने पर हो सकता है कि आप खरीद या बेच न पाएँ।`],
+ halted:['खरीद-बिक्री बंद','NSE ने इस शेयर की खरीद-बिक्री रोक दी है।'],
  how:'खबर की ताकत और चेतावनी हम कैसे तय करते हैं',
  rules:[['खबर की ताकत','हर खबर को तीन बातों पर 2-2 अंक तक मिलते हैं। क्या रकम पूरी कंपनी की कीमत के हिसाब से बड़ी है (5% या ज़्यादा पर 1 अंक, 20% या ज़्यादा पर 2; लंबे सौदे के सिर्फ तीन साल गिनते हैं)? क्या सौदा पक्का है? क्या पैसा एक साल के अंदर आने लगेगा?'],
   ['मज़बूत, मध्यम या कमज़ोर','मज़बूत के लिए 6 में से कम से कम 5 अंक और बड़ी रकम चाहिए। मध्यम के लिए कम से कम 3 अंक चाहिए, और रकम छोटी हो या न बताई गई हो तो 4। इससे कम हो तो कमज़ोर। अगर ऑर्डर में साझेदार हो और कंपनी अपना हिस्सा न बताए, तो रकम का 1 अंक कटता है, पर तब नहीं जब सिर्फ 10% हिस्सा भी काफी बड़ा हो। "जानकारी अधूरी" का मतलब है कि कंपनी ने कोई बात नहीं बताई, यह नहीं कि खबर बुरी है। कंपनी के नतीजों में रकम की जगह यह देखते हैं कि मुनाफ़ा और बिक्री कितनी बढ़ी।'],
   ['खरीदने-बेचने वाले कम','खबर से पहले के 20 कारोबारी दिनों में, आम दिन में NSE पर इसके ₹2 करोड़ से कम के शेयर खरीदे-बेचे गए।'],
   ['कर्ज़ ज़्यादा','कंपनी के पिछले छमाही हिसाब में उसका कर्ज़ मालिकों के अपने पैसे के बराबर या उससे ज़्यादा है।'],
   ['शेयर महँगा','भाव एक शेयर पर होने वाले सालाना मुनाफ़े का 50 गुना या ज़्यादा है, या कंपनी घाटे में है। हम खबर से पहले का भाव लेते हैं।'],
+  ['NSE के टैग','ये NSE की उन सूचियों से आते हैं जो हर कारोबारी दिन के बाद निकलती हैं। हम इन्हें हर अपडेट पर दोबारा देखते हैं। रोज़ की सीमा तभी दिखाते हैं जब वह 10% या कम हो।'],
   ['जब कोई आँकड़ा न मिले','हम साफ़ बता देते हैं। अंदाज़ा कभी नहीं लगाते।']],
  copy:n=>`${n} नाम कॉपी करें`,copied:n=>`कॉपी हो गया: ${n}`,nocopy:'कॉपी नहीं हुआ। नाम को दबाकर रखें और कॉपी करें।',prev:'पिछली सूची',nxt:'अगली सूची',pick:'सूची की तारीख'}};
 const PAGE='https://claude.ai/artifact/QAYcabFzdGCPN5hBJAqJf7';
@@ -150,6 +185,18 @@ function warns(s){
  return '<ul class="warn">'+bad.map(([a,b])=>`<li class="bad"><b>${e(a)}</b><br>${e(b)}</li>`).join('')+miss.map(m=>`<li>${e(m)}</li>`).join('')
   +(fine.length?`<li>${e(t.fine(fine.length>1?fine.slice(0,-1).join(', ')+t.or+fine.at(-1):fine[0]))}</li>`:'')+'</ul>';
 }
+// Exchange tags, the same for every list a share is on, because they describe it now and not on the day of the news.
+function marks(s){
+ if(!D.tags)return '';
+ const m=D.tags[s.symbol];if(!m||!t.series[m.series])return `<p class="tagged">${e(t.notag)}</p>`;
+ const A=[];
+ if(m.suspended)A.push(t.halted);
+ if(m.series!='EQ')A.push(t.series[m.series]);
+ for(const w of m.watch)A.push((t.mark[w.tag]||t.mark.other)(w.stage));
+ if(m.tight)A.push(t.limit(m.limit));
+ const plain=!A.length;if(m.series=='EQ')A.unshift(plain?t.series.EQ:['EQ','']);
+ return `<p class="tagged">${e(t.tagged(dt(m.at)))}</p><ul class="warn">`+A.map(([a,b])=>`<li${b&&!plain?' class="bad"':''}><b>${e(a)}</b>${b?`<br>${e(b)}`:''}</li>`).join('')+'</ul>';
+}
 function show(){
  const L=D.lists[at],S=[...L.stocks].sort((a,b)=>b.listed_at.localeCompare(a.listed_at));
  $('day').value=at;$('prev').disabled=at>=D.lists.length-1;$('next').disabled=at<=0;
@@ -158,7 +205,7 @@ function show(){
  $('when').textContent=[t.intro,lang=='hi'&&L.note_hi||L.note,D.checked?t.checked(when(D.checked,t.at)):'',last?t.priced(when(last,t.at)):''].filter(Boolean).join(' ');
  $('stocks').hidden=!S.length;
  $('stocks').innerHTML=S.map(s=>{const p=px(s),m=p&&p.prev?(p.price/p.prev-1)*100:null,c=m==null?'':cls(m);return `<article><div><div class="name"><h3>${e(s.name)}</h3><button class="copy" data-n="${e(s.name)}" aria-label="${e(t.copy(s.name))}"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="1.5"/><path d="M4.5 13H3V3h10v1.5"/></svg></button><time datetime="${e(s.filed)}+05:30" aria-label="${e(t.filed(when(s.filed)))}">${dt(s.filed)}<br>${tm(s.filed)}</time></div><p class="about">${e(tr(s,'about'))}</p><p class="lab">${t.price}</p><p class="price num">${p?rs(p.price):t.noprice}</p>${c?`<p class="${c}">${t[c=='flat'?'same':c](...(c=='flat'?[]:[Math.abs(m).toFixed(1)]),dt(p.at))}</p>`:''}<a class="go" href="https://www.nseindia.com/get-quotes/equity?symbol=${encodeURIComponent(s.symbol)}" target="_blank" rel="noopener">${t.live}</a></div>
-<div class="lead"><p class="head">${e(tr(s,'news'))}</p><p class="amt">${e(tr(s,'amount'))}</p><p>${e(tr(s,'amount_note'))}</p>${force(s)}${warns(s)}</div>
+<div class="lead"><p class="head">${e(tr(s,'news'))}</p><p class="amt">${e(tr(s,'amount'))}</p><p>${e(tr(s,'amount_note'))}</p>${force(s)}${warns(s)}${marks(s)}</div>
 <dl><div><dt>${t.happened}</dt><dd>${e(tr(s,'happened'))}</dd></div><div><dt>${t.big}</dt><dd>${e(tr(s,'how_big'))}</dd></div></dl>
 <dl><div><dt>${t.care}</dt><dd>${e(tr(s,'catch'))}</dd></div><div><dt>${t.next}</dt><dd>${e(tr(s,'watch'))}</dd></div></dl>
 <p class="meta"><a class="go" href="${url(s.link)}" target="_blank" rel="noopener">${t.read}</a><span>${t.filed(when(s.filed))}</span><span>${t.added(when(s.listed_at))}${s.listed_at==D.checked?' <b class="new">'+t.isnew+'</b>':''}</span></p></article>`}).join('');

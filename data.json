@@ -62,6 +62,119 @@
    "at": "2026-12-24T16:00"
   }
  },
+ "tags": {
+  "AEROFLEX": {
+   "at": "2026-12-24",
+   "series": "EQ",
+   "limit": "20",
+   "tight": false,
+   "suspended": false,
+   "watch": []
+  },
+  "BONDADA": {
+   "at": "2026-12-24",
+   "series": "EQ",
+   "limit": "20",
+   "tight": false,
+   "suspended": false,
+   "watch": []
+  },
+  "INTEGRIS": {
+   "at": "2026-12-24",
+   "series": "EQ",
+   "limit": "20",
+   "tight": false,
+   "suspended": false,
+   "watch": []
+  },
+  "JUBLINGREA": {
+   "at": "2026-12-24",
+   "series": "EQ",
+   "limit": "20",
+   "tight": false,
+   "suspended": false,
+   "watch": []
+  },
+  "KAYNES": {
+   "at": "2026-12-24",
+   "series": "EQ",
+   "limit": "No Band",
+   "tight": false,
+   "suspended": false,
+   "watch": []
+  },
+  "MUKANDLTD": {
+   "at": "2026-12-24",
+   "series": "EQ",
+   "limit": "20",
+   "tight": false,
+   "suspended": false,
+   "watch": []
+  },
+  "PACEDIGITK": {
+   "at": "2026-12-24",
+   "series": "EQ",
+   "limit": "20",
+   "tight": false,
+   "suspended": false,
+   "watch": []
+  },
+  "PANACEABIO": {
+   "at": "2026-12-24",
+   "series": "EQ",
+   "limit": "20",
+   "tight": false,
+   "suspended": false,
+   "watch": []
+  },
+  "PANACHE": {
+   "at": "2026-12-24",
+   "series": "BE",
+   "limit": "5",
+   "tight": true,
+   "suspended": false,
+   "watch": [
+    {
+     "tag": "esm",
+     "stage": 1
+    }
+   ]
+  },
+  "STLTECH": {
+   "at": "2026-12-24",
+   "series": "BE",
+   "limit": "5",
+   "tight": true,
+   "suspended": false,
+   "watch": [
+    {
+     "tag": "asm_long",
+     "stage": 4
+    }
+   ]
+  },
+  "SWANDEF": {
+   "at": "2026-12-24",
+   "series": "BE",
+   "limit": "5",
+   "tight": true,
+   "suspended": false,
+   "watch": [
+    {
+     "tag": "insolvency",
+     "stage": 0
+    }
+   ]
+  },
+  "VINATIORGA": {
+   "at": "2026-12-24",
+   "series": "EQ",
+   "limit": "20",
+   "tight": false,
+   "suspended": false,
+   "watch": []
+  }
+ },
  "lists": [
   {
    "date": "2026-12-24",
