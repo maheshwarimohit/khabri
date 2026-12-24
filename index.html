@@ -27,7 +27,8 @@ article:last-child{padding-bottom:0}
 .head{font-weight:600;font-size:18px;line-height:1.3}.amt{font:600 28px/1.15 "Space Grotesk",Inter,"Noto Sans Devanagari",sans-serif;color:var(--blue);margin:8px 0 4px}
 .mark{margin-top:16px}.tag{display:inline-block;font-weight:600;padding:3px 12px;border:1.5px solid var(--blue);border-radius:4px;color:var(--blue);margin-bottom:4px}.tag.strong{background:var(--blue);color:#fff}.tag.weak,.tag.unknown{border-color:#8b92a6;color:var(--soft)}
 .gap{font-weight:600;font-size:15px;color:var(--care)}
-.tagged{margin-top:16px;font-weight:600}.tagged+.warn{margin-top:6px}
+.badges{display:flex;flex-wrap:wrap;align-items:center;gap:6px;min-height:44px;margin:0;padding:4px 0;border:0;background:none;color:var(--soft);font:600 15px/1.4 Inter,"Noto Sans Devanagari",sans-serif;text-align:left;border-radius:4px}button.badges{cursor:pointer}.badges span{border:1.5px solid #8b92a6;border-radius:4px;padding:2px 9px}.badges.bad{color:var(--care)}.badges.bad span{border-color:var(--care)}
+.tagged{scroll-margin-top:16px;outline-offset:4px;margin-top:16px;font-weight:600}.tagged+.warn{margin-top:6px}
 .warn{list-style:none;margin:14px 0 0;padding:0;display:grid;grid-template-columns:minmax(0,1fr);gap:10px}.warn li{padding-left:12px;border-left:3px solid var(--line);color:var(--soft);font-size:15px}.warn .bad{border-color:var(--care);color:var(--ink);font-size:16px}.warn .bad b{color:var(--care)}
 .name{display:flex;align-items:flex-start;gap:2px;margin-top:-11px}.name time{flex:none;padding-top:7px;font-size:14px;line-height:1.35;color:var(--soft);white-space:nowrap}.name h3{padding-top:11px}.copy{flex:none;display:inline-flex;align-items:center;justify-content:center;gap:5px;min-width:44px;height:44px;padding:0 8px;color:var(--blue);background:none;border:0;border-radius:4px;cursor:pointer}.copy.ok{color:var(--up)}
 .meta{grid-column:1/-1;max-width:none;display:flex;flex-wrap:wrap;align-items:center;gap:0 24px;font-size:15px;color:var(--soft)}
@@ -92,7 +93,8 @@ en:{title:'Khabri',refresh:'Refresh',newer:'A newer update should be ready.',lat
  loss:['Expensive share','The company lost money over the last year, so there is no profit behind the price.'],usual_loss:['Expensive share','Its usual business lost money over the last year. It shows a profit only because of other items, such as one-time gains or tax adjustments.'],
  names:{few:'few buyers and sellers',debt:'high debt',cost:'an expensive share'},fine:a=>`No warning for ${a}.`,or:' or ',
  miss:{few:'Buyers and sellers: figure not available.',debt:'Debt: figure not available.',cost:'Whether the share is expensive: figure not available.',no_year:'Whether the share is expensive: not available, because NSE does not have a full year of its results.',one_time:'Whether the share is expensive: cannot be judged, because its profit last year was unusual.',lender:'Debt: not checked, because lending borrowed money is its business.'},
- tagged:d=>`NSE tags on ${d}`,notag:'NSE tags: not available.',
+ tagged:d=>`NSE tags on ${d}`,tosee:a=>`NSE tags: ${a}. See what they mean`,
+ badge:{asm_long:n=>'ASM '+n,asm_short:n=>'Short-term ASM '+n,esm:n=>'ESM '+n,gsm:n=>'GSM '+n,insolvency:()=>'Insolvency note',pledge:()=>'Pledged shares',other:()=>'NSE alert',limit:n=>n+'% limit'},notag:'NSE tags: not available.',
  series:{EQ:['EQ','A normal share, with no special trading rule.'],
   BE:['BE','You cannot buy and sell it on the same day. You must take delivery of what you buy, and already own what you sell.'],
   BZ:['BZ','The company has not followed some exchange rules. You cannot buy and sell the share on the same day.'],
@@ -134,7 +136,8 @@ hi:{title:'खबरी',refresh:'ताज़ा करें',newer:'नई �
  loss:['शेयर महँगा','पिछले एक साल में कंपनी को घाटा हुआ है, यानी इस भाव के पीछे कोई मुनाफ़ा नहीं है।'],usual_loss:['शेयर महँगा','पिछले एक साल में इसके रोज़ के कारोबार में घाटा हुआ है। मुनाफ़ा सिर्फ दूसरी वजहों से दिख रहा है, जैसे एक बार की कमाई या टैक्स का हिसाब।'],
  names:{few:'कम खरीदने-बेचने वाले',debt:'ज़्यादा कर्ज़',cost:'महँगा शेयर'},fine:a=>`इनकी कोई चेतावनी नहीं: ${a}।`,or:', ',
  miss:{few:'खरीदने-बेचने वाले कितने हैं: आँकड़ा उपलब्ध नहीं।',debt:'कर्ज़: आँकड़ा उपलब्ध नहीं।',cost:'शेयर महँगा है या नहीं: आँकड़ा उपलब्ध नहीं।',no_year:'शेयर महँगा है या नहीं: पता नहीं, क्योंकि NSE पर इसके पूरे एक साल के नतीजे नहीं हैं।',one_time:'शेयर महँगा है या नहीं: कह नहीं सकते, क्योंकि पिछले साल का मुनाफ़ा आम सालों जैसा नहीं था।',lender:'कर्ज़: नहीं जाँचा, क्योंकि उधार लेकर कर्ज़ देना ही इसका कारोबार है।'},
- tagged:d=>`NSE के टैग (${d})`,notag:'NSE के टैग: उपलब्ध नहीं।',
+ tagged:d=>`NSE के टैग (${d})`,tosee:a=>`NSE के टैग: ${a}। इनका मतलब देखें`,
+ badge:{asm_long:n=>'ASM '+n,asm_short:n=>'कम समय की ASM '+n,esm:n=>'ESM '+n,gsm:n=>'GSM '+n,insolvency:()=>'दिवालिया निशान',pledge:()=>'गिरवी शेयर',other:()=>'NSE की चेतावनी',limit:n=>n+'% सीमा'},notag:'NSE के टैग: उपलब्ध नहीं।',
  series:{EQ:['EQ','आम शेयर, खरीदने-बेचने का कोई खास नियम नहीं।'],
   BE:['BE','इसे एक ही दिन में खरीदकर बेच नहीं सकते। जो खरीदें, उसे अपने खाते में लेना होता है, और वही बेच सकते हैं जो पहले से आपके पास हो।'],
   BZ:['BZ','कंपनी ने शेयर बाज़ार के कुछ नियम नहीं माने हैं। इसे एक ही दिन में खरीदकर बेच नहीं सकते।'],
@@ -186,16 +189,29 @@ function warns(s){
   +(fine.length?`<li>${e(t.fine(fine.length>1?fine.slice(0,-1).join(', ')+t.or+fine.at(-1):fine[0]))}</li>`:'')+'</ul>';
 }
 // Exchange tags, the same for every list a share is on, because they describe it now and not on the day of the news.
+const known=s=>{const m=D.tags?.[s.symbol];return m&&t.series[m.series]?m:null};
+// Each tag as [short badge, name, meaning]. A normal share has only EQ.
+function tagsOf(m){
+ const A=[],put=(b,[n,x])=>A.push([b,n,x]);
+ if(m.suspended)put(t.halted[0],t.halted);
+ if(m.series!='EQ')put(m.series,t.series[m.series]);
+ for(const w of m.watch){const k=t.mark[w.tag]?w.tag:'other';put(t.badge[k](w.stage),t.mark[k](w.stage))}
+ if(m.tight)put(t.badge.limit(m.limit),t.limit(m.limit));
+ if(!A.length)put('EQ',t.series.EQ);
+ return A;
+}
+const plain=A=>A.length==1&&A[0][0]=='EQ';
+function badges(s){
+ if(!D.tags)return '';
+ const m=known(s);if(!m)return `<p class="badges"><small>${e(t.notag)}</small></p>`;
+ const A=tagsOf(m),names=[...new Set([...(m.series=='EQ'?['EQ']:[]),...A.map(a=>a[0])])];
+ return `<button class="badges${plain(A)?'':' bad'}" aria-label="${e(t.tosee(names.join(', ')))}">${names.map(b=>`<span>${e(b)}</span>`).join('')}</button>`;
+}
 function marks(s){
  if(!D.tags)return '';
- const m=D.tags[s.symbol];if(!m||!t.series[m.series])return `<p class="tagged">${e(t.notag)}</p>`;
- const A=[];
- if(m.suspended)A.push(t.halted);
- if(m.series!='EQ')A.push(t.series[m.series]);
- for(const w of m.watch)A.push((t.mark[w.tag]||t.mark.other)(w.stage));
- if(m.tight)A.push(t.limit(m.limit));
- const plain=!A.length;if(m.series=='EQ')A.unshift(plain?t.series.EQ:['EQ','']);
- return `<p class="tagged">${e(t.tagged(dt(m.at)))}</p><ul class="warn">`+A.map(([a,b])=>`<li${b&&!plain?' class="bad"':''}><b>${e(a)}</b>${b?`<br>${e(b)}`:''}</li>`).join('')+'</ul>';
+ const m=known(s);if(!m)return `<p class="tagged">${e(t.notag)}</p>`;
+ const A=tagsOf(m);
+ return `<p class="tagged" tabindex="-1">${e(t.tagged(dt(m.at)))}</p><ul class="warn">`+A.map(([,a,b])=>`<li${plain(A)?'':' class="bad"'}><b>${e(a)}</b><br>${e(b)}</li>`).join('')+'</ul>';
 }
 function show(){
  const L=D.lists[at],S=[...L.stocks].sort((a,b)=>b.listed_at.localeCompare(a.listed_at));
@@ -204,7 +220,7 @@ function show(){
  const last=S.map(s=>px(s)?.at).filter(Boolean).sort().pop();
  $('when').textContent=[t.intro,lang=='hi'&&L.note_hi||L.note,D.checked?t.checked(when(D.checked,t.at)):'',last?t.priced(when(last,t.at)):''].filter(Boolean).join(' ');
  $('stocks').hidden=!S.length;
- $('stocks').innerHTML=S.map(s=>{const p=px(s),m=p&&p.prev?(p.price/p.prev-1)*100:null,c=m==null?'':cls(m);return `<article><div><div class="name"><h3>${e(s.name)}</h3><button class="copy" data-n="${e(s.name)}" aria-label="${e(t.copy(s.name))}"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="1.5"/><path d="M4.5 13H3V3h10v1.5"/></svg></button><time datetime="${e(s.filed)}+05:30" aria-label="${e(t.filed(when(s.filed)))}">${dt(s.filed)}<br>${tm(s.filed)}</time></div><p class="about">${e(tr(s,'about'))}</p><p class="lab">${t.price}</p><p class="price num">${p?rs(p.price):t.noprice}</p>${c?`<p class="${c}">${t[c=='flat'?'same':c](...(c=='flat'?[]:[Math.abs(m).toFixed(1)]),dt(p.at))}</p>`:''}<a class="go" href="https://www.nseindia.com/get-quotes/equity?symbol=${encodeURIComponent(s.symbol)}" target="_blank" rel="noopener">${t.live}</a></div>
+ $('stocks').innerHTML=S.map(s=>{const p=px(s),m=p&&p.prev?(p.price/p.prev-1)*100:null,c=m==null?'':cls(m);return `<article><div><div class="name"><h3>${e(s.name)}</h3><button class="copy" data-n="${e(s.name)}" aria-label="${e(t.copy(s.name))}"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="1.5"/><path d="M4.5 13H3V3h10v1.5"/></svg></button><time datetime="${e(s.filed)}+05:30" aria-label="${e(t.filed(when(s.filed)))}">${dt(s.filed)}<br>${tm(s.filed)}</time></div>${badges(s)}<p class="about">${e(tr(s,'about'))}</p><p class="lab">${t.price}</p><p class="price num">${p?rs(p.price):t.noprice}</p>${c?`<p class="${c}">${t[c=='flat'?'same':c](...(c=='flat'?[]:[Math.abs(m).toFixed(1)]),dt(p.at))}</p>`:''}<a class="go" href="https://www.nseindia.com/get-quotes/equity?symbol=${encodeURIComponent(s.symbol)}" target="_blank" rel="noopener">${t.live}</a></div>
 <div class="lead"><p class="head">${e(tr(s,'news'))}</p><p class="amt">${e(tr(s,'amount'))}</p><p>${e(tr(s,'amount_note'))}</p>${force(s)}${warns(s)}${marks(s)}</div>
 <dl><div><dt>${t.happened}</dt><dd>${e(tr(s,'happened'))}</dd></div><div><dt>${t.big}</dt><dd>${e(tr(s,'how_big'))}</dd></div></dl>
 <dl><div><dt>${t.care}</dt><dd>${e(tr(s,'catch'))}</dd></div><div><dt>${t.next}</dt><dd>${e(tr(s,'watch'))}</dd></div></dl>
@@ -249,6 +265,8 @@ $('day').onchange=ev=>go(+ev.target.value);$('prev').onclick=()=>go(at+1);$('nex
 $('old').onclick=ev=>{const b=ev.target.closest('.day');if(b){go(+b.dataset.i);scrollTo(0,0)}};
 let off;
 $('stocks').onclick=async ev=>{
+ const g=ev.target.closest('button.badges');
+ if(g){const x=g.closest('article').querySelector('.tagged');x.scrollIntoView({block:'start'});x.focus({preventScroll:true});return}
  const b=ev.target.closest('.copy');if(!b)return;
  let ok=false;
  try{await navigator.clipboard.writeText(b.dataset.n);ok=true}catch{
