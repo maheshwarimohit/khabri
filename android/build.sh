@@ -12,7 +12,7 @@ fi
 D8=lib/r8-8.13.25.jar
 [ -f $D8 ] || curl -fsSo $D8 https://dl.google.com/dl/android/maven2/com/android/tools/r8/8.13.25/r8-8.13.25.jar
 rm -rf out assets; mkdir -p out/gen out/classes assets
-cp ../index.html ../data.json assets/
+cp ../index.html ../data.json dress.html assets/
 aapt package -f -m -J out/gen -M AndroidManifest.xml -S res -A assets -I $JAR -0 arsc -F out/raw.apk
 javac -nowarn --release 8 -cp $JAR -d out/classes $(find src out/gen -name '*.java')
 java -cp $D8 com.android.tools.r8.D8 --release --min-api 26 --lib $JAR --output out $(find out/classes -name '*.class')

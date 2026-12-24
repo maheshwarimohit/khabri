@@ -1,0 +1,69 @@
+<style>
+header{background:linear-gradient(#2f63ff,#0b2fb8);color:#fff;border:0;padding-top:14px;padding-bottom:20px}
+header h1{font-size:0;line-height:1.3}header h1::after{content:'खबरी';font:700 40px/1.3 sans-serif}
+header nav button,header nav select,header #again{border-color:#fff}header nav button:disabled{opacity:.55}
+header :focus-visible{outline-color:#fff}#stale{background:#0b0d14}
+#menu-open{width:52px;height:52px;margin-right:-10px;padding:0;border:0;border-radius:12px;background:none;color:#fff;cursor:pointer;display:grid;place-items:center}
+#menu-open:active{background:#ffffff33}
+#shade{position:fixed;inset:0;z-index:9;background:#060a1c99;opacity:0;visibility:hidden;transition:opacity .2s,visibility .2s}
+#menu{position:fixed;inset:0 0 0 auto;z-index:10;width:min(330px,86vw);background:#fff;color:#0b0d14;overflow-y:auto;overscroll-behavior:contain;transform:translateX(100%);visibility:hidden;transition:transform .24s ease-out,visibility .24s;border-radius:20px 0 0 20px;display:flex;flex-direction:column}
+.menu #shade{opacity:1;visibility:visible}.menu #menu{transform:none;visibility:visible}.menu body{overflow:hidden}
+#menu .top{display:flex;justify-content:space-between;align-items:center;padding:12px 10px 4px 22px;font:700 22px/1.4 sans-serif}
+#menu .top button{width:52px;height:52px;border:0;background:none;font-size:22px;color:#50566a;cursor:pointer}
+#menu .lang{margin:6px 22px 14px}#menu .lang button{flex:1;height:52px;font-size:18px}
+#menu a{display:flex;align-items:center;gap:16px;min-height:58px;padding:6px 22px;color:#0b0d14;text-decoration:none;font-size:18px;font-weight:500;line-height:1.35}
+#menu a:active{background:#e8edfd}#menu a svg{flex:none;color:#1240e0}
+#menu .info{margin-top:10px;border-top:1px solid #d9dde8;padding:16px 22px 26px;color:#50566a;font-size:16px;line-height:1.6}#menu .info b{color:#0b0d14}#menu .info p+p{margin-top:12px}
+#update{background:#e8edfd;display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between;padding-block:12px;font-weight:600}
+#update a{background:#1240e0;color:#fff;text-decoration:none;border-radius:8px;min-height:48px;padding:0 22px;display:inline-flex;align-items:center}
+@media(prefers-reduced-motion:reduce){#shade,#menu{transition:none}}
+</style>
+<script>
+{
+const root=document.documentElement,hi=()=>root.lang=='hi'?1:0;
+const words=[],say=(el,w)=>{words.push([el,w]);el.textContent=w[hi()];return el};
+const make=(tag,props={},...kids)=>{const x=document.createElement(tag);Object.assign(x,props);x.append(...kids);return x};
+let popup=/*POPUP*/false,popupRow;
+const icon=d=>{const s=document.createElementNS('http://www.w3.org/2000/svg','svg');for(const[k,v]of Object.entries({width:24,height:24,viewBox:'0 0 24 24',fill:'none',stroke:'currentColor','stroke-width':1.9,'stroke-linecap':'round','stroke-linejoin':'round','aria-hidden':'true'}))s.setAttribute(k,v);s.innerHTML=`<path d="${d}"/>`;return s};
+const names={on:['Pop-up settings','पॉप-अप की सेटिंग'],off:['Turn on pop-ups','पॉप-अप चालू करें']};
+let update;
+// The app calls these two.
+window.khabriPopup=on=>{popup=on;if(popupRow){popupRow[1]=on?names.on:names.off;popupRow[0].textContent=popupRow[1][hi()]}};
+window.khabriUpdate=state=>{
+ update?.remove();update=null;if(!state)return;
+ const p=make('p');update=make('div',{id:'update',className:'band'},p);update.setAttribute('role','status');
+ say(p,{ready:['New version of Khabri is ready','नया वर्शन आ गया है'],loading:['Updating. Please wait…','अपडेट हो रहा है। थोड़ा रुकें…']}[state]);
+ if(state=='ready')update.append(say(make('a',{href:'/update'}),['Update','अपडेट करें']));
+ document.querySelector('header').after(update);
+};
+new MutationObserver(()=>{App.lang(root.lang);for(const[el,w]of words)el.textContent=w[hi()]}).observe(root,{attributes:true,attributeFilter:['lang']});
+addEventListener('DOMContentLoaded',()=>{
+ const header=document.querySelector('header'),lang=header.querySelector('.lang'),h1=header.querySelector('h1');
+ const open=make('button',{id:'menu-open'},icon('M4 7h16M4 12h16M4 17h16')),close=make('button',{textContent:'✕'});
+ open.firstChild.setAttribute('width',32);open.firstChild.setAttribute('height',32);
+ open.setAttribute('aria-label','Menu / मेन्यू');close.setAttribute('aria-label','Close / बंद करें');
+ h1.after(open);
+ const row=(href,d,w)=>{const s=make('span');say(s,w);const a=make('a',{href},icon(d),s);a.addEventListener('click',()=>set(false));return a};
+ const popupLink=row('/popups','M4 5h16v14H4zM9 10h6v4H9z',popup?names.on:names.off);popupRow=words[words.length-1];
+ const line=(w,b)=>{const p=make('p');if(b)p.append(say(make('b'),b),make('br'));p.append(say(make('span'),w));return p};
+ const menu=make('div',{id:'menu'},
+  make('div',{className:'top'},say(make('span'),['Menu','मेन्यू']),close),
+  lang,
+  row(document.getElementById('again').getAttribute('href'),'M20 11a8 8 0 1 0-2.3 6.3M20 5v6h-6',['Refresh','ताज़ा करें']),
+  row('/alerts','M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15zM10 21h4',['Alert and sound settings','सूचना और आवाज़ की सेटिंग']),
+  popupLink,
+  row('/popup','M3 12s3.5-6 9-6 9 6 9 6-3.5 6-9 6-9-6-9-6zM12 14.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z',['See a sample pop-up','पॉप-अप का नमूना देखें']),
+  row('/check','M12 4v11M7.5 10.5 12 15l4.5-4.5M5 20h14',['Check for an update','नया वर्शन देखें']),
+  make('div',{className:'info'},
+   line(['8:50 AM, 12 noon, 4 PM, 7 PM, 9 PM and midnight','सुबह 8:50, दोपहर 12, शाम 4, शाम 7, रात 9 और रात 12 बजे'],['We look for news every day at about','हम रोज़ लगभग इन समयों पर खबरें देखते हैं']),
+   line(['Khabri app /*VERSION*/','खबरी ऐप /*VERSION*/'])));
+ menu.setAttribute('role','dialog');menu.setAttribute('aria-label','Menu / मेन्यू');
+ const shade=make('div',{id:'shade'});
+ document.body.append(shade,menu);
+ const set=on=>{if(root.classList.contains('menu')==on)return;root.classList.toggle('menu',on);App.menu(on);(on?close:open).focus({preventScroll:true})};
+ window.khabriMenu=set; // the phone's Back button closes the menu
+ open.onclick=()=>set(true);close.onclick=shade.onclick=()=>set(false);
+ addEventListener('keydown',e=>{if(e.key=='Escape')set(false)});
+});
+}
+</script></head>

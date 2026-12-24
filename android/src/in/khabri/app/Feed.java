@@ -60,6 +60,10 @@ final class Feed {
         }
     }
 
+    static byte[] asset(Context c, String name) throws IOException {
+        try (InputStream in = c.getAssets().open(name)) { return readAll(in); }
+    }
+
     static byte[] newest(Context c, String name) throws IOException {
         try { return download(c, name); } catch (IOException e) { return saved(c, name); }
     }

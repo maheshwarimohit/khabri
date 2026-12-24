@@ -24,7 +24,10 @@ import android.webkit.WebResourceRequest;
 import android.webkit.WebResourceResponse;
 import android.webkit.WebView;
 import android.webkit.WebViewClient;
+import android.window.OnBackInvokedCallback;
+import android.window.OnBackInvokedDispatcher;
 import android.widget.LinearLayout;
+import android.widget.Toast;
 import java.io.ByteArrayInputStream;
 import java.io.IOException;
 import java.lang.ref.WeakReference;
@@ -40,6 +43,8 @@ public final class MainActivity extends Activity {
     private static WeakReference<MainActivity> current = new WeakReference<>(null);
     private WebView web;
     private long loaded;
+    private boolean menu, askedForPopup;
+    private Object back; // an OnBackInvokedCallback, which older Android versions don't have
 
     @Override protected void onCreate(Bundle b) {
         super.onCreate(b);
@@ -77,10 +82,7 @@ public final class MainActivity extends Activity {
     @Override protected void onActivityResult(int code, int result, Intent i) {
         if (code == 2) start();
         if (code == 4 && getPackageManager().canRequestPackageInstalls()) update();
-        if (code == 3 && Popup.allowed(this)) {
-            Alerts.sample(this);
-            if (web != null) load();
-        }
+        if (code == 3 && askedForPopup && Popup.allowed(this)) Alerts.sample(this);
     }
 
     private void start() {
@@ -170,17 +172,59 @@ public final class MainActivity extends Activity {
             .setTitle(hi ? "नया शेयर आने पर पॉप-अप देखें?" : "Show a pop-up for new stocks?")
             .setMessage(hi ? "नया शेयर जुड़ने पर स्क्रीन पर खबरी का पॉप-अप आएगा, चाहे कोई और ऐप खुला हो। अगली स्क्रीन पर Khabri चुनें और अनुमति चालू करें।"
                 : "When a new stock is added, a Khabri pop-up will appear on the screen, even while another app is open. On the next screen, choose Khabri and turn the permission on.")
-            .setPositiveButton(hi ? "चालू करें" : "Turn on", (d, i) -> {
-                try {
-                    startActivityForResult(new Intent(Settings.ACTION_MANAGE_OVERLAY_PERMISSION, Uri.parse("package:" + getPackageName())), 3);
-                } catch (ActivityNotFoundException | SecurityException notOnThisPhone) { }
-            })
+            .setPositiveButton(hi ? "चालू करें" : "Turn on", (d, i) -> popupSettings())
             .setNegativeButton(hi ? "अभी नहीं" : "Not now", null).show();
+    }
+
+    private void popupSettings() {
+        askedForPopup = !Popup.allowed(this);
+        try {
+            startActivityForResult(new Intent(Settings.ACTION_MANAGE_OVERLAY_PERMISSION, Uri.parse("package:" + getPackageName())), 3);
+        } catch (ActivityNotFoundException | SecurityException notOnThisPhone) { }
+    }
+
+    private void checkNow() {
+        new Thread(() -> {
+            String say;
+            boolean hi = Alerts.hindi(this);
+            try {
+                Updater.check(this);
+                say = Updater.ready(this) ? null : hi ? "आपके पास सबसे नया वर्शन है।" : "You have the newest version.";
+            } catch (IOException e) {
+                say = hi ? "जाँच नहीं हो पाई। इंटरनेट देखें और फिर कोशिश करें।" : "Could not check. Look at your internet connection and try again.";
+            }
+            String told = say;
+            runOnUiThread(() -> {
+                if (told != null) Toast.makeText(this, told, Toast.LENGTH_LONG).show();
+                else if (web != null) web.scrollTo(0, 0); // to the update bar
+            });
+            showUpdate();
+        }).start();
+    }
+
+    /** While the menu is open, the phone's Back button closes it instead of leaving the app. */
+    private void menuOpen(boolean open) {
+        if (menu == open) return;
+        menu = open;
+        if (Build.VERSION.SDK_INT < 33) return;
+        if (back == null) back = (OnBackInvokedCallback) this::closeMenu;
+        OnBackInvokedDispatcher d = getOnBackInvokedDispatcher();
+        if (open) d.registerOnBackInvokedCallback(OnBackInvokedDispatcher.PRIORITY_DEFAULT, (OnBackInvokedCallback) back);
+        else d.unregisterOnBackInvokedCallback((OnBackInvokedCallback) back);
+    }
+
+    private void closeMenu() {
+        if (web != null) web.evaluateJavascript("window.khabriMenu&&khabriMenu(false)", null);
+    }
+
+    @Override public void onBackPressed() {
+        if (menu) closeMenu(); else super.onBackPressed();
     }
 
     @Override protected void onResume() {
         super.onResume();
         front = true;
+        if (web != null) web.evaluateJavascript("window.khabriPopup&&khabriPopup(" + Popup.allowed(this) + ")", null);
     }
 
     @Override protected void onPause() {
@@ -218,8 +262,11 @@ public final class MainActivity extends Activity {
         try { startActivity(i); } catch (ActivityNotFoundException nothingOpensIt) { }
     }
 
-    /** What the page can tell the app: only the language. Alerts use it, and the app opens in it next time. */
+    /** What the page can tell the app. */
     final class Page {
+        @JavascriptInterface public void menu(boolean open) { runOnUiThread(() -> menuOpen(open)); }
+
+        /** Alerts use this language too, and the app opens in it next time. */
         @JavascriptInterface public void lang(String l) {
             if ("hi".equals(l) || "en".equals(l)) Alerts.prefs(MainActivity.this).edit().putString("lang", l).commit();
         }
@@ -241,22 +288,11 @@ public final class MainActivity extends Activity {
             return new WebResourceResponse("text/plain", "utf-8", 404, "Not found", null, new ByteArrayInputStream(new byte[0]));
         }
 
-        /** The app's own top of the page: the pop-up's blue, with खबरी as the logo. Also reports the chosen language. */
-        private byte[] dress(byte[] page) {
-            return new String(page, StandardCharsets.UTF_8).replace("</head>", "<style>"
-                + "header{background:linear-gradient(#2f63ff,#0b2fb8);color:#fff;border:0;padding-top:18px;padding-bottom:20px}"
-                + "header h1{font-size:0;line-height:1.3}header h1::after{content:'खबरी';font:700 40px/1.3 sans-serif}"
-                + "header .lang{border-color:#fff}header .lang button{background:transparent;color:#fff}"
-                + "header .lang button[aria-pressed=true]{background:#fff;color:#1240e0}"
-                + "header nav button,header nav select,header #again{border-color:#fff}header nav button:disabled{opacity:.55}"
-                + "header :focus-visible{outline-color:#fff}#stale{background:#0b0d14}"
-                + "#update{background:#e8edfd;display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between;padding-block:12px;font-weight:600}"
-                + "#update a{background:#1240e0;color:#fff;text-decoration:none;border-radius:8px;min-height:48px;padding:0 22px;display:inline-flex;align-items:center}</style>"
-                + "<script>new MutationObserver(()=>App.lang(document.documentElement.lang)).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});"
-                + "function khabriUpdate(s){let b=document.getElementById('update');if(b)b.remove();if(!s)return;const w={ready:['New version of Khabri is ready','नया वर्शन आ गया है'],loading:['Updating. Please wait…','अपडेट हो रहा है। थोड़ा रुकें…']}[s];"
-                + "b=document.createElement('div');b.id='update';b.className='band';b.setAttribute('role','status');const p=document.createElement('p'),a=document.createElement('a');a.href='/update';b.append(p);if(s=='ready')b.append(a);"
-                + "const t=()=>{const h=document.documentElement.lang=='hi'?1:0;p.textContent=w[h];a.textContent=['Update','अपडेट करें'][h]};t();"
-                + "new MutationObserver(t).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});document.querySelector('header').after(b)}</script></head>").getBytes(StandardCharsets.UTF_8);
+        /** Adds the app's own header, menu and update bar (dress.html) to the page. */
+        private byte[] dress(byte[] page) throws IOException {
+            String extra = new String(Feed.asset(MainActivity.this, "dress.html"), StandardCharsets.UTF_8)
+                .replace("/*VERSION*/", version()).replace("/*POPUP*/false", String.valueOf(Popup.allowed(MainActivity.this)));
+            return new String(page, StandardCharsets.UTF_8).replace("</head>", extra).getBytes(StandardCharsets.UTF_8);
         }
 
         private WebResourceResponse answer(String type, byte[] b) {
@@ -266,28 +302,24 @@ public final class MainActivity extends Activity {
         @Override public boolean shouldOverrideUrlLoading(WebView v, WebResourceRequest r) {
             Uri u = r.getUrl();
             if (HOST.equals(u.getHost())) {
-                if ("/update".equals(u.getPath())) {
-                    update();
-                    return true;
+                switch (String.valueOf(u.getPath())) {
+                    case "/update": update(); return true;
+                    case "/check": checkNow(); return true;
+                    case "/popup": if (Popup.allowed(MainActivity.this)) Alerts.sample(MainActivity.this); else askPopup(); return true;
+                    case "/popups": if (Popup.allowed(MainActivity.this)) popupSettings(); else askPopup(); return true;
+                    case "/alerts":
+                        open(new Intent(Settings.ACTION_APP_NOTIFICATION_SETTINGS).putExtra(Settings.EXTRA_APP_PACKAGE, getPackageName()));
+                        return true;
+                    default: return false;
                 }
-                if (!"/popup".equals(u.getPath())) return false;
-                if (Popup.allowed(MainActivity.this)) Alerts.sample(MainActivity.this); else askPopup();
-                return true;
             }
             if (u.toString().startsWith(PUBLIC_PAGE)) load();
             else if ("https".equals(u.getScheme())) open(new Intent(Intent.ACTION_VIEW, u));
             return true;
         }
 
-        /** Shows which version of the app this is, at the bottom of the page. */
         @Override public void onPageFinished(WebView v, String url) {
-            boolean on = Popup.allowed(MainActivity.this);
-            v.evaluateJavascript("(()=>{const f=document.querySelector('footer');if(!f||document.getElementById('appv'))return;"
-                + "const p=document.createElement('p'),a=document.createElement('a');p.id='appv';a.href='/popup';a.className='go';"
-                + "const w=()=>{a.textContent=document.documentElement.lang=='hi'?'" + (on ? "पॉप-अप का नमूना देखें" : "नए शेयर का पॉप-अप चालू करें")
-                + "':'" + (on ? "See a sample pop-up" : "Turn on pop-ups for new stocks") + "'};w();"
-                + "new MutationObserver(w).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});"
-                + "p.append('Khabri app " + version() + " · ',a);f.append(p)})()", null);
+            menuOpen(false);
             showUpdate();
         }
 
