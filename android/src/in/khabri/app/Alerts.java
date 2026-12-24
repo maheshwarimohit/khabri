@@ -90,15 +90,29 @@ final class Alerts {
         }
         if (seen != null) now.addAll(seen);
         p.edit().putStringSet("seen", now).commit();
-        if (alert) for (JSONObject s : fresh) show(c, s);
+        if (!alert) return;
+        for (JSONObject s : fresh) show(c, s);
+        if (!night() && !MainActivity.front) Popup.show(c, fresh);
+    }
+
+    static int id(JSONObject s) { return (s.optString("symbol") + "|" + s.optString("filed")).hashCode(); }
+
+    static Intent openApp(Context c) {
+        return new Intent(c, MainActivity.class).putExtra("alert", true)
+            .setFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TOP | Intent.FLAG_ACTIVITY_SINGLE_TOP);
+    }
+
+    /** 10 PM to 7 AM in India: no sound and no pop-up. */
+    private static boolean night() {
+        int hour = Calendar.getInstance(INDIA).get(Calendar.HOUR_OF_DAY);
+        return hour >= 22 || hour < 7;
     }
 
     private static void show(Context c, JSONObject s) throws JSONException {
         boolean hi = hindi(c);
         JSONObject words = hi && s.has("hi") ? s.getJSONObject("hi") : s;
-        String key = s.getString("symbol") + "|" + s.getString("filed");
         String text = words.getString("news") + "\n" + words.getString("amount") + "\n" + words.getString("amount_note");
-        post(c, key.hashCode(), (hi ? "नया शेयर: " : "New stock: ") + s.getString("name"),
+        post(c, id(s), (hi ? "नया शेयर: " : "New stock: ") + s.getString("name"),
             words.getString("amount") + " · " + words.getString("news"), text);
     }
 
@@ -117,11 +131,8 @@ final class Alerts {
         day.enableVibration(true);
         nm.createNotificationChannel(day);
         nm.createNotificationChannel(new NotificationChannel(NIGHT, hi ? "नए शेयर, रात में (बिना आवाज़)" : "New stocks at night (silent)", NotificationManager.IMPORTANCE_LOW));
-        int hour = Calendar.getInstance(INDIA).get(Calendar.HOUR_OF_DAY);
-        PendingIntent open = PendingIntent.getActivity(c, 0,
-            new Intent(c, MainActivity.class).setFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TOP | Intent.FLAG_ACTIVITY_SINGLE_TOP).putExtra("alert", true),
-            PendingIntent.FLAG_IMMUTABLE | PendingIntent.FLAG_UPDATE_CURRENT);
-        nm.notify(id, new Notification.Builder(c, hour >= 22 || hour < 7 ? NIGHT : DAY)
+        PendingIntent open = PendingIntent.getActivity(c, 0, openApp(c), PendingIntent.FLAG_IMMUTABLE | PendingIntent.FLAG_UPDATE_CURRENT);
+        nm.notify(id, new Notification.Builder(c, night() ? NIGHT : DAY)
             .setSmallIcon(R.drawable.note).setColor(0xFF1240E0)
             .setContentTitle(title).setContentText(line)
             .setStyle(new Notification.BigTextStyle().bigText(full))

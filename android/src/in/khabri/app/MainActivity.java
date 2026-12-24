@@ -2,6 +2,7 @@ package in.khabri.app;
 
 import android.Manifest;
 import android.app.Activity;
+import android.app.AlertDialog;
 import android.app.NotificationManager;
 import android.content.ActivityNotFoundException;
 import android.content.Intent;
@@ -19,12 +20,18 @@ import android.webkit.WebView;
 import android.webkit.WebViewClient;
 import java.io.ByteArrayInputStream;
 import java.io.IOException;
+import java.nio.charset.StandardCharsets;
+import java.util.Collections;
+import org.json.JSONArray;
+import org.json.JSONException;
+import org.json.JSONObject;
 
 public final class MainActivity extends Activity {
     // A name that is never looked up: every request to it is answered by the app.
     private static final String HOST = "khabri.invalid", HOME = "https://" + HOST + "/index.html";
     private static final String PUBLIC_PAGE = "https://claude.ai/artifact/QAYcabFzdGCPN5hBJAqJf7";
     private static final long OLD = 5 * 60_000;
+    static volatile boolean front;
     private WebView web;
     private long loaded;
 
@@ -63,6 +70,10 @@ public final class MainActivity extends Activity {
 
     @Override protected void onActivityResult(int code, int result, Intent i) {
         if (code == 2) start();
+        if (code == 3 && Popup.allowed(this)) {
+            sample();
+            if (web != null) load();
+        }
     }
 
     private void start() {
@@ -75,6 +86,44 @@ public final class MainActivity extends Activity {
         setContentView(web);
         load();
         Troubles.show(this);
+        SharedPreferences p = Alerts.prefs(this);
+        if (!p.getBoolean("popup asked", false) && !Popup.allowed(this)) {
+            p.edit().putBoolean("popup asked", true).apply();
+            askPopup();
+        }
+    }
+
+    private void askPopup() {
+        boolean hi = Alerts.hindi(this);
+        new AlertDialog.Builder(this)
+            .setTitle(hi ? "नए शेयर बड़े कार्ड में देखें?" : "Show new stocks in a pop-up?")
+            .setMessage(hi ? "नया शेयर जुड़ने पर स्क्रीन पर एक कार्ड आएगा, चाहे कोई और ऐप खुला हो। अगली स्क्रीन पर Khabri चुनें और अनुमति चालू करें।"
+                : "When a new stock is added, a card will appear on the screen, even while another app is open. On the next screen, choose Khabri and turn the permission on.")
+            .setPositiveButton(hi ? "चालू करें" : "Turn on", (d, i) -> {
+                try {
+                    startActivityForResult(new Intent(Settings.ACTION_MANAGE_OVERLAY_PERMISSION, Uri.parse("package:" + getPackageName())), 3);
+                } catch (ActivityNotFoundException | SecurityException notOnThisPhone) { }
+            })
+            .setNegativeButton(hi ? "अभी नहीं" : "Not now", null).show();
+    }
+
+    /** Shows the newest stock on the saved list as a sample. */
+    private void sample() {
+        try {
+            JSONArray s = new JSONObject(new String(Feed.saved(this, Feed.DATA), StandardCharsets.UTF_8))
+                .getJSONArray("lists").getJSONObject(0).getJSONArray("stocks");
+            if (s.length() > 0) Popup.show(this, Collections.singletonList(s.getJSONObject(s.length() - 1)));
+        } catch (IOException | JSONException noSample) { }
+    }
+
+    @Override protected void onResume() {
+        super.onResume();
+        front = true;
+    }
+
+    @Override protected void onPause() {
+        front = false;
+        super.onPause();
     }
 
     private void load() {
@@ -123,7 +172,7 @@ public final class MainActivity extends Activity {
                     Alerts.compare(MainActivity.this, b, false);
                     return answer("application/json", b);
                 }
-            } catch (IOException | org.json.JSONException e) { }
+            } catch (IOException | JSONException e) { }
             return new WebResourceResponse("text/plain", "utf-8", 404, "Not found", null, new ByteArrayInputStream(new byte[0]));
         }
 
@@ -133,7 +182,11 @@ public final class MainActivity extends Activity {
 
         @Override public boolean shouldOverrideUrlLoading(WebView v, WebResourceRequest r) {
             Uri u = r.getUrl();
-            if (HOST.equals(u.getHost())) return false;
+            if (HOST.equals(u.getHost())) {
+                if (!"/popup".equals(u.getPath())) return false;
+                if (Popup.allowed(MainActivity.this)) sample(); else askPopup();
+                return true;
+            }
             if (u.toString().startsWith(PUBLIC_PAGE)) load();
             else if ("https".equals(u.getScheme())) open(new Intent(Intent.ACTION_VIEW, u));
             return true;
@@ -141,8 +194,13 @@ public final class MainActivity extends Activity {
 
         /** Shows which version of the app this is, at the bottom of the page. */
         @Override public void onPageFinished(WebView v, String url) {
+            boolean on = Popup.allowed(MainActivity.this);
             v.evaluateJavascript("(()=>{const f=document.querySelector('footer');if(!f||document.getElementById('appv'))return;"
-                + "const p=document.createElement('p');p.id='appv';p.textContent='Khabri app " + version() + "';f.append(p)})()", null);
+                + "const p=document.createElement('p'),a=document.createElement('a');p.id='appv';a.href='/popup';a.className='go';"
+                + "const w=()=>{a.textContent=document.documentElement.lang=='hi'?'" + (on ? "पॉप-अप का नमूना देखें" : "नए शेयर का पॉप-अप चालू करें")
+                + "':'" + (on ? "See a sample pop-up" : "Turn on pop-ups for new stocks") + "'};w();"
+                + "new MutationObserver(w).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});"
+                + "p.append('Khabri app " + version() + " · ',a);f.append(p)})()", null);
         }
 
         /** If the phone's web engine stops, start it again instead of letting it close the app. */
