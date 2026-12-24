@@ -2,13 +2,17 @@ package in.khabri.app;
 
 import android.Manifest;
 import android.app.Activity;
+import android.app.NotificationManager;
 import android.content.ActivityNotFoundException;
 import android.content.Intent;
+import android.content.SharedPreferences;
+import android.content.pm.PackageManager;
 import android.net.Uri;
 import android.os.Build;
 import android.os.Bundle;
 import android.os.PowerManager;
 import android.provider.Settings;
+import android.webkit.RenderProcessGoneDetail;
 import android.webkit.WebResourceRequest;
 import android.webkit.WebResourceResponse;
 import android.webkit.WebView;
@@ -26,6 +30,43 @@ public final class MainActivity extends Activity {
 
     @Override protected void onCreate(Bundle b) {
         super.onCreate(b);
+        Troubles.record(this);
+        Alerts.schedule(this);
+        // The list loads only after both questions, so nothing is loading behind them.
+        if (Build.VERSION.SDK_INT >= 33 && !Alerts.prefs(this).getBoolean("asked", false)
+                && checkSelfPermission(Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED) {
+            Alerts.prefs(this).edit().putBoolean("asked", true).commit();
+            requestPermissions(new String[] {Manifest.permission.POST_NOTIFICATIONS}, 1);
+        } else askBattery();
+    }
+
+    @Override public void onRequestPermissionsResult(int code, String[] names, int[] results) {
+        askBattery();
+    }
+
+    /** First time only: show that alerts work, and ask Android not to put the app to sleep. */
+    private void askBattery() {
+        SharedPreferences p = Alerts.prefs(this);
+        if (!p.getBoolean("ready", false) && getSystemService(NotificationManager.class).areNotificationsEnabled()) {
+            p.edit().putBoolean("ready", true).commit();
+            Alerts.hello(this);
+            if (!getSystemService(PowerManager.class).isIgnoringBatteryOptimizations(getPackageName())) {
+                try {
+                    startActivityForResult(new Intent(Settings.ACTION_REQUEST_IGNORE_BATTERY_OPTIMIZATIONS,
+                        Uri.parse("package:" + getPackageName())), 2);
+                    return;
+                } catch (ActivityNotFoundException | SecurityException notOnThisPhone) { }
+            }
+        }
+        start();
+    }
+
+    @Override protected void onActivityResult(int code, int result, Intent i) {
+        if (code == 2) start();
+    }
+
+    private void start() {
+        if (web != null || isFinishing()) return;
         web = new WebView(this);
         web.getSettings().setJavaScriptEnabled(true);
         web.getSettings().setDomStorageEnabled(true);
@@ -33,23 +74,7 @@ public final class MainActivity extends Activity {
         web.setWebViewClient(new Client());
         setContentView(web);
         load();
-        Alerts.schedule(this);
-        if (Build.VERSION.SDK_INT >= 33 && checkSelfPermission(Manifest.permission.POST_NOTIFICATIONS) != 0)
-            requestPermissions(new String[] {Manifest.permission.POST_NOTIFICATIONS}, 1);
-        else ready();
-    }
-
-    @Override public void onRequestPermissionsResult(int code, String[] names, int[] results) {
-        if (results.length > 0 && results[0] == 0) ready();
-    }
-
-    /** First time only: show that alerts work, and ask Android not to put the app to sleep. */
-    private void ready() {
-        if (Alerts.prefs(this).getBoolean("ready", false)) return;
-        Alerts.prefs(this).edit().putBoolean("ready", true).apply();
-        Alerts.hello(this);
-        if (!getSystemService(PowerManager.class).isIgnoringBatteryOptimizations(getPackageName()))
-            open(new Intent(Settings.ACTION_REQUEST_IGNORE_BATTERY_OPTIMIZATIONS, Uri.parse("package:" + getPackageName())));
+        Troubles.show(this);
     }
 
     private void load() {
@@ -60,20 +85,20 @@ public final class MainActivity extends Activity {
 
     @Override protected void onNewIntent(Intent i) {
         super.onNewIntent(i);
-        if (i.getBooleanExtra("alert", false)) load();
+        if (i.getBooleanExtra("alert", false) && web != null) load();
     }
 
     @Override protected void onStart() {
         super.onStart();
-        if (System.currentTimeMillis() - loaded > OLD) load();
+        if (web != null && System.currentTimeMillis() - loaded > OLD) load();
     }
 
     @Override public void onBackPressed() {
-        if (web.canGoBack()) web.goBack(); else super.onBackPressed();
+        if (web != null && web.canGoBack()) web.goBack(); else super.onBackPressed();
     }
 
     @Override protected void onDestroy() {
-        web.destroy();
+        if (web != null) web.destroy();
         super.onDestroy();
     }
 
@@ -106,6 +131,17 @@ public final class MainActivity extends Activity {
             if (HOST.equals(u.getHost())) return false;
             if (u.toString().startsWith(PUBLIC_PAGE)) load();
             else if ("https".equals(u.getScheme())) open(new Intent(Intent.ACTION_VIEW, u));
+            return true;
+        }
+
+        /** If the phone's web engine stops, start it again instead of letting it close the app. */
+        @Override public boolean onRenderProcessGone(WebView v, RenderProcessGoneDetail d) {
+            Troubles.add(MainActivity.this, "web engine stopped, crash=" + d.didCrash());
+            boolean soon = System.currentTimeMillis() - loaded < 3000;
+            v.destroy();
+            if (v != web) return true;
+            web = null;
+            if (soon) finish(); else start();
             return true;
         }
 

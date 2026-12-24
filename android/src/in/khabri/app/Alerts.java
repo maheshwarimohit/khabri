@@ -116,7 +116,7 @@ final class Alerts {
         nm.createNotificationChannel(new NotificationChannel(NIGHT, hi ? "नए शेयर, रात में (बिना आवाज़)" : "New stocks at night (silent)", NotificationManager.IMPORTANCE_LOW));
         int hour = Calendar.getInstance(INDIA).get(Calendar.HOUR_OF_DAY);
         PendingIntent open = PendingIntent.getActivity(c, 0,
-            new Intent(c, MainActivity.class).setFlags(Intent.FLAG_ACTIVITY_NEW_TASK).putExtra("alert", true),
+            new Intent(c, MainActivity.class).setFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TOP | Intent.FLAG_ACTIVITY_SINGLE_TOP).putExtra("alert", true),
             PendingIntent.FLAG_IMMUTABLE | PendingIntent.FLAG_UPDATE_CURRENT);
         nm.notify(id, new Notification.Builder(c, hour >= 22 || hour < 7 ? NIGHT : DAY)
             .setSmallIcon(R.drawable.note).setColor(0xFF1240E0)
