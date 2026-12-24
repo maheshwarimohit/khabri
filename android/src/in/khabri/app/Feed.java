@@ -22,7 +22,7 @@ final class Feed {
     /** Downloads a file and saves it. Throws, and keeps the saved copy, if it can't or the file looks wrong. */
     static byte[] download(Context c, String name) throws IOException {
         HttpURLConnection h = (HttpURLConnection) new URL(base + name).openConnection();
-        h.setConnectTimeout(8000);
+        h.setConnectTimeout(4000);
         h.setReadTimeout(8000);
         h.setUseCaches(false);
         byte[] b;

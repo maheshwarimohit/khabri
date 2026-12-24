@@ -102,6 +102,11 @@ public final class MainActivity extends Activity {
         super.onDestroy();
     }
 
+    private String version() {
+        try { return getPackageManager().getPackageInfo(getPackageName(), 0).versionName; }
+        catch (PackageManager.NameNotFoundException e) { return ""; }
+    }
+
     private void open(Intent i) {
         try { startActivity(i); } catch (ActivityNotFoundException nothingOpensIt) { }
     }
@@ -132,6 +137,12 @@ public final class MainActivity extends Activity {
             if (u.toString().startsWith(PUBLIC_PAGE)) load();
             else if ("https".equals(u.getScheme())) open(new Intent(Intent.ACTION_VIEW, u));
             return true;
+        }
+
+        /** Shows which version of the app this is, at the bottom of the page. */
+        @Override public void onPageFinished(WebView v, String url) {
+            v.evaluateJavascript("(()=>{const f=document.querySelector('footer');if(!f||document.getElementById('appv'))return;"
+                + "const p=document.createElement('p');p.id='appv';p.textContent='Khabri app " + version() + "';f.append(p)})()", null);
         }
 
         /** If the phone's web engine stops, start it again instead of letting it close the app. */
