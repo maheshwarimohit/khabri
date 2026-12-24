@@ -13,6 +13,7 @@ import android.os.Build;
 import android.os.Bundle;
 import android.os.PowerManager;
 import android.provider.Settings;
+import android.webkit.JavascriptInterface;
 import android.webkit.RenderProcessGoneDetail;
 import android.webkit.WebResourceRequest;
 import android.webkit.WebResourceResponse;
@@ -20,6 +21,7 @@ import android.webkit.WebView;
 import android.webkit.WebViewClient;
 import java.io.ByteArrayInputStream;
 import java.io.IOException;
+import java.nio.charset.StandardCharsets;
 import org.json.JSONException;
 
 public final class MainActivity extends Activity {
@@ -78,6 +80,7 @@ public final class MainActivity extends Activity {
         web.getSettings().setJavaScriptEnabled(true);
         web.getSettings().setDomStorageEnabled(true);
         web.getSettings().setAllowFileAccess(false);
+        web.addJavascriptInterface(new Page(), "App");
         web.setWebViewClient(new Client());
         setContentView(web);
         load();
@@ -129,10 +132,6 @@ public final class MainActivity extends Activity {
         if (web != null && System.currentTimeMillis() - loaded > OLD) load();
     }
 
-    @Override public void onBackPressed() {
-        if (web != null && web.canGoBack()) web.goBack(); else super.onBackPressed();
-    }
-
     @Override protected void onDestroy() {
         if (web != null) web.destroy();
         super.onDestroy();
@@ -147,12 +146,19 @@ public final class MainActivity extends Activity {
         try { startActivity(i); } catch (ActivityNotFoundException nothingOpensIt) { }
     }
 
+    /** What the page can tell the app: only the language. Alerts use it, and the app opens in it next time. */
+    final class Page {
+        @JavascriptInterface public void lang(String l) {
+            if ("hi".equals(l) || "en".equals(l)) Alerts.prefs(MainActivity.this).edit().putString("lang", l).commit();
+        }
+    }
+
     private final class Client extends WebViewClient {
         @Override public WebResourceResponse shouldInterceptRequest(WebView v, WebResourceRequest r) {
             Uri u = r.getUrl();
             if (!HOST.equals(u.getHost())) return null;
             try {
-                if ("/index.html".equals(u.getPath())) return answer("text/html", Feed.saved(MainActivity.this, Feed.PAGE));
+                if ("/index.html".equals(u.getPath())) return answer("text/html", dress(Feed.saved(MainActivity.this, Feed.PAGE)));
                 if ("/data.json".equals(u.getPath())) {
                     byte[] b = Feed.newest(MainActivity.this, Feed.DATA);
                     // They are looking at the list now, so these need no alert later.
@@ -161,6 +167,18 @@ public final class MainActivity extends Activity {
                 }
             } catch (IOException | JSONException e) { }
             return new WebResourceResponse("text/plain", "utf-8", 404, "Not found", null, new ByteArrayInputStream(new byte[0]));
+        }
+
+        /** The app's own top of the page: the pop-up's blue, with खबरी as the logo. Also reports the chosen language. */
+        private byte[] dress(byte[] page) {
+            return new String(page, StandardCharsets.UTF_8).replace("</head>", "<style>"
+                + "header{background:linear-gradient(#2f63ff,#0b2fb8);color:#fff;border:0;padding-top:18px;padding-bottom:20px}"
+                + "header h1{font-size:0;line-height:1.3}header h1::after{content:'खबरी';font:700 40px/1.3 sans-serif}"
+                + "header .lang{border-color:#fff}header .lang button{background:transparent;color:#fff}"
+                + "header .lang button[aria-pressed=true]{background:#fff;color:#1240e0}"
+                + "header nav button,header nav select,header #again{border-color:#fff}header nav button:disabled{opacity:.55}"
+                + "header :focus-visible{outline-color:#fff}#stale{background:#0b0d14}</style>"
+                + "<script>new MutationObserver(()=>App.lang(document.documentElement.lang)).observe(document.documentElement,{attributes:true,attributeFilter:['lang']})</script></head>").getBytes(StandardCharsets.UTF_8);
         }
 
         private WebResourceResponse answer(String type, byte[] b) {
@@ -199,13 +217,6 @@ public final class MainActivity extends Activity {
             web = null;
             if (soon) finish(); else start();
             return true;
-        }
-
-        /** The page keeps the chosen language in its address (#hi or #en). */
-        @Override public void doUpdateVisitedHistory(WebView v, String url, boolean reload) {
-            String f = Uri.parse(url).getFragment();
-            if (f != null && (f.startsWith("hi") || f.startsWith("en")))
-                Alerts.prefs(MainActivity.this).edit().putString("lang", f.substring(0, 2)).apply();
         }
     }
 }
