@@ -91,7 +91,34 @@
       "happened": "गुजरात सरकार की एक कंपनी ने पूरे गुजरात में ब्रॉडबैंड नेटवर्क बनाने और संभालने का काम Bondada और उसके एक साझेदार को दिया है।",
       "how_big": "पूरा ऑर्डर टैक्स मिलाकर ₹5,601 करोड़ का है। यह शेयर बाज़ार में पूरी कंपनी की कीमत (लगभग ₹2,860 करोड़) का करीब दोगुना है।",
       "catch": "इस ऑर्डर में एक साझेदार भी है, और कंपनी ने नहीं बताया कि उसका अपना हिस्सा कितना है। यह शुरुआती ऑर्डर पत्र है, और इसमें काम पूरा होने की तारीख नहीं दी गई है।",
-      "watch": "कंपनी की ऐसी घोषणा, जिसमें उसका हिस्सा और काम पूरा होने की तारीख बताई जाए।"
+      "watch": "कंपनी की ऐसी घोषणा, जिसमें उसका हिस्सा और काम पूरा होने की तारीख बताई जाए।",
+      "strength_why": "ऑर्डर बहुत बड़ा है, पर इसमें Bondada का हिस्सा और काम की तारीखें पता नहीं हैं।"
+     },
+     "strength": {
+      "amount_cr": 5601,
+      "firm": "chosen",
+      "money": null,
+      "share_unknown": true,
+      "label": "weak",
+      "points": [
+       1,
+       1,
+       0
+      ]
+     },
+     "strength_why": "The order is very large, but Bondada's share of it and the dates are not known.",
+     "checks": {
+      "company_cr": 2651,
+      "traded_cr": 3.01,
+      "loans_cr": 576,
+      "own_cr": 841,
+      "loans_at": "2026-09-30",
+      "lender": false,
+      "price_times": null,
+      "price_why": "no_year",
+      "few": "ok",
+      "debt": "ok",
+      "cost": "unknown"
      }
     },
     {
@@ -118,7 +145,34 @@
       "happened": "इसने पर्सनल केयर की एक बड़ी विदेशी कंपनी के लिए एक खास केमिकल बनाने का सौदा किया है। उस कंपनी का नाम नहीं बताया गया है।",
       "how_big": "कंपनी को 15 साल में ₹7,000 करोड़ से ज़्यादा की बिक्री की उम्मीद है, यानी औसतन लगभग ₹467 करोड़ हर साल। शेयर बाज़ार में पूरी कंपनी की कीमत लगभग ₹10,500 करोड़ है।",
       "catch": "15 साल की गिनती माल बनना शुरू होने के बाद होगी, और शुरू होने की तारीख नहीं दी गई है। इस खबर पर शेयर का भाव पहले ही काफी बढ़ चुका है।",
-      "watch": "क्या भाव ₹630 से ऊपर बना रहता है। खबर के बाद पहले दिन, 24 दिसंबर को, शेयर इसी भाव पर खुला था।"
+      "watch": "क्या भाव ₹630 से ऊपर बना रहता है। खबर के बाद पहले दिन, 24 दिसंबर को, शेयर इसी भाव पर खुला था।",
+      "strength_why": "सौदा पक्का और बड़ा है, पर 15 साल में बँटा है और शुरू होने की तारीख नहीं दी गई है।"
+     },
+     "strength": {
+      "amount_cr": 7000,
+      "firm": "done",
+      "money": null,
+      "years": 15,
+      "label": "medium",
+      "points": [
+       1,
+       2,
+       0
+      ]
+     },
+     "strength_why": "The deal is signed and large, but it is spread over 15 years and has no start date.",
+     "checks": {
+      "company_cr": 9183,
+      "traded_cr": 12.58,
+      "loans_cr": 895,
+      "own_cr": 3316,
+      "loans_at": "2026-09-30",
+      "lender": false,
+      "price_times": 26.2,
+      "price_why": null,
+      "few": "ok",
+      "debt": "ok",
+      "cost": "ok"
      }
     },
     {
@@ -145,7 +199,33 @@
       "happened": "इसने मुंबई के पास ठाणे में लगभग 9 एकड़ ज़मीन बेची है।",
       "how_big": "इसे ₹502 करोड़ मिले हैं, और पूरा पैसा आ चुका है। यह शेयर बाज़ार में पूरी कंपनी की कीमत का लगभग एक-चौथाई है।",
       "catch": "यह पैसा सिर्फ एक बार का है। इसका मतलब यह नहीं कि स्टील का कारोबार बढ़ रहा है।",
-      "watch": "कंपनी इस पैसे का क्या करती है, जैसे कर्ज़ चुकाना।"
+      "watch": "कंपनी इस पैसे का क्या करती है, जैसे कर्ज़ चुकाना।",
+      "strength_why": "कंपनी के हिसाब से रकम बड़ी है, बिक्री पूरी हो चुकी है और पैसा मिल चुका है।"
+     },
+     "strength": {
+      "amount_cr": 502,
+      "firm": "done",
+      "money": "now",
+      "label": "strong",
+      "points": [
+       2,
+       2,
+       2
+      ]
+     },
+     "strength_why": "The amount is large for this company, the sale is complete and the money has been received.",
+     "checks": {
+      "company_cr": 1872,
+      "traded_cr": 1.07,
+      "loans_cr": 1649,
+      "own_cr": 1540,
+      "loans_at": "2026-09-30",
+      "lender": false,
+      "price_times": null,
+      "price_why": "one_time",
+      "few": "warn",
+      "debt": "warn",
+      "cost": "unknown"
      }
     },
     {
@@ -157,7 +237,7 @@
      "prev_close": 502.1,
      "listed_price": 541.75,
      "listed_at": "2026-12-24T12:00",
-     "catch": "Shareholders must still approve the fundraising, and the extra capacity will be ready only by March 2028. The share is already expensive, at about 74 times the yearly profit per share.",
+     "catch": "Shareholders must still approve the fundraising, and the extra capacity will be ready only by March 2028.",
      "watch": "Whether the price stays above ₹524, the price the fund is paying.",
      "about": "Makes flexible metal hoses, and cooling equipment for data centres.",
      "happened": "It plans to raise money from an investment fund and make more cooling equipment for data centres.",
@@ -171,8 +251,34 @@
       "about": "धातु के लचीले पाइप और डेटा सेंटर को ठंडा रखने का सामान बनाती है।",
       "happened": "यह एक निवेश फंड से पैसा जुटाना चाहती है, और डेटा सेंटर को ठंडा रखने का सामान ज़्यादा बनाना चाहती है।",
       "how_big": "यह ₹524 प्रति शेयर के भाव पर ₹200.53 करोड़ तक जुटाना चाहती है। यह लगभग ₹59 करोड़ लगाकर हर साल 30,000 की जगह 40,000 कूलिंग यूनिट बनाने की तैयारी भी करेगी।",
-      "catch": "पैसा जुटाने के लिए शेयरधारकों की मंज़ूरी अभी बाकी है, और बढ़ी हुई क्षमता मार्च 2028 तक ही तैयार होगी। शेयर पहले से महँगा है: इसका भाव एक शेयर पर होने वाले सालाना मुनाफ़े का लगभग 74 गुना है।",
-      "watch": "क्या भाव ₹524 से ऊपर बना रहता है। फंड इसी भाव पर शेयर खरीद रहा है।"
+      "catch": "पैसा जुटाने के लिए शेयरधारकों की मंज़ूरी अभी बाकी है, और बढ़ी हुई क्षमता मार्च 2028 तक ही तैयार होगी।",
+      "watch": "क्या भाव ₹524 से ऊपर बना रहता है। फंड इसी भाव पर शेयर खरीद रहा है।",
+      "strength_why": "कंपनी के हिसाब से रकम छोटी है, और अभी शेयरधारकों की मंज़ूरी बाकी है।"
+     },
+     "strength": {
+      "amount_cr": 200.53,
+      "firm": "pending",
+      "money": null,
+      "label": "weak",
+      "points": [
+       0,
+       0,
+       0
+      ]
+     },
+     "strength_why": "The amount is small for this company, and shareholders must still approve it.",
+     "checks": {
+      "company_cr": 6644,
+      "traded_cr": 53.99,
+      "loans_cr": 1,
+      "own_cr": 497,
+      "loans_at": "2026-09-30",
+      "lender": false,
+      "price_times": 74.3,
+      "price_why": null,
+      "few": "ok",
+      "debt": "ok",
+      "cost": "warn"
      }
     },
     {
@@ -199,7 +305,33 @@
       "happened": "सरकार ने चीन और ताइवान से आने वाले PTBP पर अतिरिक्त टैक्स लगाया है। Vinati यही केमिकल भारत में बनाती है।",
       "how_big": "यह टैक्स पाँच साल के लिए है: चीन के माल पर लगभग 115 डॉलर प्रति टन और ताइवान के माल पर 28 डॉलर प्रति टन। बाहर का माल महँगा होगा, जिससे Vinati को अपना माल बेचने में मदद मिल सकती है।",
       "catch": "कंपनी ने नहीं बताया कि उसकी कुल बिक्री में इस केमिकल का हिस्सा कितना है, इसलिए फ़ायदा छोटा भी हो सकता है।",
-      "watch": "अगले तिमाही नतीजों में कंपनी इस केमिकल के बारे में क्या कहती है।"
+      "watch": "अगले तिमाही नतीजों में कंपनी इस केमिकल के बारे में क्या कहती है।",
+      "strength_why": "टैक्स पक्का है और लागू हो चुका है, पर इससे कंपनी को कितना पैसा मिलेगा, यह नहीं बताया गया है।"
+     },
+     "strength": {
+      "amount_cr": null,
+      "firm": "done",
+      "money": "now",
+      "label": "medium",
+      "points": [
+       0,
+       2,
+       2
+      ]
+     },
+     "strength_why": "The tax is final and already applies, but nobody has said how much money it will bring the company.",
+     "checks": {
+      "company_cr": 11490,
+      "traded_cr": 2.96,
+      "loans_cr": 0,
+      "own_cr": 3261,
+      "loans_at": "2026-09-30",
+      "lender": false,
+      "price_times": 27.9,
+      "price_why": null,
+      "few": "ok",
+      "debt": "ok",
+      "cost": "ok"
      }
     },
     {
@@ -226,7 +358,35 @@
       "happened": "इसने जुलाई से सितंबर के नतीजे बताए हैं।",
       "how_big": "इसे ₹38 करोड़ का मुनाफ़ा हुआ। पिछले साल इन्हीं महीनों में ₹4 करोड़ का घाटा हुआ था। बिक्री 15.2% बढ़कर ₹776 करोड़ हो गई।",
       "catch": "भाव में बहुत उतार-चढ़ाव है। 24 दिसंबर की सुबह यह ₹522 और ₹584.80 के बीच घूमता रहा।",
-      "watch": "क्या भाव ₹551 से ऊपर बना रहता है। नतीजों से पहले शेयर इसी भाव पर बंद हुआ था।"
+      "watch": "क्या भाव ₹551 से ऊपर बना रहता है। नतीजों से पहले शेयर इसी भाव पर बंद हुआ था।",
+      "strength_why": "कंपनी घाटे से मुनाफ़े में आई है, पर बिक्री 15% ही बढ़ी है।"
+     },
+     "strength": {
+      "profit_cr": 38,
+      "profit_before_cr": -4,
+      "sales_growth": 15.2,
+      "firm": "done",
+      "money": "now",
+      "label": "medium",
+      "points": [
+       1,
+       2,
+       2
+      ]
+     },
+     "strength_why": "It moved from a loss to a profit, but its sales grew by a modest 15%.",
+     "checks": {
+      "company_cr": 6670,
+      "traded_cr": 78.04,
+      "loans_cr": 884,
+      "own_cr": 2399,
+      "loans_at": "2026-09-30",
+      "lender": false,
+      "price_times": null,
+      "price_why": "no_year",
+      "few": "ok",
+      "debt": "ok",
+      "cost": "unknown"
      }
     },
     {
@@ -253,7 +413,34 @@
       "happened": "संयुक्त राष्ट्र की बच्चों की संस्था UNICEF ने इसे एक वैक्सीन की सप्लाई के लिए चुना है। यह वैक्सीन बच्चों को पाँच बीमारियों से बचाती है।",
       "how_big": "2028 से 2030 तक, तीन साल में कुल लगभग ₹350 करोड़ की सप्लाई होने की उम्मीद है। यह शेयर बाज़ार में पूरी कंपनी की कीमत का लगभग 15% है।",
       "catch": "सप्लाई जनवरी 2028 से ही शुरू होगी, और असली रकम इस पर निर्भर है कि UNICEF कितना माल मँगाता है।",
-      "watch": "क्या भाव ₹343 से ऊपर बना रहता है। खबर से पहले शेयर इसी भाव पर बंद हुआ था।"
+      "watch": "क्या भाव ₹343 से ऊपर बना रहता है। खबर से पहले शेयर इसी भाव पर बंद हुआ था।",
+      "strength_why": "कंपनी के हिसाब से रकम ठीक-ठाक है, पर सप्लाई जनवरी 2028 से ही शुरू होगी।"
+     },
+     "strength": {
+      "amount_cr": 350,
+      "firm": "chosen",
+      "money": "2028-01",
+      "years": 3,
+      "label": "medium",
+      "points": [
+       1,
+       1,
+       1
+      ]
+     },
+     "strength_why": "The amount is a fair size for this company, but supplies start only in January 2028.",
+     "checks": {
+      "company_cr": 2101,
+      "traded_cr": 2.05,
+      "loans_cr": 24,
+      "own_cr": 844,
+      "loans_at": "2026-09-30",
+      "lender": false,
+      "price_times": 141.9,
+      "price_why": "one_time",
+      "few": "ok",
+      "debt": "ok",
+      "cost": "warn"
      }
     },
     {
@@ -280,7 +467,33 @@
       "happened": "इसकी एक सहायक कंपनी को मौदा में NTPC की बिजली परियोजना के लिए बिजली जमा करने वाली बड़ी बैटरियाँ देने का काम मिला है।",
       "how_big": "ऑर्डर टैक्स के बिना ₹367 करोड़ का है। यह शेयर बाज़ार में पूरी कंपनी की कीमत का लगभग 10% है।",
       "catch": "कंपनी ने नहीं बताया कि इस ऑर्डर से उसे कितना मुनाफ़ा होगा।",
-      "watch": "क्या काम जुलाई 2027 तक पूरा होने की राह पर है।"
+      "watch": "क्या काम जुलाई 2027 तक पूरा होने की राह पर है।",
+      "strength_why": "कंपनी के हिसाब से रकम ठीक-ठाक है, और काम जुलाई 2027 तक पूरा करना है।"
+     },
+     "strength": {
+      "amount_cr": 367,
+      "firm": "chosen",
+      "money": "2027-07",
+      "label": "medium",
+      "points": [
+       1,
+       1,
+       2
+      ]
+     },
+     "strength_why": "The amount is a fair size for this company, and the work must finish by July 2027.",
+     "checks": {
+      "company_cr": 3530,
+      "traded_cr": 8.22,
+      "loans_cr": 1371,
+      "own_cr": 2428,
+      "loans_at": "2026-09-30",
+      "lender": false,
+      "price_times": 10.6,
+      "price_why": null,
+      "few": "ok",
+      "debt": "ok",
+      "cost": "ok"
      }
     },
     {
@@ -292,7 +505,7 @@
      "prev_close": 2456.5,
      "listed_price": 2570.0,
      "listed_at": "2026-12-24T15:34",
-     "catch": "The first ship may take up to 27 months. Few of its shares are traded each day, so they can be hard to sell quickly.",
+     "catch": "The first ship may take up to 27 months.",
      "watch": "The exact value of the order, and whether the customer pays some money in advance.",
      "about": "Builds ships at Pipavav in Gujarat.",
      "happened": "Wilson ASA, a Norwegian shipping company, ordered four cargo ships from it.",
@@ -306,8 +519,34 @@
       "about": "गुजरात के पीपावाव में जहाज़ बनाती है।",
       "happened": "नॉर्वे की जहाज़ कंपनी Wilson ASA ने इसे चार मालवाहक जहाज़ बनाने का ऑर्डर दिया है।",
       "how_big": "कंपनी ने सटीक रकम नहीं बताई, सिर्फ इतना कहा कि यह ₹751 करोड़ से ₹1,500 करोड़ के बीच है। यह शेयर बाज़ार में पूरी कंपनी की कीमत का लगभग 6% से 11% है।",
-      "catch": "पहला जहाज़ मिलने में 27 महीने तक लग सकते हैं। इसके बहुत कम शेयर रोज़ खरीदे-बेचे जाते हैं, इसलिए जल्दी बेचना मुश्किल हो सकता है।",
-      "watch": "ऑर्डर की सही रकम, और क्या ग्राहक कुछ पैसा पहले देता है।"
+      "catch": "पहला जहाज़ मिलने में 27 महीने तक लग सकते हैं।",
+      "watch": "ऑर्डर की सही रकम, और क्या ग्राहक कुछ पैसा पहले देता है।",
+      "strength_why": "ऑर्डर पक्का है और रकम ठीक-ठाक है, पर पहला जहाज़ बनने में 27 महीने तक लग सकते हैं।"
+     },
+     "strength": {
+      "amount_cr": 751,
+      "firm": "done",
+      "money": "2029-03",
+      "label": "medium",
+      "points": [
+       1,
+       2,
+       0
+      ]
+     },
+     "strength_why": "The order is confirmed and a fair size, but the first ship may take up to 27 months.",
+     "checks": {
+      "company_cr": 12941,
+      "traded_cr": 1.3,
+      "loans_cr": 1144,
+      "own_cr": 2262,
+      "loans_at": "2026-09-30",
+      "lender": false,
+      "price_times": null,
+      "price_why": "usual_loss",
+      "few": "warn",
+      "debt": "ok",
+      "cost": "warn"
      }
     },
     {
@@ -319,7 +558,7 @@
      "prev_close": 899,
      "listed_price": 899,
      "listed_at": "2026-12-24T18:50",
-     "catch": "The company has not said how much money the deal will bring in, or who the customer is. Few of its shares are traded each day, so they can be hard to sell quickly.",
+     "catch": "The company has not said how much money the deal will bring in, or who the customer is.",
      "watch": "An announcement that says how much the deal is worth and when production starts.",
      "about": "Makes electronic devices for other brands.",
      "happened": "It signed a deal to make 50,000 projectors over three years for the Indian arm of a Taiwan-based company, which it did not name.",
@@ -333,8 +572,35 @@
       "about": "दूसरे ब्रांडों के लिए इलेक्ट्रॉनिक सामान बनाती है।",
       "happened": "इसने ताइवान की एक कंपनी की भारतीय शाखा के लिए तीन साल में 50,000 प्रोजेक्टर बनाने का सौदा किया है। उस कंपनी का नाम नहीं बताया गया।",
       "how_big": "रकम नहीं बताई गई। 50,000 प्रोजेक्टर का मतलब है साल में लगभग 16,700। शेयर बाज़ार में पूरी कंपनी की कीमत लगभग ₹1,450 करोड़ है।",
-      "catch": "कंपनी ने नहीं बताया कि इस सौदे से कितना पैसा आएगा या ग्राहक कौन है। इसके कम शेयर रोज़ खरीदे-बेचे जाते हैं, इसलिए इन्हें जल्दी बेचना मुश्किल हो सकता है।",
-      "watch": "ऐसी घोषणा जो बताए कि सौदा कितने का है और काम कब शुरू होगा।"
+      "catch": "कंपनी ने नहीं बताया कि इस सौदे से कितना पैसा आएगा या ग्राहक कौन है।",
+      "watch": "ऐसी घोषणा जो बताए कि सौदा कितने का है और काम कब शुरू होगा।",
+      "strength_why": "सौदा हो चुका है, पर कंपनी ने न रकम बताई है, न शुरू होने की तारीख।"
+     },
+     "strength": {
+      "amount_cr": null,
+      "firm": "done",
+      "money": null,
+      "years": 3,
+      "label": "weak",
+      "points": [
+       0,
+       2,
+       0
+      ]
+     },
+     "strength_why": "The deal is signed, but the company gave no amount and no start date.",
+     "checks": {
+      "company_cr": 1454,
+      "traded_cr": 0.67,
+      "loans_cr": 34,
+      "own_cr": 119,
+      "loans_at": "2026-09-30",
+      "lender": false,
+      "price_times": 57.1,
+      "price_why": null,
+      "few": "warn",
+      "debt": "ok",
+      "cost": "warn"
      }
     },
     {
@@ -361,7 +627,33 @@
       "happened": "इसकी सहायक कंपनी को इस महीने डेटा सेंटर और इंटरनेट की एक बहुत बड़ी विदेशी कंपनी से कई ऑर्डर मिले हैं। उस कंपनी का नाम नहीं बताया गया।",
       "how_big": "ऑर्डर लगभग 10.8 करोड़ डॉलर, यानी करीब ₹1,000 करोड़ के हैं। यह शेयर बाज़ार में पूरी कंपनी की कीमत का लगभग 3% है। माल जून 2027 तक दिया जाएगा।",
       "catch": "कंपनी के आकार के हिसाब से ये ऑर्डर छोटे हैं, और शर्तों के तहत इनमें बदलाव हो सकता है या ये रद्द भी हो सकते हैं।",
-      "watch": "क्या अगले दो तिमाही नतीजों में बिक्री और मुनाफ़ा बढ़ता है, जब यह माल दिया जा रहा होगा।"
+      "watch": "क्या अगले दो तिमाही नतीजों में बिक्री और मुनाफ़ा बढ़ता है, जब यह माल दिया जा रहा होगा।",
+      "strength_why": "माल जल्द भेजा जाएगा, पर कंपनी के हिसाब से ऑर्डर छोटे हैं और रद्द भी हो सकते हैं।"
+     },
+     "strength": {
+      "amount_cr": 1000,
+      "firm": "chosen",
+      "money": "2027-06",
+      "label": "weak",
+      "points": [
+       0,
+       1,
+       2
+      ]
+     },
+     "strength_why": "The orders will be delivered soon, but they are small for this company and can be cancelled.",
+     "checks": {
+      "company_cr": 29685,
+      "traded_cr": 117.49,
+      "loans_cr": 864,
+      "own_cr": 4543,
+      "loans_at": "2026-09-30",
+      "lender": false,
+      "price_times": 38.6,
+      "price_why": null,
+      "few": "ok",
+      "debt": "ok",
+      "cost": "ok"
      }
     },
     {
@@ -376,7 +668,7 @@
      "about": "Makes electronic parts and devices for other companies.",
      "happened": "Its subsidiary's new factory for printed circuit boards, the boards that hold the parts inside electronic devices, is ready for production.",
      "how_big": "No amount was given for the factory's cost or expected sales. The whole company is worth about ₹18,200 crore on the stock market.",
-     "catch": "Sales from the factory are planned to begin only between January and March 2027. The share is already expensive, at about 69 times the yearly profit per share.",
+     "catch": "Sales from the factory are planned to begin only between January and March 2027.",
      "watch": "An announcement of the first customers or orders for the new factory.",
      "amount": "No amount given",
      "amount_note": "Sales planned to begin between January and March 2027",
@@ -387,8 +679,34 @@
       "about": "दूसरी कंपनियों के लिए इलेक्ट्रॉनिक पुर्ज़े और उपकरण बनाती है।",
       "happened": "इसकी सहायक कंपनी की सर्किट बोर्ड बनाने वाली नई फ़ैक्टरी काम शुरू करने के लिए तैयार है। इलेक्ट्रॉनिक सामान के अंदर के पुर्ज़े इन्हीं बोर्ड पर लगते हैं।",
       "how_big": "फ़ैक्टरी की लागत या उससे होने वाली बिक्री नहीं बताई गई। शेयर बाज़ार में पूरी कंपनी की कीमत लगभग ₹18,200 करोड़ है।",
-      "catch": "फ़ैक्टरी से बिक्री जनवरी से मार्च 2027 के बीच ही शुरू होने की योजना है। शेयर पहले से महँगा है: इसका भाव एक शेयर पर होने वाले सालाना मुनाफ़े का लगभग 69 गुना है।",
-      "watch": "नई फ़ैक्टरी के पहले ग्राहकों या ऑर्डर की घोषणा।"
+      "catch": "फ़ैक्टरी से बिक्री जनवरी से मार्च 2027 के बीच ही शुरू होने की योजना है।",
+      "watch": "नई फ़ैक्टरी के पहले ग्राहकों या ऑर्डर की घोषणा।",
+      "strength_why": "फ़ैक्टरी तैयार है और बिक्री मार्च 2027 तक शुरू होनी है, पर कोई रकम नहीं बताई गई है।"
+     },
+     "strength": {
+      "amount_cr": null,
+      "firm": "done",
+      "money": "2027-03",
+      "label": "medium",
+      "points": [
+       0,
+       2,
+       2
+      ]
+     },
+     "strength_why": "The factory is ready and sales should begin by March 2027, but no amount was given.",
+     "checks": {
+      "company_cr": 18211,
+      "traded_cr": 161.59,
+      "loans_cr": 1810,
+      "own_cr": 4908,
+      "loans_at": "2026-09-30",
+      "lender": false,
+      "price_times": 69.4,
+      "price_why": null,
+      "few": "ok",
+      "debt": "ok",
+      "cost": "warn"
      }
     }
    ],

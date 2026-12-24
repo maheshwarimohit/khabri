@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>Khabri</title>
-<meta name="claude:search" content="Khabri (खबरी), a daily watchlist of Indian (NSE) stocks picked from company filings. Each stock shows a headline and the amount in large type, then in plain words what the company does, what happened, how big it is, what to be careful about, what to look for next and the latest saved price. Step back through earlier lists. A switch at the top changes the whole page between English and Hindi (हिन्दी). Plain white page with black text and blue links. Also: stock news tracker, shortlist dashboard.">
+<meta name="claude:search" content="Khabri (खबरी), a daily watchlist of Indian (NSE) stocks picked from company filings. Each stock shows a headline and the amount in large type, then in plain words what the company does, what happened, how big it is, what to be careful about, what to look for next and the latest saved price, a news strength label (strong, medium or weak) with its reason, and warnings for few buyers and sellers, high debt or an expensive share. Step back through earlier lists. A switch at the top changes the whole page between English and Hindi (हिन्दी). Plain white page with black text and blue links. Also: stock news tracker, shortlist dashboard.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;500;600&family=Space+Grotesk:wght@600&display=swap">
 <style>
-:root,:root[data-theme]{color-scheme:light;--bg:#fff;--ink:#0b0d14;--soft:#50566a;--line:#d9dde8;--blue:#1240e0;--up:#08713f;--down:#c01f2e}
+:root,:root[data-theme]{color-scheme:light;--bg:#fff;--ink:#0b0d14;--soft:#50566a;--line:#d9dde8;--blue:#1240e0;--up:#08713f;--down:#c01f2e;--care:#9a4a00}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,"Noto Sans Devanagari",system-ui,sans-serif;overflow-x:clip}
 .band{padding:28px max(16px,calc((100vw - 1180px)/2))}
@@ -25,6 +25,8 @@ article{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1.15fr) min
 article:last-child{padding-bottom:0}
 .price{font-size:24px;line-height:1.3}.about{margin-top:4px}.lab{font-size:15px;color:var(--soft);margin-top:14px}
 .head{font-weight:600;font-size:18px;line-height:1.3}.amt{font:600 28px/1.15 "Space Grotesk",Inter,"Noto Sans Devanagari",sans-serif;color:var(--blue);margin:8px 0 4px}
+.mark{margin-top:16px}.tag{display:inline-block;font-weight:600;padding:3px 12px;border:1.5px solid var(--blue);border-radius:4px;color:var(--blue);margin-bottom:4px}.tag.strong{background:var(--blue);color:#fff}.tag.weak,.tag.unknown{border-color:#8b92a6;color:var(--soft)}
+.warn{list-style:none;margin:14px 0 0;padding:0;display:grid;grid-template-columns:minmax(0,1fr);gap:10px}.warn li{padding-left:12px;border-left:3px solid var(--line);color:var(--soft);font-size:15px}.warn .bad{border-color:var(--care);color:var(--ink);font-size:16px}.warn .bad b{color:var(--care)}
 .name{display:flex;align-items:flex-start;gap:2px;margin-top:-11px}.name time{flex:none;padding-top:7px;font-size:14px;line-height:1.35;color:var(--soft);white-space:nowrap}.name h3{padding-top:11px}.copy{flex:none;display:inline-flex;align-items:center;justify-content:center;gap:5px;min-width:44px;height:44px;padding:0 8px;color:var(--blue);background:none;border:0;border-radius:4px;cursor:pointer}.copy.ok{color:var(--up)}
 .meta{grid-column:1/-1;max-width:none;display:flex;flex-wrap:wrap;align-items:center;gap:0 24px;font-size:15px;color:var(--soft)}
 .go{display:inline-flex;align-items:center;min-height:44px}
@@ -34,6 +36,7 @@ dl{margin:0;display:grid;gap:16px;align-content:start}dt{font-weight:600}dd{marg
 html[lang=hi] :is(h1,h2,h3,.amt,.head,summary){line-height:1.35}html[lang=hi] body{line-height:1.6}
 .lang{display:flex;border:1px solid #8b92a6;border-radius:4px;overflow:hidden}.lang button{height:44px;min-width:76px;padding:0 14px;border:0;background:#fff;color:var(--ink);font:500 16px Inter,"Noto Sans Devanagari",sans-serif;cursor:pointer}.lang button[aria-pressed=true]{background:var(--blue);color:#fff}.lang button:focus-visible{outline-offset:-4px;outline-color:currentColor}
 .new{color:var(--blue)}
+#rules{margin-top:8px;max-width:75ch}
 .zone{border-top:1px solid var(--line)}
 #old{margin-top:18px;border-collapse:collapse;width:100%}
 #old th,#old td{text-align:left;padding:10px 12px 10px 0;border-bottom:1px solid var(--line);vertical-align:top}
@@ -53,10 +56,11 @@ article,article dl{grid-template-columns:minmax(0,1fr)}#old{font-size:14px}}
 <nav aria-label="Choose a day"><button id="prev" aria-label="Earlier list">‹</button><select id="day" aria-label="List date"></select><button id="next" aria-label="Later list">›</button><a id="again" href="https://claude.ai/artifact/QAYcabFzdGCPN5hBJAqJf7" target="_blank" rel="noopener" data-t="refresh">Refresh</a></nav></header>
 <main>
 <div class="band" id="stale" role="status" hidden><p data-t="newer">A newer update should be ready.</p><a id="latest" href="https://claude.ai/artifact/QAYcabFzdGCPN5hBJAqJf7" target="_blank" rel="noopener" data-t="latest">Show the latest</a></div>
-<section class="band" id="top"><h2 id="find">Loading the list…</h2><p id="when"></p></section>
+<section class="band" id="top"><h2 id="find">Loading the list…</h2><p id="when"></p><p id="meaning" data-t="meaning">"News strength" describes the news itself. It does not say whether the price will rise.</p></section>
 <section class="band" id="stocks" aria-label="Stocks"></section>
 <section class="band zone" id="past"><h2 data-t="earlier">Earlier lists</h2><p id="sum" style="margin-top:8px"></p>
 <table id="old"><thead><tr><th data-t="date">Date</th><th data-t="stock">Stock</th><th data-t="news">News</th></tr></thead><tbody></tbody></table></section>
+<section class="band zone" id="how"><details><summary data-t="how">How we decide news strength and warnings</summary><dl id="rules"></dl></details></section>
 <section class="band zone" id="outs"><details><summary data-t="left">News we looked at but did not add</summary><ul></ul></details></section>
 </main>
 <div id="toast" role="status"></div>
@@ -78,6 +82,21 @@ en:{title:'Khabri',refresh:'Refresh',newer:'A newer update should be ready.',lat
  price:'Price of one share',noprice:'No price saved',same:t=>`No change on ${t}`,up:(n,t)=>`Up ${n}% on ${t}`,down:(n,t)=>`Down ${n}% on ${t}`,live:'See the live price',
  happened:'What happened',big:'How big is it?',care:'Be careful',next:'What to look for next',read:"Read the company's announcement",
  filed:t=>`Company announced it on ${t}`,added:t=>`Added to this page on ${t}`,isnew:'(new)',empty:'Nothing here yet. When the next list arrives, this one moves here.',
+ meaning:'"News strength" describes the news itself. It does not say whether the price will rise.',
+ force:{strong:'News strength: Strong',medium:'News strength: Medium',weak:'News strength: Weak',unknown:'News strength: not available yet'},
+ few:n=>['Few buyers and sellers',`Only about ₹${n} crore of its shares are traded on a usual day, so it can be hard to sell quickly.`],
+ debt:(a,b,d)=>['High debt',b?`On ${d}, its loans were ₹${a} crore. That is more than the owners' own money in the company, ₹${b} crore.`:`On ${d}, its loans were ₹${a} crore, and losses had used up all of the owners' own money in the company.`],
+ cost:n=>['Expensive share',`The price is about ${n} times the yearly profit per share.`],costtax:n=>['Expensive share',`The price is about ${n} times the usual yearly profit per share, even before tax.`],
+ loss:['Expensive share','The company lost money over the last year, so there is no profit behind the price.'],usual_loss:['Expensive share','Its usual business lost money over the last year. It shows a profit only because of other items, such as one-time gains or tax adjustments.'],
+ names:{few:'few buyers and sellers',debt:'high debt',cost:'an expensive share'},fine:a=>`No warning for ${a}.`,or:' or ',
+ miss:{few:'Buyers and sellers: figure not available.',debt:'Debt: figure not available.',cost:'Whether the share is expensive: figure not available.',no_year:'Whether the share is expensive: not available, because NSE does not have a full year of its results.',one_time:'Whether the share is expensive: cannot be judged, because its profit last year was unusual.',lender:'Debt: not checked, because lending borrowed money is its business.'},
+ how:'How we decide news strength and warnings',
+ rules:[['News strength','Every news gets up to 2 points for each of three things. Is the amount large next to what the whole company is worth (5% or more gets 1 point, 20% or more gets 2; for a long deal we count only three years of it)? Is the deal final? Does the money start within a year?'],
+  ['Strong, Medium or Weak','Strong needs at least 5 of the 6 points and a large amount. Medium needs at least 3 points, or 4 if the amount is small or not given. Anything less is Weak. For company results, we look at how much profit and sales grew instead of an amount.'],
+  ['Few buyers and sellers','Less than ₹2 crore of its shares were traded on NSE on a usual day in the 20 trading days before the news.'],
+  ['High debt',"The company's loans are as large as, or larger than, the owners' own money in it, in its latest half-year accounts."],
+  ['Expensive share','The price is 50 times the yearly profit per share or more, or the company is losing money. We use the price before the news.'],
+  ['When a figure is missing','We say so. We never guess.']],
  copy:n=>`Copy the name ${n}`,copied:n=>`Copied: ${n}`,nocopy:'Could not copy. Press and hold the name to copy it.',prev:'Earlier list',nxt:'Later list',pick:'List date'},
 hi:{title:'खबरी',refresh:'ताज़ा करें',newer:'नई जानकारी आ चुकी होगी।',latest:'नई सूची देखें',earlier:'पुरानी सूचियाँ',date:'तारीख',stock:'शेयर',news:'खबर',left:'जो खबरें देखीं, पर सूची में नहीं जोड़ीं',
  foot1:'यह सिर्फ नज़र रखने के लिए शेयरों की सूची है, खरीदने की सलाह नहीं। हमने पुराने भावों पर ऐसी खबरों को जाँचा, तो बाज़ार खुलते ही खरीदने से औसतन फ़ायदा नहीं हुआ।',
@@ -88,6 +107,21 @@ hi:{title:'खबरी',refresh:'ताज़ा करें',newer:'नई �
  price:'एक शेयर का भाव',noprice:'भाव उपलब्ध नहीं',same:t=>`${t} को कोई बदलाव नहीं`,up:(n,t)=>`${t} को ${n}% बढ़ा`,down:(n,t)=>`${t} को ${n}% गिरा`,live:'अभी का भाव देखें',
  happened:'क्या हुआ',big:'यह कितना बड़ा है?',care:'ध्यान रखें',next:'आगे क्या देखें',read:'कंपनी की घोषणा पढ़ें (अंग्रेज़ी में)',
  filed:t=>`कंपनी ने बताया: ${t}`,added:t=>`इस पेज पर जोड़ा गया: ${t}`,isnew:'(नया)',empty:'यहाँ अभी कुछ नहीं है। अगली सूची आने पर यह सूची यहाँ आ जाएगी।',
+ meaning:'"खबर की ताकत" सिर्फ खबर के बारे में बताती है। इसका मतलब यह नहीं कि भाव बढ़ेगा।',
+ force:{strong:'खबर की ताकत: मज़बूत',medium:'खबर की ताकत: मध्यम',weak:'खबर की ताकत: कमज़ोर',unknown:'खबर की ताकत: अभी उपलब्ध नहीं'},
+ few:n=>['खरीदने-बेचने वाले कम',`आम दिन में इसके सिर्फ लगभग ₹${n} करोड़ के शेयर खरीदे-बेचे जाते हैं, इसलिए जल्दी बेचना मुश्किल हो सकता है।`],
+ debt:(a,b,d)=>['कर्ज़ ज़्यादा',b?`${d} को कंपनी पर ₹${a} करोड़ का कर्ज़ था। यह कंपनी में लगे मालिकों के अपने पैसे (₹${b} करोड़) से ज़्यादा है।`:`${d} को कंपनी पर ₹${a} करोड़ का कर्ज़ था, और घाटे में मालिकों का अपना सारा पैसा खत्म हो चुका था।`],
+ cost:n=>['शेयर महँगा',`इसका भाव एक शेयर पर होने वाले सालाना मुनाफ़े का लगभग ${n} गुना है।`],costtax:n=>['शेयर महँगा',`इसका भाव एक शेयर पर होने वाले आम सालाना मुनाफ़े का लगभग ${n} गुना है, वह भी टैक्स काटने से पहले।`],
+ loss:['शेयर महँगा','पिछले एक साल में कंपनी को घाटा हुआ है, यानी इस भाव के पीछे कोई मुनाफ़ा नहीं है।'],usual_loss:['शेयर महँगा','पिछले एक साल में इसके रोज़ के कारोबार में घाटा हुआ है। मुनाफ़ा सिर्फ दूसरी वजहों से दिख रहा है, जैसे एक बार की कमाई या टैक्स का हिसाब।'],
+ names:{few:'कम खरीदने-बेचने वाले',debt:'ज़्यादा कर्ज़',cost:'महँगा शेयर'},fine:a=>`इनकी कोई चेतावनी नहीं: ${a}।`,or:', ',
+ miss:{few:'खरीदने-बेचने वाले कितने हैं: आँकड़ा उपलब्ध नहीं।',debt:'कर्ज़: आँकड़ा उपलब्ध नहीं।',cost:'शेयर महँगा है या नहीं: आँकड़ा उपलब्ध नहीं।',no_year:'शेयर महँगा है या नहीं: पता नहीं, क्योंकि NSE पर इसके पूरे एक साल के नतीजे नहीं हैं।',one_time:'शेयर महँगा है या नहीं: कह नहीं सकते, क्योंकि पिछले साल का मुनाफ़ा आम सालों जैसा नहीं था।',lender:'कर्ज़: नहीं जाँचा, क्योंकि उधार लेकर कर्ज़ देना ही इसका कारोबार है।'},
+ how:'खबर की ताकत और चेतावनी हम कैसे तय करते हैं',
+ rules:[['खबर की ताकत','हर खबर को तीन बातों पर 2-2 अंक तक मिलते हैं। क्या रकम पूरी कंपनी की कीमत के हिसाब से बड़ी है (5% या ज़्यादा पर 1 अंक, 20% या ज़्यादा पर 2; लंबे सौदे के सिर्फ तीन साल गिनते हैं)? क्या सौदा पक्का है? क्या पैसा एक साल के अंदर आने लगेगा?'],
+  ['मज़बूत, मध्यम या कमज़ोर','मज़बूत के लिए 6 में से कम से कम 5 अंक और बड़ी रकम चाहिए। मध्यम के लिए कम से कम 3 अंक चाहिए, और रकम छोटी हो या न बताई गई हो तो 4। इससे कम हो तो कमज़ोर। कंपनी के नतीजों में रकम की जगह यह देखते हैं कि मुनाफ़ा और बिक्री कितनी बढ़ी।'],
+  ['खरीदने-बेचने वाले कम','खबर से पहले के 20 कारोबारी दिनों में, आम दिन में NSE पर इसके ₹2 करोड़ से कम के शेयर खरीदे-बेचे गए।'],
+  ['कर्ज़ ज़्यादा','कंपनी के पिछले छमाही हिसाब में उसका कर्ज़ मालिकों के अपने पैसे के बराबर या उससे ज़्यादा है।'],
+  ['शेयर महँगा','भाव एक शेयर पर होने वाले सालाना मुनाफ़े का 50 गुना या ज़्यादा है, या कंपनी घाटे में है। हम खबर से पहले का भाव लेते हैं।'],
+  ['जब कोई आँकड़ा न मिले','हम साफ़ बता देते हैं। अंदाज़ा कभी नहीं लगाते।']],
  copy:n=>`${n} नाम कॉपी करें`,copied:n=>`कॉपी हो गया: ${n}`,nocopy:'कॉपी नहीं हुआ। नाम को दबाकर रखें और कॉपी करें।',prev:'पिछली सूची',nxt:'अगली सूची',pick:'सूची की तारीख'}};
 const PAGE='https://claude.ai/artifact/QAYcabFzdGCPN5hBJAqJf7';
 let lang='en',t=T.en;
@@ -101,6 +135,20 @@ const tm=s=>{const[h,m]=s.slice(11,16).split(':').map(Number),c=(h%12||12)+':'+S
 const when=(s,j=', ')=>dt(s)+j+tm(s);
 let D,at=0;
 const px=s=>D.prices[s.symbol];
+// Older saved data may have no strength or checks: then the card simply leaves them out.
+const force=s=>{const f=t.force[s.strength?.label];return f?`<div class="mark"><span class="tag ${s.strength.label}">${f}</span><p>${e(tr(s,'strength_why'))}</p></div>`:''};
+const cr=n=>Number(n).toLocaleString('en-IN',{maximumFractionDigits:1});
+function warns(s){
+ const c=s.checks;if(!c)return '';
+ const bad=[],miss=[],fine=[];
+ for(const k of['few','debt','cost']){
+  if(c[k]=='ok')fine.push(t.names[k]);
+  else if(c[k]=='warn')bad.push(k=='few'?t.few(cr(c.traded_cr)):k=='debt'?t.debt(cr(c.loans_cr),c.own_cr>0?cr(c.own_cr):'',dt(c.loans_at)):t[c.price_why]||(c.price_why=='one_time'?t.costtax:t.cost)(Math.round(c.price_times)));
+  else miss.push(t.miss[k=='cost'&&c.price_why||c[k]]||t.miss[k]);
+ }
+ return '<ul class="warn">'+bad.map(([a,b])=>`<li class="bad"><b>${e(a)}</b><br>${e(b)}</li>`).join('')+miss.map(m=>`<li>${e(m)}</li>`).join('')
+  +(fine.length?`<li>${e(t.fine(fine.length>1?fine.slice(0,-1).join(', ')+t.or+fine.at(-1):fine[0]))}</li>`:'')+'</ul>';
+}
 function show(){
  const L=D.lists[at],S=[...L.stocks].sort((a,b)=>b.listed_at.localeCompare(a.listed_at));
  $('day').value=at;$('prev').disabled=at>=D.lists.length-1;$('next').disabled=at<=0;
@@ -109,7 +157,7 @@ function show(){
  $('when').textContent=[t.intro,lang=='hi'&&L.note_hi||L.note,D.checked?t.checked(when(D.checked,t.at)):'',last?t.priced(when(last,t.at)):''].filter(Boolean).join(' ');
  $('stocks').hidden=!S.length;
  $('stocks').innerHTML=S.map(s=>{const p=px(s),m=p&&p.prev?(p.price/p.prev-1)*100:null,c=m==null?'':cls(m);return `<article><div><div class="name"><h3>${e(s.name)}</h3><button class="copy" data-n="${e(s.name)}" aria-label="${e(t.copy(s.name))}"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="1.5"/><path d="M4.5 13H3V3h10v1.5"/></svg></button><time datetime="${e(s.filed)}+05:30" aria-label="${e(t.filed(when(s.filed)))}">${dt(s.filed)}<br>${tm(s.filed)}</time></div><p class="about">${e(tr(s,'about'))}</p><p class="lab">${t.price}</p><p class="price num">${p?rs(p.price):t.noprice}</p>${c?`<p class="${c}">${t[c=='flat'?'same':c](...(c=='flat'?[]:[Math.abs(m).toFixed(1)]),dt(p.at))}</p>`:''}<a class="go" href="https://www.nseindia.com/get-quotes/equity?symbol=${encodeURIComponent(s.symbol)}" target="_blank" rel="noopener">${t.live}</a></div>
-<div class="lead"><p class="head">${e(tr(s,'news'))}</p><p class="amt">${e(tr(s,'amount'))}</p><p>${e(tr(s,'amount_note'))}</p></div>
+<div class="lead"><p class="head">${e(tr(s,'news'))}</p><p class="amt">${e(tr(s,'amount'))}</p><p>${e(tr(s,'amount_note'))}</p>${force(s)}${warns(s)}</div>
 <dl><div><dt>${t.happened}</dt><dd>${e(tr(s,'happened'))}</dd></div><div><dt>${t.big}</dt><dd>${e(tr(s,'how_big'))}</dd></div></dl>
 <dl><div><dt>${t.care}</dt><dd>${e(tr(s,'catch'))}</dd></div><div><dt>${t.next}</dt><dd>${e(tr(s,'watch'))}</dd></div></dl>
 <p class="meta"><a class="go" href="${url(s.link)}" target="_blank" rel="noopener">${t.read}</a><span>${t.filed(when(s.filed))}</span><span>${t.added(when(s.listed_at))}${s.listed_at==D.checked?' <b class="new">'+t.isnew+'</b>':''}</span></p></article>`}).join('');
@@ -129,6 +177,7 @@ function words(){
  t=T[lang];document.documentElement.lang=lang;
  for(const x of document.querySelectorAll('[data-t]'))x.textContent=t[x.dataset.t];
  for(const l of['en','hi'])$('to-'+l).setAttribute('aria-pressed',l==lang);
+ $('rules').innerHTML=t.rules.map(([a,b])=>`<div><dt>${e(a)}</dt><dd>${e(b)}</dd></div>`).join('');
  $('prev').setAttribute('aria-label',t.prev);$('next').setAttribute('aria-label',t.nxt);$('day').setAttribute('aria-label',t.pick);
  $('again').href=$('latest').href=PAGE+'#'+lang;
  if(D){$('day').innerHTML=D.lists.map((l,i)=>`<option value="${i}">${dt(l.date,1)}</option>`).join('');past();show()}
