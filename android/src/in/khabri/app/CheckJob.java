@@ -13,5 +13,6 @@ public final class CheckJob extends JobService {
         return true;
     }
 
-    @Override public boolean onStopJob(JobParameters p) { return false; }
+    /** Stopped before it finished: ask Android to run it again soon. */
+    @Override public boolean onStopJob(JobParameters p) { return true; }
 }

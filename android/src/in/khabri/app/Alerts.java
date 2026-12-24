@@ -25,7 +25,7 @@ import org.json.JSONObject;
 
 /** Looks for stocks that were not on the list before and shows one notification for each. */
 final class Alerts {
-    private static final String DAY = "new", NIGHT = "night";
+    private static final String DAY = "new2", NIGHT = "night";
     private static final TimeZone INDIA = TimeZone.getTimeZone("Asia/Kolkata");
     // Minutes after midnight, India time, a little after each update is published.
     private static final int[] READY = {20, 555, 740, 980, 1160, 1280};
@@ -112,7 +112,10 @@ final class Alerts {
     private static void post(Context c, int id, String title, String line, String full) {
         NotificationManager nm = c.getSystemService(NotificationManager.class);
         boolean hi = hindi(c);
-        nm.createNotificationChannel(new NotificationChannel(DAY, hi ? "नए शेयर" : "New stocks", NotificationManager.IMPORTANCE_HIGH));
+        nm.deleteNotificationChannel("new"); // 1.3 and older: no vibration, and Android never lets an app change that later
+        NotificationChannel day = new NotificationChannel(DAY, hi ? "नए शेयर" : "New stocks", NotificationManager.IMPORTANCE_HIGH);
+        day.enableVibration(true);
+        nm.createNotificationChannel(day);
         nm.createNotificationChannel(new NotificationChannel(NIGHT, hi ? "नए शेयर, रात में (बिना आवाज़)" : "New stocks at night (silent)", NotificationManager.IMPORTANCE_LOW));
         int hour = Calendar.getInstance(INDIA).get(Calendar.HOUR_OF_DAY);
         PendingIntent open = PendingIntent.getActivity(c, 0,
