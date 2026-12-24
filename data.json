@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-24T18:50",
+ "checked": "2026-12-24T20:50",
  "prices": {
   "AEROFLEX": {
    "price": 531.1,
@@ -49,6 +49,16 @@
   "PANACHE": {
    "price": 899,
    "prev": 894.5,
+   "at": "2026-12-24T16:00"
+  },
+  "KAYNES": {
+   "price": 2709,
+   "prev": 2694,
+   "at": "2026-12-24T16:00"
+  },
+  "STLTECH": {
+   "price": 577.2,
+   "prev": 560.05,
    "at": "2026-12-24T16:00"
   }
  },
@@ -326,6 +336,60 @@
       "catch": "कंपनी ने नहीं बताया कि इस सौदे से कितना पैसा आएगा या ग्राहक कौन है। इसके कम शेयर रोज़ खरीदे-बेचे जाते हैं, इसलिए इन्हें जल्दी बेचना मुश्किल हो सकता है।",
       "watch": "ऐसी घोषणा जो बताए कि सौदा कितने का है और काम कब शुरू होगा।"
      }
+    },
+    {
+     "symbol": "STLTECH",
+     "name": "Sterlite Technologies",
+     "news": "New orders for data centre cables and connectors",
+     "filed": "2026-12-24T19:03",
+     "link": "https://nsearchives.nseindia.in/corporate/STLTECH_24122026190247_SE_Intimation_NSE.pdf",
+     "prev_close": 577.2,
+     "listed_price": 577.2,
+     "listed_at": "2026-12-24T20:50",
+     "about": "Makes optical fibre cables and the parts that connect them.",
+     "happened": "Its subsidiary received several orders this month from a very large data centre and internet company abroad, which it did not name.",
+     "how_big": "The orders are worth about USD 108 million, or roughly ₹1,000 crore. That is about 3% of what the whole company is worth on the stock market. The goods will be delivered by June 2027.",
+     "catch": "The orders are small next to the size of the company, and the terms allow for changes or cancellation.",
+     "watch": "Whether sales and profit rise in the next two quarterly results, while these goods are being delivered.",
+     "amount": "₹1,000 crore orders",
+     "amount_note": "About 3% of what the company is worth, due by June 2027",
+     "hi": {
+      "news": "डेटा सेंटर के केबल और कनेक्टर के नए ऑर्डर",
+      "amount": "₹1,000 करोड़ के ऑर्डर",
+      "amount_note": "कंपनी की कुल कीमत का लगभग 3%, जून 2027 तक सप्लाई",
+      "about": "ऑप्टिकल फ़ाइबर केबल और उन्हें जोड़ने वाले पुर्ज़े बनाती है।",
+      "happened": "इसकी सहायक कंपनी को इस महीने डेटा सेंटर और इंटरनेट की एक बहुत बड़ी विदेशी कंपनी से कई ऑर्डर मिले हैं। उस कंपनी का नाम नहीं बताया गया।",
+      "how_big": "ऑर्डर लगभग 10.8 करोड़ डॉलर, यानी करीब ₹1,000 करोड़ के हैं। यह शेयर बाज़ार में पूरी कंपनी की कीमत का लगभग 3% है। माल जून 2027 तक दिया जाएगा।",
+      "catch": "कंपनी के आकार के हिसाब से ये ऑर्डर छोटे हैं, और शर्तों के तहत इनमें बदलाव हो सकता है या ये रद्द भी हो सकते हैं।",
+      "watch": "क्या अगले दो तिमाही नतीजों में बिक्री और मुनाफ़ा बढ़ता है, जब यह माल दिया जा रहा होगा।"
+     }
+    },
+    {
+     "symbol": "KAYNES",
+     "name": "Kaynes Technology",
+     "news": "New circuit board factory is ready to start",
+     "filed": "2026-12-24T19:21",
+     "link": "https://nsearchives.nseindia.in/corporate/KAYNESTECH_24122026192041_PressreleasePlant.pdf",
+     "prev_close": 2709,
+     "listed_price": 2709,
+     "listed_at": "2026-12-24T20:50",
+     "about": "Makes electronic parts and devices for other companies.",
+     "happened": "Its subsidiary's new factory for printed circuit boards, the boards that hold the parts inside electronic devices, is ready for production.",
+     "how_big": "No amount was given for the factory's cost or expected sales. The whole company is worth about ₹18,200 crore on the stock market.",
+     "catch": "Sales from the factory are planned to begin only between January and March 2027. The share is already expensive, at about 69 times the yearly profit per share.",
+     "watch": "An announcement of the first customers or orders for the new factory.",
+     "amount": "No amount given",
+     "amount_note": "Sales planned to begin between January and March 2027",
+     "hi": {
+      "news": "सर्किट बोर्ड की नई फ़ैक्टरी शुरू होने को तैयार",
+      "amount": "रकम नहीं बताई गई",
+      "amount_note": "बिक्री जनवरी से मार्च 2027 के बीच शुरू करने की योजना",
+      "about": "दूसरी कंपनियों के लिए इलेक्ट्रॉनिक पुर्ज़े और उपकरण बनाती है।",
+      "happened": "इसकी सहायक कंपनी की सर्किट बोर्ड बनाने वाली नई फ़ैक्टरी काम शुरू करने के लिए तैयार है। इलेक्ट्रॉनिक सामान के अंदर के पुर्ज़े इन्हीं बोर्ड पर लगते हैं।",
+      "how_big": "फ़ैक्टरी की लागत या उससे होने वाली बिक्री नहीं बताई गई। शेयर बाज़ार में पूरी कंपनी की कीमत लगभग ₹18,200 करोड़ है।",
+      "catch": "फ़ैक्टरी से बिक्री जनवरी से मार्च 2027 के बीच ही शुरू होने की योजना है। शेयर पहले से महँगा है: इसका भाव एक शेयर पर होने वाले सालाना मुनाफ़े का लगभग 69 गुना है।",
+      "watch": "नई फ़ैक्टरी के पहले ग्राहकों या ऑर्डर की घोषणा।"
+     }
     }
    ],
    "left_out": [
@@ -378,6 +442,11 @@
      "name": "Waaree Renewable Technologies",
      "why": "Its subsidiary won a power line order, but the company did not say how much it is worth.",
      "why_hi": "इसकी सहायक कंपनी को बिजली की लाइन बनाने का ऑर्डर मिला, पर रकम नहीं बताई गई।"
+    },
+    {
+     "name": "TruAlt Bioenergy",
+     "why": "The government approved up to ₹75 crore of help for its gas plants in principle, but it is paid in stages and only if targets are met. The share price had already risen a lot on 24 December.",
+     "why_hi": "सरकार ने इसके गैस प्लांट के लिए ₹75 करोड़ तक की मदद को शुरुआती मंज़ूरी दी है, पर पैसा किस्तों में और लक्ष्य पूरे होने पर ही मिलेगा। शेयर का भाव 24 दिसंबर को पहले ही काफी बढ़ चुका था।"
     }
    ],
    "note_hi": "ये शेयर खबर आने के बाद जोड़े गए, इसलिए ज़्यादातर के भाव पहले ही बदल चुके थे।"
