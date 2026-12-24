@@ -92,21 +92,25 @@
       "how_big": "पूरा ऑर्डर टैक्स मिलाकर ₹5,601 करोड़ का है। यह शेयर बाज़ार में पूरी कंपनी की कीमत (लगभग ₹2,860 करोड़) का करीब दोगुना है।",
       "catch": "इस ऑर्डर में एक साझेदार भी है, और कंपनी ने नहीं बताया कि उसका अपना हिस्सा कितना है। यह शुरुआती ऑर्डर पत्र है, और इसमें काम पूरा होने की तारीख नहीं दी गई है।",
       "watch": "कंपनी की ऐसी घोषणा, जिसमें उसका हिस्सा और काम पूरा होने की तारीख बताई जाए।",
-      "strength_why": "ऑर्डर बहुत बड़ा है, पर इसमें Bondada का हिस्सा और काम की तारीखें पता नहीं हैं।"
+      "strength_why": "ऑर्डर इतना बड़ा है कि छोटा हिस्सा भी मायने रखेगा, पर अभी यह सिर्फ शुरुआती ऑर्डर पत्र है।"
      },
      "strength": {
       "amount_cr": 5601,
       "firm": "chosen",
       "money": null,
       "share_unknown": true,
-      "label": "weak",
+      "label": "medium",
       "points": [
-       1,
+       2,
        1,
        0
+      ],
+      "missing": [
+       "share",
+       "money"
       ]
      },
-     "strength_why": "The order is very large, but Bondada's share of it and the dates are not known.",
+     "strength_why": "The order is so large that even a small share would matter, but it is an early order letter.",
      "checks": {
       "company_cr": 2651,
       "traded_cr": 3.01,
@@ -158,6 +162,9 @@
        1,
        2,
        0
+      ],
+      "missing": [
+       "money"
       ]
      },
      "strength_why": "The deal is signed and large, but it is spread over 15 years and has no start date.",
@@ -211,7 +218,8 @@
        2,
        2,
        2
-      ]
+      ],
+      "missing": []
      },
      "strength_why": "The amount is large for this company, the sale is complete and the money has been received.",
      "checks": {
@@ -264,6 +272,9 @@
        0,
        0,
        0
+      ],
+      "missing": [
+       "money"
       ]
      },
      "strength_why": "The amount is small for this company, and shareholders must still approve it.",
@@ -317,7 +328,8 @@
        0,
        2,
        2
-      ]
+      ],
+      "missing": []
      },
      "strength_why": "The tax is final and already applies, but nobody has said how much money it will bring the company.",
      "checks": {
@@ -372,7 +384,8 @@
        1,
        2,
        2
-      ]
+      ],
+      "missing": []
      },
      "strength_why": "It moved from a loss to a profit, but its sales grew by a modest 15%.",
      "checks": {
@@ -426,7 +439,8 @@
        1,
        1,
        1
-      ]
+      ],
+      "missing": []
      },
      "strength_why": "The amount is a fair size for this company, but supplies start only in January 2028.",
      "checks": {
@@ -479,7 +493,8 @@
        1,
        1,
        2
-      ]
+      ],
+      "missing": []
      },
      "strength_why": "The amount is a fair size for this company, and the work must finish by July 2027.",
      "checks": {
@@ -532,7 +547,8 @@
        1,
        2,
        0
-      ]
+      ],
+      "missing": []
      },
      "strength_why": "The order is confirmed and a fair size, but the first ship may take up to 27 months.",
      "checks": {
@@ -586,6 +602,9 @@
        0,
        2,
        0
+      ],
+      "missing": [
+       "money"
       ]
      },
      "strength_why": "The deal is signed, but the company gave no amount and no start date.",
@@ -639,7 +658,8 @@
        0,
        1,
        2
-      ]
+      ],
+      "missing": []
      },
      "strength_why": "The orders will be delivered soon, but they are small for this company and can be cancelled.",
      "checks": {
@@ -692,7 +712,8 @@
        0,
        2,
        2
-      ]
+      ],
+      "missing": []
      },
      "strength_why": "The factory is ready and sales should begin by March 2027, but no amount was given.",
      "checks": {

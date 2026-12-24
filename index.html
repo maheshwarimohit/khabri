@@ -26,6 +26,7 @@ article:last-child{padding-bottom:0}
 .price{font-size:24px;line-height:1.3}.about{margin-top:4px}.lab{font-size:15px;color:var(--soft);margin-top:14px}
 .head{font-weight:600;font-size:18px;line-height:1.3}.amt{font:600 28px/1.15 "Space Grotesk",Inter,"Noto Sans Devanagari",sans-serif;color:var(--blue);margin:8px 0 4px}
 .mark{margin-top:16px}.tag{display:inline-block;font-weight:600;padding:3px 12px;border:1.5px solid var(--blue);border-radius:4px;color:var(--blue);margin-bottom:4px}.tag.strong{background:var(--blue);color:#fff}.tag.weak,.tag.unknown{border-color:#8b92a6;color:var(--soft)}
+.gap{font-weight:600;font-size:15px;color:var(--care)}
 .warn{list-style:none;margin:14px 0 0;padding:0;display:grid;grid-template-columns:minmax(0,1fr);gap:10px}.warn li{padding-left:12px;border-left:3px solid var(--line);color:var(--soft);font-size:15px}.warn .bad{border-color:var(--care);color:var(--ink);font-size:16px}.warn .bad b{color:var(--care)}
 .name{display:flex;align-items:flex-start;gap:2px;margin-top:-11px}.name time{flex:none;padding-top:7px;font-size:14px;line-height:1.35;color:var(--soft);white-space:nowrap}.name h3{padding-top:11px}.copy{flex:none;display:inline-flex;align-items:center;justify-content:center;gap:5px;min-width:44px;height:44px;padding:0 8px;color:var(--blue);background:none;border:0;border-radius:4px;cursor:pointer}.copy.ok{color:var(--up)}
 .meta{grid-column:1/-1;max-width:none;display:flex;flex-wrap:wrap;align-items:center;gap:0 24px;font-size:15px;color:var(--soft)}
@@ -83,7 +84,7 @@ en:{title:'Khabri',refresh:'Refresh',newer:'A newer update should be ready.',lat
  happened:'What happened',big:'How big is it?',care:'Be careful',next:'What to look for next',read:"Read the company's announcement",
  filed:t=>`Company announced it on ${t}`,added:t=>`Added to this page on ${t}`,isnew:'(new)',empty:'Nothing here yet. When the next list arrives, this one moves here.',
  meaning:'"News strength" describes the news itself. It does not say whether the price will rise.',
- force:{strong:'News strength: Strong',medium:'News strength: Medium',weak:'News strength: Weak',unknown:'News strength: not available yet'},
+ force:{strong:'News strength: Strong',medium:'News strength: Medium',weak:'News strength: Weak',unknown:'News strength: not available yet'},gaps:a=>'Details missing: '+a.map(k=>({share:"the company's share",money:'when the money starts'})[k]).join(' and '),
  few:n=>['Few buyers and sellers',`Only about ₹${n} crore of its shares are traded on a usual day, so it can be hard to sell quickly.`],
  debt:(a,b,d)=>['High debt',b?`On ${d}, its loans were ₹${a} crore. That is more than the owners' own money in the company, ₹${b} crore.`:`On ${d}, its loans were ₹${a} crore, and losses had used up all of the owners' own money in the company.`],
  cost:n=>['Expensive share',`The price is about ${n} times the yearly profit per share.`],costtax:n=>['Expensive share',`The price is about ${n} times the usual yearly profit per share, even before tax.`],
@@ -92,7 +93,7 @@ en:{title:'Khabri',refresh:'Refresh',newer:'A newer update should be ready.',lat
  miss:{few:'Buyers and sellers: figure not available.',debt:'Debt: figure not available.',cost:'Whether the share is expensive: figure not available.',no_year:'Whether the share is expensive: not available, because NSE does not have a full year of its results.',one_time:'Whether the share is expensive: cannot be judged, because its profit last year was unusual.',lender:'Debt: not checked, because lending borrowed money is its business.'},
  how:'How we decide news strength and warnings',
  rules:[['News strength','Every news gets up to 2 points for each of three things. Is the amount large next to what the whole company is worth (5% or more gets 1 point, 20% or more gets 2; for a long deal we count only three years of it)? Is the deal final? Does the money start within a year?'],
-  ['Strong, Medium or Weak','Strong needs at least 5 of the 6 points and a large amount. Medium needs at least 3 points, or 4 if the amount is small or not given. Anything less is Weak. For company results, we look at how much profit and sales grew instead of an amount.'],
+  ['Strong, Medium or Weak','Strong needs at least 5 of the 6 points and a large amount. Medium needs at least 3 points, or 4 if the amount is small or not given. Anything less is Weak. If a company shares an order and does not say how much is its own, it loses a point for size, unless even a 10% share would be large enough. "Details missing" means the company has not told us something, not that the news is bad. For company results, we look at how much profit and sales grew instead of an amount.'],
   ['Few buyers and sellers','Less than ₹2 crore of its shares were traded on NSE on a usual day in the 20 trading days before the news.'],
   ['High debt',"The company's loans are as large as, or larger than, the owners' own money in it, in its latest half-year accounts."],
   ['Expensive share','The price is 50 times the yearly profit per share or more, or the company is losing money. We use the price before the news.'],
@@ -108,7 +109,7 @@ hi:{title:'खबरी',refresh:'ताज़ा करें',newer:'नई �
  happened:'क्या हुआ',big:'यह कितना बड़ा है?',care:'ध्यान रखें',next:'आगे क्या देखें',read:'कंपनी की घोषणा पढ़ें (अंग्रेज़ी में)',
  filed:t=>`कंपनी ने बताया: ${t}`,added:t=>`इस पेज पर जोड़ा गया: ${t}`,isnew:'(नया)',empty:'यहाँ अभी कुछ नहीं है। अगली सूची आने पर यह सूची यहाँ आ जाएगी।',
  meaning:'"खबर की ताकत" सिर्फ खबर के बारे में बताती है। इसका मतलब यह नहीं कि भाव बढ़ेगा।',
- force:{strong:'खबर की ताकत: मज़बूत',medium:'खबर की ताकत: मध्यम',weak:'खबर की ताकत: कमज़ोर',unknown:'खबर की ताकत: अभी उपलब्ध नहीं'},
+ force:{strong:'खबर की ताकत: मज़बूत',medium:'खबर की ताकत: मध्यम',weak:'खबर की ताकत: कमज़ोर',unknown:'खबर की ताकत: अभी उपलब्ध नहीं'},gaps:a=>'जानकारी अधूरी: '+a.map(k=>({share:'कंपनी का हिस्सा',money:'पैसा कब से आएगा'})[k]).join(' और '),
  few:n=>['खरीदने-बेचने वाले कम',`आम दिन में इसके सिर्फ लगभग ₹${n} करोड़ के शेयर खरीदे-बेचे जाते हैं, इसलिए जल्दी बेचना मुश्किल हो सकता है।`],
  debt:(a,b,d)=>['कर्ज़ ज़्यादा',b?`${d} को कंपनी पर ₹${a} करोड़ का कर्ज़ था। यह कंपनी में लगे मालिकों के अपने पैसे (₹${b} करोड़) से ज़्यादा है।`:`${d} को कंपनी पर ₹${a} करोड़ का कर्ज़ था, और घाटे में मालिकों का अपना सारा पैसा खत्म हो चुका था।`],
  cost:n=>['शेयर महँगा',`इसका भाव एक शेयर पर होने वाले सालाना मुनाफ़े का लगभग ${n} गुना है।`],costtax:n=>['शेयर महँगा',`इसका भाव एक शेयर पर होने वाले आम सालाना मुनाफ़े का लगभग ${n} गुना है, वह भी टैक्स काटने से पहले।`],
@@ -117,7 +118,7 @@ hi:{title:'खबरी',refresh:'ताज़ा करें',newer:'नई �
  miss:{few:'खरीदने-बेचने वाले कितने हैं: आँकड़ा उपलब्ध नहीं।',debt:'कर्ज़: आँकड़ा उपलब्ध नहीं।',cost:'शेयर महँगा है या नहीं: आँकड़ा उपलब्ध नहीं।',no_year:'शेयर महँगा है या नहीं: पता नहीं, क्योंकि NSE पर इसके पूरे एक साल के नतीजे नहीं हैं।',one_time:'शेयर महँगा है या नहीं: कह नहीं सकते, क्योंकि पिछले साल का मुनाफ़ा आम सालों जैसा नहीं था।',lender:'कर्ज़: नहीं जाँचा, क्योंकि उधार लेकर कर्ज़ देना ही इसका कारोबार है।'},
  how:'खबर की ताकत और चेतावनी हम कैसे तय करते हैं',
  rules:[['खबर की ताकत','हर खबर को तीन बातों पर 2-2 अंक तक मिलते हैं। क्या रकम पूरी कंपनी की कीमत के हिसाब से बड़ी है (5% या ज़्यादा पर 1 अंक, 20% या ज़्यादा पर 2; लंबे सौदे के सिर्फ तीन साल गिनते हैं)? क्या सौदा पक्का है? क्या पैसा एक साल के अंदर आने लगेगा?'],
-  ['मज़बूत, मध्यम या कमज़ोर','मज़बूत के लिए 6 में से कम से कम 5 अंक और बड़ी रकम चाहिए। मध्यम के लिए कम से कम 3 अंक चाहिए, और रकम छोटी हो या न बताई गई हो तो 4। इससे कम हो तो कमज़ोर। कंपनी के नतीजों में रकम की जगह यह देखते हैं कि मुनाफ़ा और बिक्री कितनी बढ़ी।'],
+  ['मज़बूत, मध्यम या कमज़ोर','मज़बूत के लिए 6 में से कम से कम 5 अंक और बड़ी रकम चाहिए। मध्यम के लिए कम से कम 3 अंक चाहिए, और रकम छोटी हो या न बताई गई हो तो 4। इससे कम हो तो कमज़ोर। अगर ऑर्डर में साझेदार हो और कंपनी अपना हिस्सा न बताए, तो रकम का 1 अंक कटता है, पर तब नहीं जब सिर्फ 10% हिस्सा भी काफी बड़ा हो। "जानकारी अधूरी" का मतलब है कि कंपनी ने कोई बात नहीं बताई, यह नहीं कि खबर बुरी है। कंपनी के नतीजों में रकम की जगह यह देखते हैं कि मुनाफ़ा और बिक्री कितनी बढ़ी।'],
   ['खरीदने-बेचने वाले कम','खबर से पहले के 20 कारोबारी दिनों में, आम दिन में NSE पर इसके ₹2 करोड़ से कम के शेयर खरीदे-बेचे गए।'],
   ['कर्ज़ ज़्यादा','कंपनी के पिछले छमाही हिसाब में उसका कर्ज़ मालिकों के अपने पैसे के बराबर या उससे ज़्यादा है।'],
   ['शेयर महँगा','भाव एक शेयर पर होने वाले सालाना मुनाफ़े का 50 गुना या ज़्यादा है, या कंपनी घाटे में है। हम खबर से पहले का भाव लेते हैं।'],
@@ -136,7 +137,7 @@ const when=(s,j=', ')=>dt(s)+j+tm(s);
 let D,at=0;
 const px=s=>D.prices[s.symbol];
 // Older saved data may have no strength or checks: then the card simply leaves them out.
-const force=s=>{const f=t.force[s.strength?.label];return f?`<div class="mark"><span class="tag ${s.strength.label}">${f}</span><p>${e(tr(s,'strength_why'))}</p></div>`:''};
+const force=s=>{const f=t.force[s.strength?.label];return f?`<div class="mark"><span class="tag ${s.strength.label}">${f}</span>${s.strength.missing?.length?`<p class="gap">${e(t.gaps(s.strength.missing))}</p>`:''}<p>${e(tr(s,'strength_why'))}</p></div>`:''};
 const cr=n=>Number(n).toLocaleString('en-IN',{maximumFractionDigits:1});
 function warns(s){
  const c=s.checks;if(!c)return '';
