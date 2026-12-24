@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Khabri</title>
+<meta name="claude:search" content="Khabri (खबरी), a daily watchlist of Indian (NSE) stocks picked from company filings. Each stock shows a headline and the amount in large type, then in plain words what the company does, what happened, how big it is, what to be careful about, what to look for next and the latest saved price. Step back through earlier lists. A switch at the top changes the whole page between English and Hindi (हिन्दी). Plain white page with black text and blue links. Also: stock news tracker, shortlist dashboard.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;500;600&family=Space+Grotesk:wght@600&display=swap">
+<style>
+:root,:root[data-theme]{color-scheme:light;--bg:#fff;--ink:#0b0d14;--soft:#50566a;--line:#d9dde8;--blue:#1240e0;--up:#08713f;--down:#c01f2e}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,"Noto Sans Devanagari",system-ui,sans-serif;overflow-x:clip}
+.band{padding:28px max(16px,calc((100vw - 1180px)/2))}
+h1,h2,h3{font-family:"Space Grotesk",Inter,"Noto Sans Devanagari",sans-serif;font-weight:600;line-height:1.1;margin:0}
+h1{font-size:34px}h2{font-size:26px}h3{font-size:21px}
+p{margin:0;max-width:70ch}a{color:var(--blue);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+header{border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center}
+nav{display:flex;gap:8px}
+nav button,nav select,#again{height:44px;font:500 16px Inter,"Noto Sans Devanagari",sans-serif;color:var(--ink);background:#fff;border:1px solid #8b92a6;border-radius:4px;padding:0 12px;cursor:pointer}
+nav button{width:44px;padding:0;font-size:20px}#again{display:inline-flex;align-items:center;padding:0 14px;text-decoration:none}nav button:disabled{opacity:.4;cursor:default}
+#top{padding-bottom:8px}#top p{margin-top:8px;color:var(--soft)}
+.num{font-variant-numeric:tabular-nums;font-weight:600}
+.up{color:var(--up)}.down{color:var(--down)}.flat{color:var(--soft)}
+small{font-size:14px;font-weight:400;color:var(--soft)}
+article{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1.15fr) minmax(0,1.25fr) minmax(0,1.25fr);gap:16px 36px;padding:24px 0;border-top:1px solid var(--line)}
+article:last-child{padding-bottom:0}
+.price{font-size:24px;line-height:1.3}.about{margin-top:4px}.lab{font-size:15px;color:var(--soft);margin-top:14px}
+.head{font-weight:600;font-size:18px;line-height:1.3}.amt{font:600 28px/1.15 "Space Grotesk",Inter,"Noto Sans Devanagari",sans-serif;color:var(--blue);margin:8px 0 4px}
+.name{display:flex;align-items:flex-start;gap:2px;margin-top:-11px}.name time{flex:none;padding-top:7px;font-size:14px;line-height:1.35;color:var(--soft);white-space:nowrap}.name h3{padding-top:11px}.copy{flex:none;display:inline-flex;align-items:center;justify-content:center;gap:5px;min-width:44px;height:44px;padding:0 8px;color:var(--blue);background:none;border:0;border-radius:4px;cursor:pointer}.copy.ok{color:var(--up)}
+.meta{grid-column:1/-1;max-width:none;display:flex;flex-wrap:wrap;align-items:center;gap:0 24px;font-size:15px;color:var(--soft)}
+.go{display:inline-flex;align-items:center;min-height:44px}
+dl{margin:0;display:grid;gap:16px;align-content:start}dt{font-weight:600}dd{margin:0}
+#stale{background:var(--blue);color:#fff;display:flex;flex-wrap:wrap;gap:6px 20px;align-items:center;padding-block:8px}#stale a{color:#fff;font-weight:600;min-height:44px;display:inline-flex;align-items:center}
+#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);max-width:calc(100vw - 32px);background:var(--ink);color:#fff;padding:12px 18px;border-radius:6px;font-weight:500}#toast:empty{display:none}
+html[lang=hi] :is(h1,h2,h3,.amt,.head,summary){line-height:1.35}html[lang=hi] body{line-height:1.6}
+.lang{display:flex;border:1px solid #8b92a6;border-radius:4px;overflow:hidden}.lang button{height:44px;min-width:76px;padding:0 14px;border:0;background:#fff;color:var(--ink);font:500 16px Inter,"Noto Sans Devanagari",sans-serif;cursor:pointer}.lang button[aria-pressed=true]{background:var(--blue);color:#fff}.lang button:focus-visible{outline-offset:-4px;outline-color:currentColor}
+.new{color:var(--blue)}
+.zone{border-top:1px solid var(--line)}
+#old{margin-top:18px;border-collapse:collapse;width:100%}
+#old th,#old td{text-align:left;padding:10px 12px 10px 0;border-bottom:1px solid var(--line);vertical-align:top}
+#old th{font-size:14px;font-weight:500;color:var(--soft)}#old .r{text-align:right}
+.day{font:inherit;color:var(--blue);background:none;border:0;padding:0;text-decoration:underline;text-underline-offset:3px;cursor:pointer;min-height:28px;white-space:nowrap}
+details summary{cursor:pointer;font:600 20px "Space Grotesk",Inter,"Noto Sans Devanagari",sans-serif;min-height:44px;display:flex;align-items:center;gap:10px}
+summary::before{content:"+";color:var(--blue);width:14px}details[open] summary::before{content:"−"}
+ul{margin:6px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:12px 36px}
+footer{color:var(--soft);font-size:15px}footer p+p{margin-top:8px}
+[hidden]{display:none!important}
+@media(max-width:1100px){article{grid-template-columns:minmax(0,1fr) minmax(0,1.3fr)}article dl{grid-column:1/-1;grid-template-columns:1fr 1fr;gap:16px 36px}}
+@media(max-width:600px){h1{font-size:30px}nav{width:100%}nav select{flex:1}
+article,article dl{grid-template-columns:minmax(0,1fr)}#old{font-size:14px}}
+</style></head><body>
+<header class="band"><h1 data-t="title">Khabri</h1>
+<div class="lang" role="group" aria-label="Language / भाषा"><button id="to-en" lang="en" aria-pressed="true">English</button><button id="to-hi" lang="hi" aria-pressed="false">हिन्दी</button></div>
+<nav aria-label="Choose a day"><button id="prev" aria-label="Earlier list">‹</button><select id="day" aria-label="List date"></select><button id="next" aria-label="Later list">›</button><a id="again" href="https://claude.ai/artifact/QAYcabFzdGCPN5hBJAqJf7" target="_blank" rel="noopener" data-t="refresh">Refresh</a></nav></header>
+<main>
+<div class="band" id="stale" role="status" hidden><p data-t="newer">A newer update should be ready.</p><a id="latest" href="https://claude.ai/artifact/QAYcabFzdGCPN5hBJAqJf7" target="_blank" rel="noopener" data-t="latest">Show the latest</a></div>
+<section class="band" id="top"><h2 id="find">Loading the list…</h2><p id="when"></p></section>
+<section class="band" id="stocks" aria-label="Stocks"></section>
+<section class="band zone" id="past"><h2 data-t="earlier">Earlier lists</h2><p id="sum" style="margin-top:8px"></p>
+<table id="old"><thead><tr><th data-t="date">Date</th><th data-t="stock">Stock</th><th data-t="news">News</th></tr></thead><tbody></tbody></table></section>
+<section class="band zone" id="outs"><details><summary data-t="left">News we looked at but did not add</summary><ul></ul></details></section>
+</main>
+<div id="toast" role="status"></div>
+<footer class="band zone"><p data-t="foot1">This is a list of stocks to watch, not advice to buy. When we tested news like this on past prices, buying as soon as the market opened did not make money on average.</p>
+<p data-t="foot2">We look for news every day at about 8:50 AM, 12 noon, 4 PM, 7 PM, 9 PM and midnight, India time. Prices on this page change only at those times. If the page has been open for a while, press Refresh. For the price right now, use "See the live price".</p></footer>
+<script>
+{
+const $=i=>document.getElementById(i);
+const e=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const url=u=>/^https:\/\//.test(u)?e(u):'#';
+const rs=n=>'₹'+Number(n).toLocaleString('en-IN',{minimumFractionDigits:2,maximumFractionDigits:2});
+const T={
+en:{title:'Khabri',refresh:'Refresh',newer:'A newer update should be ready.',latest:'Show the latest',earlier:'Earlier lists',date:'Date',stock:'Stock',news:'News',left:'News we looked at but did not add',
+ foot1:"This is a list of stocks to watch, not advice to buy. When we tested news like this on past prices, buying as soon as the market opened did not make money on average.",
+ foot2:"We look for news every day at about 8:50 AM, 12 noon, 4 PM, 7 PM, 9 PM and midnight, India time. Prices on this page change only at those times. If the page has been open for a while, press Refresh. For the price right now, use \"See the live price\".",
+ loading:'Loading the list…',failed:'The list could not be loaded',retry:'Check your internet connection, then press Refresh.',
+ count:n=>n+(n==1?' stock':' stocks')+' to watch',none:'No stock was added this day',intro:'These companies announced news that could affect their business.',
+ checked:t=>`We last looked for news on ${t}.`,priced:t=>`Prices are from ${t}.`,at:' at ',
+ price:'Price of one share',noprice:'No price saved',same:t=>`No change on ${t}`,up:(n,t)=>`Up ${n}% on ${t}`,down:(n,t)=>`Down ${n}% on ${t}`,live:'See the live price',
+ happened:'What happened',big:'How big is it?',care:'Be careful',next:'What to look for next',read:"Read the company's announcement",
+ filed:t=>`Company announced it on ${t}`,added:t=>`Added to this page on ${t}`,isnew:'(new)',empty:'Nothing here yet. When the next list arrives, this one moves here.',
+ copy:n=>`Copy the name ${n}`,copied:n=>`Copied: ${n}`,nocopy:'Could not copy. Press and hold the name to copy it.',prev:'Earlier list',nxt:'Later list',pick:'List date'},
+hi:{title:'खबरी',refresh:'ताज़ा करें',newer:'नई जानकारी आ चुकी होगी।',latest:'नई सूची देखें',earlier:'पुरानी सूचियाँ',date:'तारीख',stock:'शेयर',news:'खबर',left:'जो खबरें देखीं, पर सूची में नहीं जोड़ीं',
+ foot1:'यह सिर्फ नज़र रखने के लिए शेयरों की सूची है, खरीदने की सलाह नहीं। हमने पुराने भावों पर ऐसी खबरों को जाँचा, तो बाज़ार खुलते ही खरीदने से औसतन फ़ायदा नहीं हुआ।',
+ foot2:'हम रोज़ लगभग सुबह 8:50, दोपहर 12, शाम 4, शाम 7, रात 9 और रात 12 बजे खबरें देखते हैं। इस पेज पर भाव भी इन्हीं समय बदलते हैं। अगर पेज काफी देर से खुला है, तो "ताज़ा करें" दबाएँ। इस समय का भाव जानने के लिए "अभी का भाव देखें" दबाएँ।',
+ loading:'सूची खुल रही है…',failed:'सूची नहीं खुल पाई',retry:'अपना इंटरनेट देखें, फिर "ताज़ा करें" दबाएँ।',
+ count:n=>`नज़र रखने के लिए ${n} शेयर`,none:'इस दिन कोई शेयर नहीं जोड़ा गया',intro:'इन कंपनियों ने ऐसी खबर दी है, जिसका असर उनके कारोबार पर पड़ सकता है।',
+ checked:t=>`हमने पिछली बार ${t} खबरें देखीं।`,priced:t=>`ये भाव ${t} के हैं।`,at:', ',
+ price:'एक शेयर का भाव',noprice:'भाव उपलब्ध नहीं',same:t=>`${t} को कोई बदलाव नहीं`,up:(n,t)=>`${t} को ${n}% बढ़ा`,down:(n,t)=>`${t} को ${n}% गिरा`,live:'अभी का भाव देखें',
+ happened:'क्या हुआ',big:'यह कितना बड़ा है?',care:'ध्यान रखें',next:'आगे क्या देखें',read:'कंपनी की घोषणा पढ़ें (अंग्रेज़ी में)',
+ filed:t=>`कंपनी ने बताया: ${t}`,added:t=>`इस पेज पर जोड़ा गया: ${t}`,isnew:'(नया)',empty:'यहाँ अभी कुछ नहीं है। अगली सूची आने पर यह सूची यहाँ आ जाएगी।',
+ copy:n=>`${n} नाम कॉपी करें`,copied:n=>`कॉपी हो गया: ${n}`,nocopy:'कॉपी नहीं हुआ। नाम को दबाकर रखें और कॉपी करें।',prev:'पिछली सूची',nxt:'अगली सूची',pick:'सूची की तारीख'}};
+const PAGE='https://claude.ai/artifact/QAYcabFzdGCPN5hBJAqJf7';
+let lang='en',t=T.en;
+const tr=(s,k)=>lang=='hi'&&s.hi?.[k]||s[k];
+const cls=n=>{const r=Math.round(n*10);return r>0?'up':r<0?'down':'flat'};
+const M={en:'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' '),hi:'जनवरी फ़रवरी मार्च अप्रैल मई जून जुलाई अगस्त सितंबर अक्टूबर नवंबर दिसंबर'.split(' ')};
+const W={en:'Sun Mon Tue Wed Thu Fri Sat'.split(' '),hi:'रवि सोम मंगल बुध गुरु शुक्र शनि'.split(' ')};
+const dt=(s,y)=>{const[a,b,c]=s.slice(0,10).split('-').map(Number);return (y?W[lang][new Date(a,b-1,c).getDay()]+' ':'')+c+' '+M[lang][b-1]+(y&&a!=new Date().getFullYear()?' '+a:'')};
+const tm=s=>{const[h,m]=s.slice(11,16).split(':').map(Number),c=(h%12||12)+':'+String(m).padStart(2,'0');
+ return lang=='hi'?(h<4||h>=20?'रात ':h<12?'सुबह ':h<16?'दोपहर ':'शाम ')+c+' बजे':c+(h<12?' AM':' PM')};
+const when=(s,j=', ')=>dt(s)+j+tm(s);
+let D,at=0;
+const px=s=>D.prices[s.symbol];
+function show(){
+ const L=D.lists[at],S=[...L.stocks].sort((a,b)=>b.listed_at.localeCompare(a.listed_at));
+ $('day').value=at;$('prev').disabled=at>=D.lists.length-1;$('next').disabled=at<=0;
+ $('find').textContent=S.length?t.count(S.length):t.none;
+ const last=S.map(s=>px(s)?.at).filter(Boolean).sort().pop();
+ $('when').textContent=[t.intro,lang=='hi'&&L.note_hi||L.note,D.checked?t.checked(when(D.checked,t.at)):'',last?t.priced(when(last,t.at)):''].filter(Boolean).join(' ');
+ $('stocks').hidden=!S.length;
+ $('stocks').innerHTML=S.map(s=>{const p=px(s),m=p&&p.prev?(p.price/p.prev-1)*100:null,c=m==null?'':cls(m);return `<article><div><div class="name"><h3>${e(s.name)}</h3><button class="copy" data-n="${e(s.name)}" aria-label="${e(t.copy(s.name))}"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="1.5"/><path d="M4.5 13H3V3h10v1.5"/></svg></button><time datetime="${e(s.filed)}+05:30" aria-label="${e(t.filed(when(s.filed)))}">${dt(s.filed)}<br>${tm(s.filed)}</time></div><p class="about">${e(tr(s,'about'))}</p><p class="lab">${t.price}</p><p class="price num">${p?rs(p.price):t.noprice}</p>${c?`<p class="${c}">${t[c=='flat'?'same':c](...(c=='flat'?[]:[Math.abs(m).toFixed(1)]),dt(p.at))}</p>`:''}<a class="go" href="https://www.nseindia.com/get-quotes/equity?symbol=${encodeURIComponent(s.symbol)}" target="_blank" rel="noopener">${t.live}</a></div>
+<div class="lead"><p class="head">${e(tr(s,'news'))}</p><p class="amt">${e(tr(s,'amount'))}</p><p>${e(tr(s,'amount_note'))}</p></div>
+<dl><div><dt>${t.happened}</dt><dd>${e(tr(s,'happened'))}</dd></div><div><dt>${t.big}</dt><dd>${e(tr(s,'how_big'))}</dd></div></dl>
+<dl><div><dt>${t.care}</dt><dd>${e(tr(s,'catch'))}</dd></div><div><dt>${t.next}</dt><dd>${e(tr(s,'watch'))}</dd></div></dl>
+<p class="meta"><a class="go" href="${url(s.link)}" target="_blank" rel="noopener">${t.read}</a><span>${t.filed(when(s.filed))}</span><span>${t.added(when(s.listed_at))}${s.listed_at==D.checked?' <b class="new">'+t.isnew+'</b>':''}</span></p></article>`}).join('');
+ const O=L.left_out||[];$('outs').hidden=!O.length;
+ $('outs').querySelector('ul').innerHTML=O.map(o=>`<li><b>${e(o.name)}</b><br>${e(lang=='hi'&&o.why_hi||o.why)}</li>`).join('');
+}
+function past(){
+ const R=D.lists.flatMap((l,i)=>i?l.stocks.map(s=>({s,i,d:l.date})):[]);
+ $('old').hidden=!R.length;$('sum').hidden=!!R.length;
+ $('sum').textContent=t.empty;
+ $('old').tBodies[0].innerHTML=R.map(x=>`<tr><td><button class="day" data-i="${x.i}">${dt(x.d)}</button></td><td><b>${e(x.s.name)}</b></td><td>${e(tr(x.s,'news'))}</td></tr>`).join('');
+}
+// The address keeps the language and day: #hi, #en, #2026-12-24 or #hi-2026-12-24.
+let failed=false;
+const tag=()=>{const d=D&&at>0?D.lists[at].date:'';return '#'+(lang=='hi'?'hi':'en')+(d?'-'+d:'')};
+function words(){
+ t=T[lang];document.documentElement.lang=lang;
+ for(const x of document.querySelectorAll('[data-t]'))x.textContent=t[x.dataset.t];
+ for(const l of['en','hi'])$('to-'+l).setAttribute('aria-pressed',l==lang);
+ $('prev').setAttribute('aria-label',t.prev);$('next').setAttribute('aria-label',t.nxt);$('day').setAttribute('aria-label',t.pick);
+ $('again').href=$('latest').href=PAGE+'#'+lang;
+ if(D){$('day').innerHTML=D.lists.map((l,i)=>`<option value="${i}">${dt(l.date,1)}</option>`).join('');past();show()}
+ else{$('find').textContent=failed?t.failed:t.loading;$('when').textContent=failed?t.retry:''}
+}
+const keep=()=>{if(location.hash!=tag())location.hash=tag()};
+const go=i=>{at=Math.max(0,Math.min(D.lists.length-1,i));keep();show()};
+const pick=l=>{lang=l;try{localStorage.setItem('watchlist-lang',l)}catch{}words();keep()};
+function route(){
+ const h=location.hash.slice(1),l=/^(en|hi)(-|$)/.exec(h)?.[1],d=/\d{4}-\d\d-\d\d$/.exec(h)?.[0];
+ if(l)lang=l;
+ if(D){const i=D.lists.findIndex(x=>x.date==d);at=i<0?0:i}
+ words();
+}
+try{if(localStorage.getItem('watchlist-lang')=='hi')lang='hi'}catch{}
+route();
+fetch('data.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{D=d;route()})
+ .catch(()=>{failed=true;words();for(const i of['stocks','past','outs'])$(i).hidden=true});
+$('to-en').onclick=()=>pick('en');$('to-hi').onclick=()=>pick('hi');
+$('day').onchange=ev=>go(+ev.target.value);$('prev').onclick=()=>go(at+1);$('next').onclick=()=>go(at-1);
+$('old').onclick=ev=>{const b=ev.target.closest('.day');if(b){go(+b.dataset.i);scrollTo(0,0)}};
+let off;
+$('stocks').onclick=async ev=>{
+ const b=ev.target.closest('.copy');if(!b)return;
+ let ok=false;
+ try{await navigator.clipboard.writeText(b.dataset.n);ok=true}catch{
+  const a=document.createElement('textarea');a.value=b.dataset.n;a.readOnly=true;a.style.cssText='position:fixed;top:0;left:0;opacity:0;font-size:16px';
+  document.body.append(a);a.select();a.setSelectionRange(0,a.value.length);try{ok=document.execCommand('copy')}catch{}a.remove();
+ }
+ b.classList.toggle('ok',ok);$('toast').textContent=ok?t.copied(b.dataset.n):t.nocopy;
+ clearTimeout(off);off=setTimeout(()=>{$('toast').textContent='';b.classList.remove('ok')},2500);
+};
+addEventListener('hashchange',()=>{if(location.hash!=tag())route()});
+// An open page keeps the version it was opened with, so say when a later daily update should be out.
+const opened=Date.now(),ready=[15,550,735,975,1155,1275]; // minutes after midnight, India time, when each update is live
+const stale=()=>{const m=6e4,day=864e5,ist=Date.now()+330*m,start=Math.floor(ist/day)*day;
+ const last=[start-day,start].flatMap(b=>ready.map(x=>b+x*m)).filter(t=>t<=ist).pop();$('stale').hidden=opened+330*m>=last};
+document.addEventListener('visibilitychange',stale);addEventListener('pageshow',stale);setInterval(stale,60000);
+}
+</script></body></html>

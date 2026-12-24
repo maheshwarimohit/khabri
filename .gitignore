@@ -1,0 +1,7 @@
+android/lib/
+android/out/
+android/assets/
+*.apk
+*.idsig
+*.jks
+password.txt

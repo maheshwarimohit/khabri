@@ -1,0 +1,127 @@
+package in.khabri.app;
+
+import android.app.AlarmManager;
+import android.app.Notification;
+import android.app.NotificationChannel;
+import android.app.NotificationManager;
+import android.app.PendingIntent;
+import android.app.job.JobInfo;
+import android.app.job.JobScheduler;
+import android.content.ComponentName;
+import android.content.Context;
+import android.content.Intent;
+import android.content.SharedPreferences;
+import java.io.IOException;
+import java.nio.charset.StandardCharsets;
+import java.util.ArrayList;
+import java.util.Calendar;
+import java.util.HashSet;
+import java.util.List;
+import java.util.Set;
+import java.util.TimeZone;
+import org.json.JSONArray;
+import org.json.JSONException;
+import org.json.JSONObject;
+
+/** Looks for stocks that were not on the list before and shows one notification for each. */
+final class Alerts {
+    private static final String DAY = "new", NIGHT = "night";
+    private static final TimeZone INDIA = TimeZone.getTimeZone("Asia/Kolkata");
+    // Minutes after midnight, India time, a little after each update is published.
+    private static final int[] READY = {20, 555, 740, 980, 1160, 1280};
+
+    private Alerts() {}
+
+    static SharedPreferences prefs(Context c) { return c.getSharedPreferences("khabri", Context.MODE_PRIVATE); }
+
+    static boolean hindi(Context c) {
+        String l = prefs(c).getString("lang", null);
+        return l != null ? l.equals("hi") : c.getResources().getConfiguration().getLocales().get(0).getLanguage().equals("hi");
+    }
+
+    /** Checks every 15 minutes (Android may stretch this), and also just after each expected update. */
+    static void schedule(Context c) {
+        JobScheduler js = c.getSystemService(JobScheduler.class);
+        if (js.getPendingJob(1) == null) {
+            js.schedule(new JobInfo.Builder(1, new ComponentName(c, CheckJob.class))
+                .setPeriodic(15 * 60_000L).setPersisted(true)
+                .setRequiredNetworkType(JobInfo.NETWORK_TYPE_ANY).build());
+        }
+        c.getSystemService(AlarmManager.class).setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP,
+            nextReady(System.currentTimeMillis()),
+            PendingIntent.getBroadcast(c, 2, new Intent(c, CheckAlarm.class), PendingIntent.FLAG_IMMUTABLE | PendingIntent.FLAG_UPDATE_CURRENT));
+    }
+
+    static long nextReady(long now) {
+        Calendar d = Calendar.getInstance(INDIA);
+        d.setTimeInMillis(now);
+        d.set(Calendar.HOUR_OF_DAY, 0);
+        d.set(Calendar.MINUTE, 0);
+        d.set(Calendar.SECOND, 0);
+        d.set(Calendar.MILLISECOND, 0);
+        long start = d.getTimeInMillis();
+        for (int day = 0; ; day++)
+            for (int m : READY) {
+                long t = start + day * 86_400_000L + m * 60_000L;
+                if (t > now + 60_000) return t;
+            }
+    }
+
+    static void check(Context c) throws IOException {
+        byte[] b = Feed.download(c, Feed.DATA);
+        try { Feed.download(c, Feed.PAGE); } catch (IOException keepSavedPage) { }
+        try { compare(c, b, true); } catch (JSONException e) { throw new IOException(e); }
+    }
+
+    /** Remembers every stock in the list. With alert true, notifies about the ones not seen before. */
+    static synchronized void compare(Context c, byte[] data, boolean alert) throws JSONException {
+        SharedPreferences p = prefs(c);
+        Set<String> seen = p.getStringSet("seen", null), now = new HashSet<>();
+        List<JSONObject> fresh = new ArrayList<>();
+        JSONArray lists = new JSONObject(new String(data, StandardCharsets.UTF_8)).getJSONArray("lists");
+        for (int i = 0; i < lists.length(); i++) {
+            JSONArray stocks = lists.getJSONObject(i).getJSONArray("stocks");
+            for (int j = 0; j < stocks.length(); j++) {
+                JSONObject s = stocks.getJSONObject(j);
+                // The same announcement can be repeated on the next day's list, so the date is not part of the key.
+                String key = s.getString("symbol") + "|" + s.getString("filed");
+                if (now.add(key) && seen != null && !seen.contains(key)) fresh.add(s);
+            }
+        }
+        if (seen != null) now.addAll(seen);
+        p.edit().putStringSet("seen", now).commit();
+        if (alert) for (JSONObject s : fresh) show(c, s);
+    }
+
+    private static void show(Context c, JSONObject s) throws JSONException {
+        boolean hi = hindi(c);
+        JSONObject words = hi && s.has("hi") ? s.getJSONObject("hi") : s;
+        String key = s.getString("symbol") + "|" + s.getString("filed");
+        String text = words.getString("news") + "\n" + words.getString("amount") + "\n" + words.getString("amount_note");
+        post(c, key.hashCode(), (hi ? "नया शेयर: " : "New stock: ") + s.getString("name"),
+            words.getString("amount") + " · " + words.getString("news"), text);
+    }
+
+    /** Shown once when notifications are allowed, so the person can see that they work. */
+    static void hello(Context c) {
+        boolean hi = hindi(c);
+        String t = hi ? "नया शेयर जुड़ने पर यहाँ सूचना आएगी।" : "You will get a message here when a new stock is added.";
+        post(c, 1, hi ? "खबरी की सूचनाएँ चालू हैं" : "Khabri alerts are on", t, t);
+    }
+
+    private static void post(Context c, int id, String title, String line, String full) {
+        NotificationManager nm = c.getSystemService(NotificationManager.class);
+        boolean hi = hindi(c);
+        nm.createNotificationChannel(new NotificationChannel(DAY, hi ? "नए शेयर" : "New stocks", NotificationManager.IMPORTANCE_HIGH));
+        nm.createNotificationChannel(new NotificationChannel(NIGHT, hi ? "नए शेयर, रात में (बिना आवाज़)" : "New stocks at night (silent)", NotificationManager.IMPORTANCE_LOW));
+        int hour = Calendar.getInstance(INDIA).get(Calendar.HOUR_OF_DAY);
+        PendingIntent open = PendingIntent.getActivity(c, 0,
+            new Intent(c, MainActivity.class).setFlags(Intent.FLAG_ACTIVITY_NEW_TASK).putExtra("alert", true),
+            PendingIntent.FLAG_IMMUTABLE | PendingIntent.FLAG_UPDATE_CURRENT);
+        nm.notify(id, new Notification.Builder(c, hour >= 22 || hour < 7 ? NIGHT : DAY)
+            .setSmallIcon(R.drawable.note).setColor(0xFF1240E0)
+            .setContentTitle(title).setContentText(line)
+            .setStyle(new Notification.BigTextStyle().bigText(full))
+            .setContentIntent(open).setAutoCancel(true).build());
+    }
+}

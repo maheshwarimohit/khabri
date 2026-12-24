@@ -1,0 +1,386 @@
+{
+ "checked": "2026-12-24T18:50",
+ "prices": {
+  "AEROFLEX": {
+   "price": 531.1,
+   "prev": 502.1,
+   "at": "2026-12-24T16:00"
+  },
+  "BONDADA": {
+   "price": 253.85,
+   "prev": 237.4,
+   "at": "2026-12-24T16:00"
+  },
+  "INTEGRIS": {
+   "price": 558.85,
+   "prev": 551.1,
+   "at": "2026-12-24T16:00"
+  },
+  "JUBLINGREA": {
+   "price": 662.4,
+   "prev": 576.55,
+   "at": "2026-12-24T16:00"
+  },
+  "MUKANDLTD": {
+   "price": 134.93,
+   "prev": 129.58,
+   "at": "2026-12-24T16:00"
+  },
+  "VINATIORGA": {
+   "price": 1171.1,
+   "prev": 1108.4,
+   "at": "2026-12-24T16:00"
+  },
+  "PACEDIGITK": {
+   "price": 168.48,
+   "prev": 163.55,
+   "at": "2026-12-24T16:00"
+  },
+  "PANACEABIO": {
+   "price": 370.45,
+   "prev": 343,
+   "at": "2026-12-24T16:00"
+  },
+  "SWANDEF": {
+   "price": 2566.4,
+   "prev": 2456.5,
+   "at": "2026-12-24T16:00"
+  },
+  "PANACHE": {
+   "price": 899,
+   "prev": 894.5,
+   "at": "2026-12-24T16:00"
+  }
+ },
+ "lists": [
+  {
+   "date": "2026-12-24",
+   "note": "These were added after the news was out, so most prices had already moved.",
+   "stocks": [
+    {
+     "symbol": "BONDADA",
+     "name": "Bondada Engineering",
+     "news": "Big broadband order in Gujarat",
+     "filed": "2026-12-24T11:35",
+     "link": "https://nsearchives.nseindia.in/corporate/BONDADA_24122026113503_BSE_NSE_Disclosure_-_GFGNL_Signed.pdf",
+     "prev_close": 237.4,
+     "listed_price": 271.9,
+     "listed_at": "2026-12-24T12:00",
+     "catch": "The order is shared with a partner, and the company has not said how much of it is Bondada's. This is an early order letter, and the filing gives no end date.",
+     "watch": "An announcement that says how much of the order is Bondada's and when the work must finish.",
+     "about": "Builds telecom towers and networks for other companies.",
+     "happened": "A Gujarat government company chose Bondada and a partner to build and maintain a broadband network across Gujarat.",
+     "how_big": "The whole order is worth ₹5,601 crore, including tax. That is almost twice what the entire company is worth on the stock market (about ₹2,860 crore).",
+     "amount": "₹5,601 crore order",
+     "amount_note": "Almost twice what the company is worth, but shared with a partner",
+     "hi": {
+      "news": "गुजरात में ब्रॉडबैंड का बड़ा ऑर्डर",
+      "amount": "₹5,601 करोड़ का ऑर्डर",
+      "amount_note": "कंपनी की कुल कीमत का लगभग दोगुना, पर इसमें एक साझेदार का भी हिस्सा है",
+      "about": "दूसरी कंपनियों के लिए टेलीकॉम टावर और नेटवर्क बनाती है।",
+      "happened": "गुजरात सरकार की एक कंपनी ने पूरे गुजरात में ब्रॉडबैंड नेटवर्क बनाने और संभालने का काम Bondada और उसके एक साझेदार को दिया है।",
+      "how_big": "पूरा ऑर्डर टैक्स मिलाकर ₹5,601 करोड़ का है। यह शेयर बाज़ार में पूरी कंपनी की कीमत (लगभग ₹2,860 करोड़) का करीब दोगुना है।",
+      "catch": "इस ऑर्डर में एक साझेदार भी है, और कंपनी ने नहीं बताया कि उसका अपना हिस्सा कितना है। यह शुरुआती ऑर्डर पत्र है, और इसमें काम पूरा होने की तारीख नहीं दी गई है।",
+      "watch": "कंपनी की ऐसी घोषणा, जिसमें उसका हिस्सा और काम पूरा होने की तारीख बताई जाए।"
+     }
+    },
+    {
+     "symbol": "JUBLINGREA",
+     "name": "Jubilant Ingrevia",
+     "news": "15-year deal to supply a personal care ingredient",
+     "filed": "2026-12-23T22:15",
+     "link": "https://nsearchives.nseindia.in/corporate/JUBLINGREA_23122026221407_Stock_exchange_intimation-CMA.pdf",
+     "prev_close": 576.55,
+     "listed_price": 661.95,
+     "listed_at": "2026-12-24T12:00",
+     "catch": "The 15 years start only when production begins, and the filing gives no start date. The share price has already jumped on this news.",
+     "watch": "Whether the price stays above ₹630, where it opened on 24 December, the first trading day after the news.",
+     "about": "Makes chemicals used in medicines, food and personal care products.",
+     "happened": "It signed a deal to make an ingredient for a large global personal care company, which it did not name.",
+     "how_big": "It expects sales of more than ₹7,000 crore over 15 years, or roughly ₹467 crore a year on average. The whole company is worth about ₹10,500 crore on the stock market.",
+     "amount": "₹7,000+ crore deal",
+     "amount_note": "About two-thirds of what the company is worth, spread over 15 years",
+     "hi": {
+      "news": "पर्सनल केयर का सामान सप्लाई करने का 15 साल का सौदा",
+      "amount": "₹7,000 करोड़ से ज़्यादा का सौदा",
+      "amount_note": "कंपनी की कुल कीमत का लगभग दो-तिहाई, पर 15 साल में बँटा हुआ",
+      "about": "दवाओं, खाने की चीज़ों और पर्सनल केयर के सामान में लगने वाले केमिकल बनाती है।",
+      "happened": "इसने पर्सनल केयर की एक बड़ी विदेशी कंपनी के लिए एक खास केमिकल बनाने का सौदा किया है। उस कंपनी का नाम नहीं बताया गया है।",
+      "how_big": "कंपनी को 15 साल में ₹7,000 करोड़ से ज़्यादा की बिक्री की उम्मीद है, यानी औसतन लगभग ₹467 करोड़ हर साल। शेयर बाज़ार में पूरी कंपनी की कीमत लगभग ₹10,500 करोड़ है।",
+      "catch": "15 साल की गिनती माल बनना शुरू होने के बाद होगी, और शुरू होने की तारीख नहीं दी गई है। इस खबर पर शेयर का भाव पहले ही काफी बढ़ चुका है।",
+      "watch": "क्या भाव ₹630 से ऊपर बना रहता है। खबर के बाद पहले दिन, 24 दिसंबर को, शेयर इसी भाव पर खुला था।"
+     }
+    },
+    {
+     "symbol": "MUKANDLTD",
+     "name": "Mukand",
+     "news": "Sold land near Mumbai",
+     "filed": "2026-12-23T16:36",
+     "link": "https://nsearchives.nseindia.in/corporate/MUKANDLTD_23122026163528_Agreement.pdf",
+     "prev_close": 129.58,
+     "listed_price": 141.11,
+     "listed_at": "2026-12-24T12:00",
+     "catch": "This is one-time money. It does not mean the steel business is growing.",
+     "watch": "What the company does with the money, such as paying off loans.",
+     "about": "Makes steel.",
+     "happened": "It sold about 9 acres of land near Thane, close to Mumbai.",
+     "how_big": "It received ₹502 crore, and the full amount has been paid. That is about a quarter of what the whole company is worth on the stock market.",
+     "amount": "₹502 crore received",
+     "amount_note": "About a quarter of what the company is worth",
+     "hi": {
+      "news": "मुंबई के पास की ज़मीन बेची",
+      "amount": "₹502 करोड़ मिले",
+      "amount_note": "कंपनी की कुल कीमत का लगभग एक-चौथाई",
+      "about": "स्टील बनाती है।",
+      "happened": "इसने मुंबई के पास ठाणे में लगभग 9 एकड़ ज़मीन बेची है।",
+      "how_big": "इसे ₹502 करोड़ मिले हैं, और पूरा पैसा आ चुका है। यह शेयर बाज़ार में पूरी कंपनी की कीमत का लगभग एक-चौथाई है।",
+      "catch": "यह पैसा सिर्फ एक बार का है। इसका मतलब यह नहीं कि स्टील का कारोबार बढ़ रहा है।",
+      "watch": "कंपनी इस पैसे का क्या करती है, जैसे कर्ज़ चुकाना।"
+     }
+    },
+    {
+     "symbol": "AEROFLEX",
+     "name": "Aeroflex Industries",
+     "news": "Raising money and making more data centre cooling equipment",
+     "filed": "2026-12-23T15:58",
+     "link": "https://nsearchives.nseindia.in/corporate/AEROFLEXINDIA_23122026155826_pressrelease.pdf",
+     "prev_close": 502.1,
+     "listed_price": 541.75,
+     "listed_at": "2026-12-24T12:00",
+     "catch": "Shareholders must still approve the fundraising, and the extra capacity will be ready only by March 2028. The share is already expensive, at about 74 times the yearly profit per share.",
+     "watch": "Whether the price stays above ₹524, the price the fund is paying.",
+     "about": "Makes flexible metal hoses, and cooling equipment for data centres.",
+     "happened": "It plans to raise money from an investment fund and make more cooling equipment for data centres.",
+     "how_big": "It wants to raise up to ₹200.53 crore, at ₹524 a share. It will also spend about ₹59 crore to go from 30,000 to 40,000 cooling units a year.",
+     "amount": "₹200.53 crore to be raised",
+     "amount_note": "About 3% of what the company is worth",
+     "hi": {
+      "news": "पैसा जुटाकर डेटा सेंटर के लिए ज़्यादा कूलिंग मशीनें बनाएगी",
+      "amount": "₹200.53 करोड़ जुटाने की योजना",
+      "amount_note": "कंपनी की कुल कीमत का लगभग 3%",
+      "about": "धातु के लचीले पाइप और डेटा सेंटर को ठंडा रखने का सामान बनाती है।",
+      "happened": "यह एक निवेश फंड से पैसा जुटाना चाहती है, और डेटा सेंटर को ठंडा रखने का सामान ज़्यादा बनाना चाहती है।",
+      "how_big": "यह ₹524 प्रति शेयर के भाव पर ₹200.53 करोड़ तक जुटाना चाहती है। यह लगभग ₹59 करोड़ लगाकर हर साल 30,000 की जगह 40,000 कूलिंग यूनिट बनाने की तैयारी भी करेगी।",
+      "catch": "पैसा जुटाने के लिए शेयरधारकों की मंज़ूरी अभी बाकी है, और बढ़ी हुई क्षमता मार्च 2028 तक ही तैयार होगी। शेयर पहले से महँगा है: इसका भाव एक शेयर पर होने वाले सालाना मुनाफ़े का लगभग 74 गुना है।",
+      "watch": "क्या भाव ₹524 से ऊपर बना रहता है। फंड इसी भाव पर शेयर खरीद रहा है।"
+     }
+    },
+    {
+     "symbol": "VINATIORGA",
+     "name": "Vinati Organics",
+     "news": "Government taxes imports of a chemical it makes",
+     "filed": "2026-12-24T10:02",
+     "link": "https://nsearchives.nseindia.in/corporate/VINATIORGA_24122026100215_524200_Imposition_of_antidumping_duty_disclosure_24122026.pdf",
+     "prev_close": 1108.4,
+     "listed_price": 1133.9,
+     "listed_at": "2026-12-24T12:00",
+     "catch": "The company has not said how much of its sales comes from this chemical, so the benefit could be small.",
+     "watch": "What the company says about this chemical in its next quarterly results.",
+     "about": "Makes specialty chemicals for other industries.",
+     "happened": "The government put an extra tax on imports of PTBP, a chemical that Vinati makes, from China and Taiwan.",
+     "how_big": "The tax lasts five years: about USD 115 a tonne on imports from China and USD 28 from Taiwan. Imports will cost more, which can help Vinati sell its own.",
+     "amount": "No amount given",
+     "amount_note": "The import tax lasts 5 years",
+     "hi": {
+      "news": "सरकार ने इसके एक केमिकल के आयात पर टैक्स लगाया",
+      "amount": "रकम नहीं बताई गई",
+      "amount_note": "आयात पर यह टैक्स 5 साल तक रहेगा",
+      "about": "दूसरे उद्योगों के लिए खास केमिकल बनाती है।",
+      "happened": "सरकार ने चीन और ताइवान से आने वाले PTBP पर अतिरिक्त टैक्स लगाया है। Vinati यही केमिकल भारत में बनाती है।",
+      "how_big": "यह टैक्स पाँच साल के लिए है: चीन के माल पर लगभग 115 डॉलर प्रति टन और ताइवान के माल पर 28 डॉलर प्रति टन। बाहर का माल महँगा होगा, जिससे Vinati को अपना माल बेचने में मदद मिल सकती है।",
+      "catch": "कंपनी ने नहीं बताया कि उसकी कुल बिक्री में इस केमिकल का हिस्सा कितना है, इसलिए फ़ायदा छोटा भी हो सकता है।",
+      "watch": "अगले तिमाही नतीजों में कंपनी इस केमिकल के बारे में क्या कहती है।"
+     }
+    },
+    {
+     "symbol": "INTEGRIS",
+     "name": "Integris Medtech",
+     "news": "Made a profit after a loss last year",
+     "filed": "2026-12-23T21:03",
+     "link": "https://nsearchives.nseindia.in/corporate/INTEGRIS_23122026210052_Press_Release_Integris.pdf",
+     "prev_close": 551.1,
+     "listed_price": 571.2,
+     "listed_at": "2026-12-24T12:00",
+     "catch": "The price has been jumpy. It moved between ₹522 and ₹584.80 on the morning of 24 December.",
+     "watch": "Whether the price stays above ₹551, where it closed before the results.",
+     "about": "Sells medical equipment, such as heart devices and lab testing products.",
+     "happened": "It reported its results for July to September.",
+     "how_big": "It made a profit of ₹38 crore, after a loss of ₹4 crore in the same months last year. Sales grew 15.2% to ₹776 crore.",
+     "amount": "₹38 crore profit",
+     "amount_note": "For July to September, against a ₹4 crore loss a year ago",
+     "hi": {
+      "news": "पिछले साल के घाटे के बाद इस बार मुनाफ़ा",
+      "amount": "₹38 करोड़ का मुनाफ़ा",
+      "amount_note": "जुलाई से सितंबर के लिए; एक साल पहले ₹4 करोड़ का घाटा था",
+      "about": "इलाज और जाँच का सामान बेचती है, जैसे दिल के इलाज के उपकरण और लैब टेस्ट का सामान।",
+      "happened": "इसने जुलाई से सितंबर के नतीजे बताए हैं।",
+      "how_big": "इसे ₹38 करोड़ का मुनाफ़ा हुआ। पिछले साल इन्हीं महीनों में ₹4 करोड़ का घाटा हुआ था। बिक्री 15.2% बढ़कर ₹776 करोड़ हो गई।",
+      "catch": "भाव में बहुत उतार-चढ़ाव है। 24 दिसंबर की सुबह यह ₹522 और ₹584.80 के बीच घूमता रहा।",
+      "watch": "क्या भाव ₹551 से ऊपर बना रहता है। नतीजों से पहले शेयर इसी भाव पर बंद हुआ था।"
+     }
+    },
+    {
+     "symbol": "PANACEABIO",
+     "name": "Panacea Biotec",
+     "news": "UNICEF vaccine order",
+     "filed": "2026-12-24T12:21",
+     "link": "https://nsearchives.nseindia.in/corporate/PANACEABIO_24122026122059_ReceiptAwardFromUNICEF24122026signed.pdf",
+     "prev_close": 343,
+     "listed_price": 372.25,
+     "listed_at": "2026-12-24T15:34",
+     "catch": "Supplies start only in January 2028, and the final amount depends on how much UNICEF orders.",
+     "watch": "Whether the price stays above ₹343, where it closed before the news.",
+     "about": "Makes vaccines and medicines.",
+     "happened": "UNICEF, the United Nations children's agency, chose it to supply a vaccine that protects children against five diseases.",
+     "how_big": "The supplies are expected to be worth about ₹350 crore in total over three years, 2028 to 2030. That is about 15% of what the whole company is worth on the stock market.",
+     "amount": "₹350 crore order",
+     "amount_note": "About 15% of what the company is worth, over 2028 to 2030",
+     "hi": {
+      "news": "UNICEF से वैक्सीन का ऑर्डर",
+      "amount": "₹350 करोड़ का ऑर्डर",
+      "amount_note": "कंपनी की कुल कीमत का लगभग 15%, 2028 से 2030 के बीच",
+      "about": "वैक्सीन और दवाएँ बनाती है।",
+      "happened": "संयुक्त राष्ट्र की बच्चों की संस्था UNICEF ने इसे एक वैक्सीन की सप्लाई के लिए चुना है। यह वैक्सीन बच्चों को पाँच बीमारियों से बचाती है।",
+      "how_big": "2028 से 2030 तक, तीन साल में कुल लगभग ₹350 करोड़ की सप्लाई होने की उम्मीद है। यह शेयर बाज़ार में पूरी कंपनी की कीमत का लगभग 15% है।",
+      "catch": "सप्लाई जनवरी 2028 से ही शुरू होगी, और असली रकम इस पर निर्भर है कि UNICEF कितना माल मँगाता है।",
+      "watch": "क्या भाव ₹343 से ऊपर बना रहता है। खबर से पहले शेयर इसी भाव पर बंद हुआ था।"
+     }
+    },
+    {
+     "symbol": "PACEDIGITK",
+     "name": "Pace Digitek",
+     "news": "Order for large batteries at a power project",
+     "filed": "2026-12-24T12:46",
+     "link": "https://nsearchives.nseindia.in/corporate/PACE_24122026124610_Order_Intimation-GR_Infra.pdf",
+     "prev_close": 163.55,
+     "listed_price": 168.7,
+     "listed_at": "2026-12-24T15:34",
+     "catch": "The company has not said how much profit it will make on this order.",
+     "watch": "Whether the work is on track to finish by July 2027.",
+     "about": "Makes power equipment and battery systems, mainly for telecom towers.",
+     "happened": "Its subsidiary was chosen to supply large batteries that store electricity for an NTPC power project at Mouda.",
+     "how_big": "The order is worth ₹367 crore, before tax. That is about 10% of what the whole company is worth on the stock market.",
+     "amount": "₹367 crore order",
+     "amount_note": "About 10% of what the company is worth",
+     "hi": {
+      "news": "बिजली परियोजना के लिए बड़ी बैटरियों का ऑर्डर",
+      "amount": "₹367 करोड़ का ऑर्डर",
+      "amount_note": "कंपनी की कुल कीमत का लगभग 10%",
+      "about": "बिजली के उपकरण और बैटरी सिस्टम बनाती है, ज़्यादातर टेलीकॉम टावरों के लिए।",
+      "happened": "इसकी एक सहायक कंपनी को मौदा में NTPC की बिजली परियोजना के लिए बिजली जमा करने वाली बड़ी बैटरियाँ देने का काम मिला है।",
+      "how_big": "ऑर्डर टैक्स के बिना ₹367 करोड़ का है। यह शेयर बाज़ार में पूरी कंपनी की कीमत का लगभग 10% है।",
+      "catch": "कंपनी ने नहीं बताया कि इस ऑर्डर से उसे कितना मुनाफ़ा होगा।",
+      "watch": "क्या काम जुलाई 2027 तक पूरा होने की राह पर है।"
+     }
+    },
+    {
+     "symbol": "SWANDEF",
+     "name": "Swan Defence and Heavy Industries",
+     "news": "Norwegian company ordered four cargo ships",
+     "filed": "2026-12-24T12:04",
+     "link": "https://nsearchives.nseindia.in/corporate/SWANRNEL_24122026120406_SDHI_Press_Release_24122026s.pdf",
+     "prev_close": 2456.5,
+     "listed_price": 2570.0,
+     "listed_at": "2026-12-24T15:34",
+     "catch": "The first ship may take up to 27 months. Few of its shares are traded each day, so they can be hard to sell quickly.",
+     "watch": "The exact value of the order, and whether the customer pays some money in advance.",
+     "about": "Builds ships at Pipavav in Gujarat.",
+     "happened": "Wilson ASA, a Norwegian shipping company, ordered four cargo ships from it.",
+     "how_big": "The company gave only a range: ₹751 crore to ₹1,500 crore. That is about 6% to 11% of what the whole company is worth on the stock market.",
+     "amount": "₹751 to 1,500 crore order",
+     "amount_note": "About 6% to 11% of what the company is worth",
+     "hi": {
+      "news": "नॉर्वे की कंपनी ने चार मालवाहक जहाज़ों का ऑर्डर दिया",
+      "amount": "₹751 से 1,500 करोड़ का ऑर्डर",
+      "amount_note": "कंपनी की कुल कीमत का लगभग 6% से 11%",
+      "about": "गुजरात के पीपावाव में जहाज़ बनाती है।",
+      "happened": "नॉर्वे की जहाज़ कंपनी Wilson ASA ने इसे चार मालवाहक जहाज़ बनाने का ऑर्डर दिया है।",
+      "how_big": "कंपनी ने सटीक रकम नहीं बताई, सिर्फ इतना कहा कि यह ₹751 करोड़ से ₹1,500 करोड़ के बीच है। यह शेयर बाज़ार में पूरी कंपनी की कीमत का लगभग 6% से 11% है।",
+      "catch": "पहला जहाज़ मिलने में 27 महीने तक लग सकते हैं। इसके बहुत कम शेयर रोज़ खरीदे-बेचे जाते हैं, इसलिए जल्दी बेचना मुश्किल हो सकता है।",
+      "watch": "ऑर्डर की सही रकम, और क्या ग्राहक कुछ पैसा पहले देता है।"
+     }
+    },
+    {
+     "symbol": "PANACHE",
+     "name": "Panache Digilife",
+     "news": "3-year deal to make projectors",
+     "filed": "2026-12-24T17:14",
+     "link": "https://nsearchives.nseindia.in/corporate/PANACHE_24122026170958_Press_Release_CMA_Projector_Signed.pdf",
+     "prev_close": 899,
+     "listed_price": 899,
+     "listed_at": "2026-12-24T18:50",
+     "catch": "The company has not said how much money the deal will bring in, or who the customer is. Few of its shares are traded each day, so they can be hard to sell quickly.",
+     "watch": "An announcement that says how much the deal is worth and when production starts.",
+     "about": "Makes electronic devices for other brands.",
+     "happened": "It signed a deal to make 50,000 projectors over three years for the Indian arm of a Taiwan-based company, which it did not name.",
+     "how_big": "No amount was given. The 50,000 projectors work out to about 16,700 a year. The whole company is worth about ₹1,450 crore on the stock market.",
+     "amount": "No amount given",
+     "amount_note": "50,000 projectors over 3 years",
+     "hi": {
+      "news": "प्रोजेक्टर बनाने का 3 साल का सौदा",
+      "amount": "रकम नहीं बताई गई",
+      "amount_note": "3 साल में 50,000 प्रोजेक्टर",
+      "about": "दूसरे ब्रांडों के लिए इलेक्ट्रॉनिक सामान बनाती है।",
+      "happened": "इसने ताइवान की एक कंपनी की भारतीय शाखा के लिए तीन साल में 50,000 प्रोजेक्टर बनाने का सौदा किया है। उस कंपनी का नाम नहीं बताया गया।",
+      "how_big": "रकम नहीं बताई गई। 50,000 प्रोजेक्टर का मतलब है साल में लगभग 16,700। शेयर बाज़ार में पूरी कंपनी की कीमत लगभग ₹1,450 करोड़ है।",
+      "catch": "कंपनी ने नहीं बताया कि इस सौदे से कितना पैसा आएगा या ग्राहक कौन है। इसके कम शेयर रोज़ खरीदे-बेचे जाते हैं, इसलिए इन्हें जल्दी बेचना मुश्किल हो सकता है।",
+      "watch": "ऐसी घोषणा जो बताए कि सौदा कितने का है और काम कब शुरू होगा।"
+     }
+    }
+   ],
+   "left_out": [
+    {
+     "name": "BEL",
+     "why": "It won ₹1,035 crore of orders, but that is tiny for a company of its size (about 0.3% of what it is worth).",
+     "why_hi": "इसे ₹1,035 करोड़ के ऑर्डर मिले, पर इतनी बड़ी कंपनी के लिए यह बहुत कम है (उसकी कुल कीमत का लगभग 0.3%)।"
+    },
+    {
+     "name": "Keystone Realtors (Rustomjee)",
+     "why": "Its agreement with Marubeni is not final, and no amount was given.",
+     "why_hi": "Marubeni के साथ इसका समझौता अभी पक्का नहीं है, और कोई रकम नहीं बताई गई।"
+    },
+    {
+     "name": "TVS Supply Chain",
+     "why": "It did not say how much its agreement with Sankyu is worth. The share price also fell 7.1%.",
+     "why_hi": "इसने नहीं बताया कि Sankyu के साथ समझौता कितने का है। शेयर का भाव भी 7.1% गिरा।"
+    },
+    {
+     "name": "Zaggle",
+     "why": "It won a five-year contract from Gujarat Energy, but did not say how much it is worth.",
+     "why_hi": "इसे Gujarat Energy से पाँच साल का काम मिला, पर रकम नहीं बताई गई।"
+    },
+    {
+     "name": "Sudarshan Chemical",
+     "why": "It will buy back up to ₹210 crore of its own shares, but that is only about 2% of them.",
+     "why_hi": "यह अपने ₹210 करोड़ तक के शेयर वापस खरीदेगी, पर यह कुल शेयरों का सिर्फ लगभग 2% है।"
+    },
+    {
+     "name": "Cubex Tubings",
+     "why": "It won an ₹11 crore order, but very few of its shares are being traded.",
+     "why_hi": "इसे ₹11 करोड़ का ऑर्डर मिला, पर इसके बहुत कम शेयर खरीदे-बेचे जा रहे हैं।"
+    },
+    {
+     "name": "Kernex Microsystems",
+     "why": "It won a legal case over claims of about ₹1,410 crore, but this is a one-time event, not new business. The share price fell 2.6%.",
+     "why_hi": "लगभग ₹1,410 करोड़ के दावों का मुकदमा इसके पक्ष में गया, पर यह एक बार की बात है, नया कारोबार नहीं। शेयर का भाव 2.6% गिरा।"
+    },
+    {
+     "name": "Prime Focus",
+     "why": "It received the first USD 65 million of an investment, but this was already announced in September.",
+     "why_hi": "इसे एक निवेश के पहले 6.5 करोड़ डॉलर मिले, पर इसकी घोषणा सितंबर में ही हो चुकी थी।"
+    },
+    {
+     "name": "Krystal Integrated Services",
+     "why": "Its share of two new sewage plant orders is about ₹71 crore, but very few of its shares are being traded.",
+     "why_hi": "सीवेज प्लांट के दो नए ऑर्डर में इसका हिस्सा लगभग ₹71 करोड़ है, पर इसके बहुत कम शेयर खरीदे-बेचे जा रहे हैं।"
+    },
+    {
+     "name": "Waaree Renewable Technologies",
+     "why": "Its subsidiary won a power line order, but the company did not say how much it is worth.",
+     "why_hi": "इसकी सहायक कंपनी को बिजली की लाइन बनाने का ऑर्डर मिला, पर रकम नहीं बताई गई।"
+    }
+   ],
+   "note_hi": "ये शेयर खबर आने के बाद जोड़े गए, इसलिए ज़्यादातर के भाव पहले ही बदल चुके थे।"
+  }
+ ]
+}
