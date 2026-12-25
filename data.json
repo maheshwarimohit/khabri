@@ -422,8 +422,8 @@
      "how_big": "The company gave no amount. News reports say the programme is worth about ₹15,000 crore over 7 years, for the first five test aircraft, and that Bharat Forge will hold half of the new company. Bharat Forge is worth about ₹90,000 crore on the stock market.",
      "catch": "The order itself has not been placed yet. News that this group had made the lowest bid came out on 8 December, so the price may already include it.",
      "watch": "The signed order, its exact value and how much of the work goes to Bharat Forge.",
-     "amount": "No amount given",
-     "amount_note": "News reports say about ₹15,000 crore in all, shared by three companies",
+     "amount": "About ₹15,000 crore (from news reports, shared by 3 companies)",
+     "amount_note": "Bharat Forge's half would be about 8% of what it is worth. The company has not announced the amount yet.",
      "strength": {
       "amount_cr": null,
       "firm": "chosen",
@@ -443,8 +443,8 @@
      "strength_why": "The group is chosen, but the order is not placed yet. Going by news reports, Bharat Forge's half would be about 8% of what the company is worth, spread over 7 years.",
      "hi": {
       "news": "भारत का नया लड़ाकू विमान बनाने के लिए इसका समूह चुना गया",
-      "amount": "रकम नहीं बताई गई",
-      "amount_note": "खबरों के मुताबिक कुल लगभग ₹15,000 करोड़, जिसमें तीन कंपनियों का हिस्सा है",
+      "amount": "लगभग ₹15,000 करोड़ (खबरों के मुताबिक, 3 कंपनियों में बँटेगा)",
+      "amount_note": "इसमें Bharat Forge का आधा हिस्सा उसकी कीमत का लगभग 8% होगा। कंपनी ने रकम अभी नहीं बताई है।",
       "about": "गाड़ियों, विमानों, रक्षा और उद्योगों के लिए धातु के पुर्ज़े बनाती है।",
       "happened": "सरकार की विमान एजेंसी ने बताया है कि AMCA लड़ाकू विमान के लिए Bharat Forge की अगुवाई वाला समूह चुना गया है। ऑर्डर एक नई कंपनी को मिलेगा, जिसे Bharat Forge, BEML और Data Patterns मिलकर बनाएँगी।",
       "how_big": "कंपनी ने रकम नहीं बताई। खबरों के मुताबिक पहले पाँच परीक्षण विमानों का यह काम 7 साल में लगभग ₹15,000 करोड़ का है, और नई कंपनी में आधा हिस्सा Bharat Forge का होगा। शेयर बाज़ार में Bharat Forge की कीमत लगभग ₹90,000 करोड़ है।",
@@ -535,8 +535,8 @@
      "how_big": "The company gave no amount. News reports say about ₹15,000 crore over 7 years, and that BEML will hold 30% of the new company. That would be about ₹4,500 crore, or 22% of what BEML is worth on the stock market.",
      "catch": "The order itself has not been placed yet. News that this group had made the lowest bid came out on 8 December, so the price may already include it.",
      "watch": "The signed order, its exact value and how much of the work goes to BEML.",
-     "amount": "No amount given",
-     "amount_note": "News reports say about ₹15,000 crore in all, shared by three companies",
+     "amount": "About ₹15,000 crore (from news reports, shared by 3 companies)",
+     "amount_note": "BEML's 30% would be about 22% of what it is worth. The company has not announced the amount yet.",
      "strength": {
       "amount_cr": null,
       "firm": "chosen",
@@ -556,8 +556,8 @@
      "strength_why": "The order is not placed yet, and the company has not told us the amount, its share or the start date. If the reported amount is confirmed, this would be large for BEML.",
      "hi": {
       "news": "भारत का नया लड़ाकू विमान बनाने के लिए इसका समूह चुना गया",
-      "amount": "रकम नहीं बताई गई",
-      "amount_note": "खबरों के मुताबिक कुल लगभग ₹15,000 करोड़, जिसमें तीन कंपनियों का हिस्सा है",
+      "amount": "लगभग ₹15,000 करोड़ (खबरों के मुताबिक, 3 कंपनियों में बँटेगा)",
+      "amount_note": "इसमें BEML का 30% हिस्सा उसकी कीमत का लगभग 22% होगा। कंपनी ने रकम अभी नहीं बताई है।",
       "about": "सरकारी कंपनी, जो रक्षा की गाड़ियाँ, खदान की मशीनें और ट्रेन और मेट्रो के डिब्बे बनाती है।",
       "happened": "यह वही खबर है जो Bharat Forge की है। AMCA लड़ाकू विमान के लिए चुनी गई तीन कंपनियों में BEML भी है। ऑर्डर एक नई कंपनी को मिलेगा, जिसे तीनों मिलकर बनाएँगी।",
       "how_big": "कंपनी ने रकम नहीं बताई। खबरों के मुताबिक यह 7 साल में लगभग ₹15,000 करोड़ का काम है और नई कंपनी में BEML का हिस्सा 30% होगा। यह लगभग ₹4,500 करोड़ बनता है, यानी शेयर बाज़ार में BEML की कीमत का 22%।",
