@@ -15,7 +15,7 @@ import org.json.JSONObject;
 /** The list and the page: newest from the internet, else the last saved copy, else the one in the app. */
 final class Feed {
     static String base = "https://raw.githubusercontent.com/maheshwarimohit/khabri/main/";
-    static final String DATA = "data.json", PAGE = "index.html";
+    static final String DATA = "data.json", PAGE = "index.html", STARS = "stars.json";
 
     private Feed() {}
 
@@ -32,12 +32,17 @@ final class Feed {
         } else if (!s.contains("fetch('data.json')") || !s.contains("</html>")) {
             throw new IOException("bad page");
         }
+        save(c, name, b);
+        return b;
+    }
+
+    /** Replaces the saved copy in one step, so a half-written file is never left behind. */
+    static void save(Context c, String name, byte[] b) throws IOException {
         synchronized (Feed.class) {
             File tmp = new File(c.getFilesDir(), name + ".new");
             try (FileOutputStream o = new FileOutputStream(tmp)) { o.write(b); }
             if (!tmp.renameTo(new File(c.getFilesDir(), name))) throw new IOException("not saved");
         }
-        return b;
     }
 
     static byte[] get(String name) throws IOException {

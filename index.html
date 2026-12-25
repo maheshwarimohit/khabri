@@ -35,10 +35,12 @@ article:last-child{padding-bottom:0}
 .go{display:inline-flex;align-items:center;min-height:44px}
 dl{margin:0;display:grid;gap:16px;align-content:start}dt{font-weight:600}dd{margin:0}
 #stale{background:var(--blue);color:#fff;display:flex;flex-wrap:wrap;gap:6px 20px;align-items:center;padding-block:8px}#stale a{color:#fff;font-weight:600;min-height:44px;display:inline-flex;align-items:center}
-#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);max-width:calc(100vw - 32px);background:var(--ink);color:#fff;padding:12px 18px;border-radius:6px;font-weight:500}#toast:empty{display:none}
+#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);width:max-content;max-width:calc(100vw - 32px);box-sizing:border-box;background:var(--ink);color:#fff;padding:12px 18px;border-radius:6px;font-weight:500}#toast:empty{display:none}
 html[lang=hi] :is(h1,h2,h3,.amt,.head,summary){line-height:1.35}html[lang=hi] body{line-height:1.6}
 .lang{display:flex;border:1px solid #8b92a6;border-radius:4px;overflow:hidden}.lang button{height:44px;min-width:76px;padding:0 14px;border:0;background:#fff;color:var(--ink);font:500 16px Inter,"Noto Sans Devanagari",sans-serif;cursor:pointer}.lang button[aria-pressed=true]{background:var(--blue);color:#fff}.lang button:focus-visible{outline-offset:-4px;outline-color:currentColor}
 .new{color:var(--blue)}
+.story{display:flex;align-items:flex-start;gap:4px}.story .head{flex:1;min-width:0}.star{flex:none;width:48px;height:48px;margin:-11px -8px -8px 0;padding:0;display:grid;place-items:center;border:0;border-radius:8px;background:none;color:#6b7183;cursor:pointer}.star[aria-pressed=true]{color:#a86a00}.star[aria-pressed=true] path{fill:#ffc02e}
+#back{height:48px;margin:0 0 14px;padding:0 16px;border:1px solid #8b92a6;border-radius:4px;background:#fff;color:var(--blue);font:600 16px Inter,"Noto Sans Devanagari",sans-serif;cursor:pointer}
 #rules{margin-top:8px;max-width:75ch}
 .zone{border-top:1px solid var(--line)}
 #old{margin-top:18px;border-collapse:collapse;width:100%}
@@ -59,7 +61,7 @@ article,article dl{grid-template-columns:minmax(0,1fr)}#old{font-size:14px}}
 <nav aria-label="Choose a day"><button id="prev" aria-label="Earlier list">‹</button><select id="day" aria-label="List date"></select><button id="next" aria-label="Later list">›</button><a id="again" href="https://claude.ai/artifact/QAYcabFzdGCPN5hBJAqJf7" target="_blank" rel="noopener" data-t="refresh">Refresh</a></nav></header>
 <main>
 <div class="band" id="stale" role="status" hidden><p data-t="newer">A newer update should be ready.</p><a id="latest" href="https://claude.ai/artifact/QAYcabFzdGCPN5hBJAqJf7" target="_blank" rel="noopener" data-t="latest">Show the latest</a></div>
-<section class="band" id="top"><h2 id="find">Loading the list…</h2><p id="when"></p><p id="meaning" data-t="meaning">"News strength" describes the news itself. It does not say whether the price will rise.</p></section>
+<section class="band" id="top"><button id="back" data-t="back" hidden>Back to the list</button><h2 id="find">Loading the list…</h2><p id="when"></p><p id="meaning" data-t="meaning">"News strength" describes the news itself. It does not say whether the price will rise.</p></section>
 <section class="band" id="stocks" aria-label="Stocks"></section>
 <section class="band zone" id="past"><h2 data-t="earlier">Earlier lists</h2><p id="sum" style="margin-top:8px"></p>
 <table id="old"><thead><tr><th data-t="date">Date</th><th data-t="stock">Stock</th><th data-t="news">News</th></tr></thead><tbody></tbody></table></section>
@@ -118,6 +120,7 @@ en:{title:'Khabri',refresh:'Refresh',newer:'A newer update should be ready.',lat
   ['Expensive share','The price is 50 times the yearly profit per share or more, or the company is losing money. We use the price before the news.'],
   ['NSE tags','These come from the lists NSE puts out after each trading day. We look them up again at every update. A daily limit is shown only when it is 10% or less.'],
   ['When a figure is missing','We say so. We never guess.']],
+ star:n=>`Star this news: ${n}`,starred:'Starred. To see it later, open ☰ and touch Starred news.',unstarred:'Star removed.',nostar:'Could not save the star. Please try again.',stars:n=>'Starred news: '+n,nostars:'No starred news yet',starhow:'Touch the star beside any news to keep it here.',starkept:'The newest star comes first. Stars are saved only on this phone.',back:'‹ Back to the list',
  copy:n=>`Copy the name ${n}`,copied:n=>`Copied: ${n}`,nocopy:'Could not copy. Press and hold the name to copy it.',prev:'Earlier list',nxt:'Later list',pick:'List date'},
 hi:{title:'खबरी',refresh:'ताज़ा करें',newer:'नई जानकारी आ चुकी होगी।',latest:'नई सूची देखें',earlier:'पुरानी सूचियाँ',date:'तारीख',stock:'शेयर',news:'खबर',left:'जो खबरें देखीं, पर सूची में नहीं जोड़ीं',
  foot1:'यह सिर्फ नज़र रखने के लिए शेयरों की सूची है, खरीदने की सलाह नहीं। हमने पुराने भावों पर ऐसी खबरों को जाँचा, तो बाज़ार खुलते ही खरीदने से औसतन फ़ायदा नहीं हुआ।',
@@ -161,6 +164,7 @@ hi:{title:'खबरी',refresh:'ताज़ा करें',newer:'नई �
   ['शेयर महँगा','भाव एक शेयर पर होने वाले सालाना मुनाफ़े का 50 गुना या ज़्यादा है, या कंपनी घाटे में है। हम खबर से पहले का भाव लेते हैं।'],
   ['NSE के टैग','ये NSE की उन सूचियों से आते हैं जो हर कारोबारी दिन के बाद निकलती हैं। हम इन्हें हर अपडेट पर दोबारा देखते हैं। रोज़ की सीमा तभी दिखाते हैं जब वह 10% या कम हो।'],
   ['जब कोई आँकड़ा न मिले','हम साफ़ बता देते हैं। अंदाज़ा कभी नहीं लगाते।']],
+ star:n=>`इस खबर पर स्टार लगाएँ: ${n}`,starred:'स्टार लग गया। बाद में देखने के लिए ☰ खोलें और "स्टार वाली खबरें" दबाएँ।',unstarred:'स्टार हटा दिया।',nostar:'स्टार सेव नहीं हुआ। फिर कोशिश करें।',stars:n=>'स्टार वाली खबरें: '+n,nostars:'अभी किसी खबर पर स्टार नहीं है',starhow:'किसी भी खबर के पास बने स्टार को दबाएँ, वह खबर यहाँ मिल जाएगी।',starkept:'जिस पर सबसे बाद में स्टार लगाया, वह सबसे ऊपर है। स्टार सिर्फ इसी फ़ोन में सेव रहते हैं।',back:'‹ सूची पर वापस जाएँ',
  copy:n=>`${n} नाम कॉपी करें`,copied:n=>`कॉपी हो गया: ${n}`,nocopy:'कॉपी नहीं हुआ। नाम को दबाकर रखें और कॉपी करें।',prev:'पिछली सूची',nxt:'अगली सूची',pick:'सूची की तारीख'}};
 const PAGE='https://claude.ai/artifact/QAYcabFzdGCPN5hBJAqJf7';
 let lang='en',t=T.en;
@@ -213,18 +217,41 @@ function marks(s){
  const A=tagsOf(m);
  return `<p class="tagged" tabindex="-1">${e(t.tagged(dt(m.at)))}</p><ul class="warn">`+A.map(([,a,b])=>`<li${plain(A)?'':' class="bad"'}><b>${e(a)}</b><br>${e(b)}</li>`).join('')+'</ul>';
 }
+// Stars exist only in the Khabri app, which provides window.khabriStars and opens the starred list from its menu.
+const stars=window.khabriStars,key=s=>s.symbol+'|'+s.filed;
+let starred=null; // the stories on the starred list while it is open
+const starOf=s=>{if(!stars)return '';const k=key(s);return `<button class="star" data-k="${e(k)}" aria-pressed="${stars.has(k)}" aria-label="${e(t.star(s.name))}"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.2l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 17l-5.4 2.9 1.1-6.1-4.5-4.2 6.1-.8z"/></svg></button>`};
+// A starred story is taken from today's data when it is there, else from the copy saved with its star.
+const stories=()=>new Map(D.lists.flatMap(l=>l.stocks.map(s=>[key(s),s])));
+function openStars(on){
+ if(!stars||!D||!on&&!starred)return;
+ if(on){const now=stories();starred=stars.all().map(([k,s])=>now.get(k)||s)}else starred=null;
+ $('toast').textContent='';stars.open(on);show();scrollTo(0,0);
+}
+if(stars)window.khabriStarred=openStars;
+function card(s){
+ const p=px(s),m=p&&p.prev?(p.price/p.prev-1)*100:null,c=m==null?'':cls(m);return `<article><div><div class="name"><h3>${e(s.name)}</h3><button class="copy" data-n="${e(s.name)}" aria-label="${e(t.copy(s.name))}"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="1.5"/><path d="M4.5 13H3V3h10v1.5"/></svg></button><time datetime="${e(s.filed)}+05:30" aria-label="${e(t.filed(when(s.filed)))}">${dt(s.filed)}<br>${tm(s.filed)}</time></div>${badges(s)}<p class="about">${e(tr(s,'about'))}</p><p class="lab">${t.price}</p><p class="price num">${p?rs(p.price):t.noprice}</p>${c?`<p class="${c}">${t[c=='flat'?'same':c](...(c=='flat'?[]:[Math.abs(m).toFixed(1)]),dt(p.at))}</p>`:''}<a class="go" href="https://www.nseindia.com/get-quotes/equity?symbol=${encodeURIComponent(s.symbol)}" target="_blank" rel="noopener">${t.live}</a></div>
+<div class="lead"><div class="story"><p class="head">${e(tr(s,'news'))}</p>${starOf(s)}</div><p class="amt">${e(tr(s,'amount'))}</p><p>${e(tr(s,'amount_note'))}</p>${force(s)}${warns(s)}${marks(s)}</div>
+<dl><div><dt>${t.happened}</dt><dd>${e(tr(s,'happened'))}</dd></div><div><dt>${t.big}</dt><dd>${e(tr(s,'how_big'))}</dd></div></dl>
+<dl><div><dt>${t.care}</dt><dd>${e(tr(s,'catch'))}</dd></div><div><dt>${t.next}</dt><dd>${e(tr(s,'watch'))}</dd></div></dl>
+<p class="meta"><a class="go" href="${url(s.link)}" target="_blank" rel="noopener">${t.read}</a><span>${t.filed(when(s.filed))}</span><span>${t.added(when(s.listed_at))}${s.listed_at==D.checked?' <b class="new">'+t.isnew+'</b>':''}</span></p></article>`;
+}
 function show(){
+ for(const i of['past','how','outs','meaning'])$(i).hidden=!!starred;
+ $('back').hidden=!starred;
+ if(starred){
+  $('find').textContent=starred.length?t.stars(starred.length):t.nostars;
+  $('when').textContent=starred.length?t.starkept:t.starhow;
+  $('stocks').hidden=!starred.length;$('stocks').innerHTML=starred.map(card).join('');
+  return;
+ }
  const L=D.lists[at],S=[...L.stocks].sort((a,b)=>b.listed_at.localeCompare(a.listed_at));
  $('day').value=at;$('prev').disabled=at>=D.lists.length-1;$('next').disabled=at<=0;
  $('find').textContent=S.length?t.count(S.length):t.none;
  const last=S.map(s=>px(s)?.at).filter(Boolean).sort().pop();
  $('when').textContent=[t.intro,lang=='hi'&&L.note_hi||L.note,D.checked?t.checked(when(D.checked,t.at)):'',last?t.priced(when(last,t.at)):''].filter(Boolean).join(' ');
  $('stocks').hidden=!S.length;
- $('stocks').innerHTML=S.map(s=>{const p=px(s),m=p&&p.prev?(p.price/p.prev-1)*100:null,c=m==null?'':cls(m);return `<article><div><div class="name"><h3>${e(s.name)}</h3><button class="copy" data-n="${e(s.name)}" aria-label="${e(t.copy(s.name))}"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="1.5"/><path d="M4.5 13H3V3h10v1.5"/></svg></button><time datetime="${e(s.filed)}+05:30" aria-label="${e(t.filed(when(s.filed)))}">${dt(s.filed)}<br>${tm(s.filed)}</time></div>${badges(s)}<p class="about">${e(tr(s,'about'))}</p><p class="lab">${t.price}</p><p class="price num">${p?rs(p.price):t.noprice}</p>${c?`<p class="${c}">${t[c=='flat'?'same':c](...(c=='flat'?[]:[Math.abs(m).toFixed(1)]),dt(p.at))}</p>`:''}<a class="go" href="https://www.nseindia.com/get-quotes/equity?symbol=${encodeURIComponent(s.symbol)}" target="_blank" rel="noopener">${t.live}</a></div>
-<div class="lead"><p class="head">${e(tr(s,'news'))}</p><p class="amt">${e(tr(s,'amount'))}</p><p>${e(tr(s,'amount_note'))}</p>${force(s)}${warns(s)}${marks(s)}</div>
-<dl><div><dt>${t.happened}</dt><dd>${e(tr(s,'happened'))}</dd></div><div><dt>${t.big}</dt><dd>${e(tr(s,'how_big'))}</dd></div></dl>
-<dl><div><dt>${t.care}</dt><dd>${e(tr(s,'catch'))}</dd></div><div><dt>${t.next}</dt><dd>${e(tr(s,'watch'))}</dd></div></dl>
-<p class="meta"><a class="go" href="${url(s.link)}" target="_blank" rel="noopener">${t.read}</a><span>${t.filed(when(s.filed))}</span><span>${t.added(when(s.listed_at))}${s.listed_at==D.checked?' <b class="new">'+t.isnew+'</b>':''}</span></p></article>`}).join('');
+ $('stocks').innerHTML=S.map(card).join('');
  const O=L.left_out||[];$('outs').hidden=!O.length;
  $('outs').querySelector('ul').innerHTML=O.map(o=>`<li><b>${e(o.name)}</b><br>${e(lang=='hi'&&o.why_hi||o.why)}</li>`).join('');
 }
@@ -248,7 +275,7 @@ function words(){
  else{$('find').textContent=failed?t.failed:t.loading;$('when').textContent=failed?t.retry:''}
 }
 const keep=()=>{if(location.hash!=tag())location.hash=tag()};
-const go=i=>{at=Math.max(0,Math.min(D.lists.length-1,i));keep();show()};
+const go=i=>{if(starred){starred=null;stars.open(false)}at=Math.max(0,Math.min(D.lists.length-1,i));keep();show()};
 const pick=l=>{lang=l;try{localStorage.setItem('watchlist-lang',l)}catch{}words();keep()};
 function route(){
  const h=location.hash.slice(1),l=/^(en|hi)(-|$)/.exec(h)?.[1],d=/\d{4}-\d\d-\d\d$/.exec(h)?.[0];
@@ -264,17 +291,23 @@ $('to-en').onclick=()=>pick('en');$('to-hi').onclick=()=>pick('hi');
 $('day').onchange=ev=>go(+ev.target.value);$('prev').onclick=()=>go(at+1);$('next').onclick=()=>go(at-1);
 $('old').onclick=ev=>{const b=ev.target.closest('.day');if(b){go(+b.dataset.i);scrollTo(0,0)}};
 let off;
+const toast=x=>{$('toast').textContent=x;clearTimeout(off);off=setTimeout(()=>{$('toast').textContent='';for(const b of document.querySelectorAll('.copy.ok'))b.classList.remove('ok')},2500)};
+$('back').onclick=()=>openStars(false);
 $('stocks').onclick=async ev=>{
  const g=ev.target.closest('button.badges');
  if(g){const x=g.closest('article').querySelector('.tagged');x.scrollIntoView({block:'start'});x.focus({preventScroll:true});return}
+ const r=ev.target.closest('.star');
+ if(r){
+  const k=r.dataset.k,on=!stars.has(k),ok=stars.set(k,on?stories().get(k)||starred?.find(s=>key(s)==k):null);
+  r.setAttribute('aria-pressed',stars.has(k));toast(!ok?t.nostar:on?t.starred:t.unstarred);return;
+ }
  const b=ev.target.closest('.copy');if(!b)return;
  let ok=false;
  try{await navigator.clipboard.writeText(b.dataset.n);ok=true}catch{
   const a=document.createElement('textarea');a.value=b.dataset.n;a.readOnly=true;a.style.cssText='position:fixed;top:0;left:0;opacity:0;font-size:16px';
   document.body.append(a);a.select();a.setSelectionRange(0,a.value.length);try{ok=document.execCommand('copy')}catch{}a.remove();
  }
- b.classList.toggle('ok',ok);$('toast').textContent=ok?t.copied(b.dataset.n):t.nocopy;
- clearTimeout(off);off=setTimeout(()=>{$('toast').textContent='';b.classList.remove('ok')},2500);
+ b.classList.toggle('ok',ok);toast(ok?t.copied(b.dataset.n):t.nocopy);
 };
 addEventListener('hashchange',()=>{if(location.hash!=tag())route()});
 // An open page keeps the version it was opened with, so say when a later daily update should be out.

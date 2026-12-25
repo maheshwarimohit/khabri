@@ -202,7 +202,7 @@ public final class MainActivity extends Activity {
         }).start();
     }
 
-    /** While the menu is open, the phone's Back button closes it instead of leaving the app. */
+    /** While the menu or the starred list is open, the phone's Back button closes it instead of leaving the app. */
     private void menuOpen(boolean open) {
         if (menu == open) return;
         menu = open;
@@ -214,7 +214,7 @@ public final class MainActivity extends Activity {
     }
 
     private void closeMenu() {
-        if (web != null) web.evaluateJavascript("window.khabriMenu&&khabriMenu(false)", null);
+        if (web != null) web.evaluateJavascript("window.khabriBack&&khabriBack()", null);
     }
 
     @Override public void onBackPressed() {
@@ -265,6 +265,17 @@ public final class MainActivity extends Activity {
     /** What the page can tell the app. */
     final class Page {
         @JavascriptInterface public void menu(boolean open) { runOnUiThread(() -> menuOpen(open)); }
+
+        /** The starred stories, as the page saved them. */
+        @JavascriptInterface public String stars() {
+            try { return new String(Feed.saved(MainActivity.this, Feed.STARS), StandardCharsets.UTF_8); }
+            catch (IOException noneYet) { return "{}"; }
+        }
+
+        @JavascriptInterface public boolean saveStars(String json) {
+            try { Feed.save(MainActivity.this, Feed.STARS, json.getBytes(StandardCharsets.UTF_8)); return true; }
+            catch (IOException notSaved) { return false; }
+        }
 
         /** Alerts use this language too, and the app opens in it next time. */
         @JavascriptInterface public void lang(String l) {
