@@ -108,6 +108,6 @@ public final class Updater extends BroadcastReceiver {
         p.edit().remove("updating").commit();
         if (!here) return;
         Alerts.updated(c);
-        if (Popup.allowed(c)) c.startActivity(Alerts.openApp(c)); // without that permission, the notification opens it
+        if (Popup.allowed(c)) c.startActivity(Alerts.openApp(c, "")); // without that permission, the notification opens it
     }
 }

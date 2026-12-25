@@ -16,8 +16,10 @@ import java.nio.charset.StandardCharsets;
 import java.util.ArrayList;
 import java.util.Calendar;
 import java.util.Collections;
+import java.util.HashMap;
 import java.util.HashSet;
 import java.util.List;
+import java.util.Map;
 import java.util.Set;
 import java.util.TimeZone;
 import org.json.JSONArray;
@@ -75,6 +77,11 @@ final class Alerts {
         try { Feed.download(c, Feed.PAGE); } catch (IOException keepSavedPage) { }
         try { Updater.check(c); } catch (IOException nextTime) { }
         try { compare(c, b, true); } catch (JSONException e) { throw new IOException(e); }
+        if (Mine.all(c).length() > 0) {
+            // The rules for the person's own shares can change, and shares move between series.
+            try { Feed.daily(c, Feed.SHARES); } catch (IOException keepSaved) { }
+            Mine.check(c);
+        }
     }
 
     /** Remembers every stock in the list. With alert true, notifies about the ones not seen before. */
@@ -96,18 +103,37 @@ final class Alerts {
         if (seen != null) now.addAll(seen);
         p.edit().putStringSet("seen", now).commit();
         List<JSONObject> answers = Asks.answered(c, all);
-        Set<Integer> notes = new HashSet<>();
+        Map<Integer, String> notes = new HashMap<>(); // and the share each one opens, or "" for the list
         // Told even while the app is open: the person asked for these and may be looking at something else.
         for (JSONObject a : answers) {
             answer(c, a);
-            notes.add(answerId(a));
+            notes.put(answerId(a), a.optString("symbol"));
         }
         if (!alert) return;
         for (JSONObject s : fresh) {
             show(c, s);
-            notes.add(id(s));
+            notes.put(id(s), "");
         }
+        pop(c, notes);
+    }
+
+    static void pop(Context c, Map<Integer, String> notes) {
         if (!notes.isEmpty() && !night() && !MainActivity.front) Popup.show(c, notes);
+    }
+
+    static int mineId(String symbol) { return ("mine|" + symbol).hashCode(); }
+
+    /** One of the person's own shares announced something: see Mine. */
+    static void mine(Context c, String symbol, String name, List<JSONObject> news, Mine.Rules rules) {
+        boolean hi = hindi(c);
+        StringBuilder full = new StringBuilder();
+        for (JSONObject r : news.subList(0, Math.min(3, news.size()))) {
+            if (full.length() > 0) full.append("\n\n");
+            if (news.size() > 1) full.append(rules.kind(r, hi)).append("\n");
+            String own = Mine.Rules.own(r);
+            full.append(own.length() > 300 ? own.substring(0, 300) + "…" : own);
+        }
+        post(c, mineId(symbol), symbol, name + ": " + rules.kind(news.get(0), hi), Mine.Rules.own(news.get(0)), full.toString());
     }
 
     static int id(JSONObject s) { return (s.optString("symbol") + "|" + s.optString("filed")).hashCode(); }
@@ -115,14 +141,14 @@ final class Alerts {
     static int answerId(JSONObject a) { return ("asked|" + a.optString("symbol")).hashCode(); }
 
     private static void answer(Context c, JSONObject a) {
-        prefs(c).edit().putString("answer", a.optString("symbol")).commit(); // opened by a touch on the alert
         boolean hi = hindi(c);
         String t = hi ? "आपने इस शेयर के बारे में पूछा था। पढ़ने के लिए दबाएँ।" : "You asked about this share. Tap to read it.";
-        post(c, answerId(a), (hi ? "जानकारी आ गई: " : "Ready to read: ") + a.optString("name"), t, t);
+        post(c, answerId(a), a.optString("symbol"), (hi ? "जानकारी आ गई: " : "Ready to read: ") + a.optString("name"), t, t);
     }
 
-    static Intent openApp(Context c) {
-        return new Intent(c, MainActivity.class).putExtra("alert", true)
+    /** Opens the app from an alert, at this share, or at the list for "". */
+    static Intent openApp(Context c, String share) {
+        return new Intent(c, MainActivity.class).putExtra("alert", true).putExtra("share", share)
             .setFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TOP | Intent.FLAG_ACTIVITY_SINGLE_TOP);
     }
 
@@ -136,7 +162,7 @@ final class Alerts {
         boolean hi = hindi(c);
         JSONObject words = hi && s.has("hi") ? s.getJSONObject("hi") : s;
         String text = words.getString("news") + "\n" + words.getString("amount") + "\n" + words.getString("amount_note");
-        post(c, id(s), (hi ? "नया शेयर: " : "New stock: ") + s.getString("name"),
+        post(c, id(s), "", (hi ? "नया शेयर: " : "New stock: ") + s.getString("name"),
             words.getString("amount") + " · " + words.getString("news"), text);
     }
 
@@ -144,28 +170,28 @@ final class Alerts {
     static void hello(Context c) {
         boolean hi = hindi(c);
         String t = hi ? "नया शेयर जुड़ने पर यहाँ सूचना आएगी।" : "You will get a message here when a new stock is added.";
-        post(c, 1, hi ? "खबरी की सूचनाएँ चालू हैं" : "Khabri alerts are on", t, t);
+        post(c, 1, "", hi ? "खबरी की सूचनाएँ चालू हैं" : "Khabri alerts are on", t, t);
     }
 
     /** The pop-up with the same sound and vibration as a new stock. Asked for by a touch, so it sounds at night too. */
     static void sample(Context c) {
         boolean hi = hindi(c);
         String t = hi ? "यह सिर्फ नमूना है। नए शेयर की सूचना ऐसे ही आएगी।" : "This is only a sample. A new stock will arrive like this.";
-        post(c, SAMPLE, hi ? "खबरी का नमूना" : "Khabri sample", t, t, false);
-        Popup.show(c, Collections.singleton(SAMPLE));
+        post(c, SAMPLE, "", hi ? "खबरी का नमूना" : "Khabri sample", t, t, false);
+        Popup.show(c, Collections.singletonMap(SAMPLE, ""));
     }
 
     static void updated(Context c) {
         boolean hi = hindi(c);
         String t = hi ? "खोलने के लिए दबाएँ।" : "Tap to open it.";
-        post(c, UPDATED, hi ? "खबरी अपडेट हो गया है" : "Khabri has been updated", t, t, true);
+        post(c, UPDATED, "", hi ? "खबरी अपडेट हो गया है" : "Khabri has been updated", t, t, true);
     }
 
     static void clearUpdated(Context c) { c.getSystemService(NotificationManager.class).cancel(UPDATED); }
 
-    private static void post(Context c, int id, String title, String line, String full) { post(c, id, title, line, full, night()); }
+    private static void post(Context c, int id, String share, String title, String line, String full) { post(c, id, share, title, line, full, night()); }
 
-    private static void post(Context c, int id, String title, String line, String full, boolean quiet) {
+    private static void post(Context c, int id, String share, String title, String line, String full, boolean quiet) {
         NotificationManager nm = c.getSystemService(NotificationManager.class);
         boolean hi = hindi(c);
         nm.deleteNotificationChannel("new"); // 1.3 and older: no vibration, and Android never lets an app change that later
@@ -173,7 +199,7 @@ final class Alerts {
         day.enableVibration(true);
         nm.createNotificationChannel(day);
         nm.createNotificationChannel(new NotificationChannel(NIGHT, hi ? "बिना आवाज़ की सूचनाएँ" : "Silent messages", NotificationManager.IMPORTANCE_LOW));
-        PendingIntent open = PendingIntent.getActivity(c, 0, openApp(c), PendingIntent.FLAG_IMMUTABLE | PendingIntent.FLAG_UPDATE_CURRENT);
+        PendingIntent open = PendingIntent.getActivity(c, id, openApp(c, share), PendingIntent.FLAG_IMMUTABLE | PendingIntent.FLAG_UPDATE_CURRENT);
         nm.notify(id, new Notification.Builder(c, quiet ? NIGHT : DAY)
             .setSmallIcon(R.drawable.note).setColor(0xFF1240E0)
             .setContentTitle(title).setContentText(line)

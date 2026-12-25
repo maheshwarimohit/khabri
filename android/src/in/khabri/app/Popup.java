@@ -19,8 +19,8 @@ import android.view.animation.OvershootInterpolator;
 import android.widget.FrameLayout;
 import android.widget.LinearLayout;
 import android.widget.TextView;
-import java.util.HashSet;
-import java.util.Set;
+import java.util.HashMap;
+import java.util.Map;
 
 /**
  * A square with only the word खबरी and two buttons, open and close, over whatever is on the screen.
@@ -28,20 +28,20 @@ import java.util.Set;
  */
 final class Popup {
     // Used on the main thread only.
-    private static final Set<Integer> notes = new HashSet<>();
+    private static final Map<Integer, String> notes = new HashMap<>();
     private static FrameLayout shade;
 
     private Popup() {}
 
     static boolean allowed(Context c) { return Settings.canDrawOverlays(c); }
 
-    /** noteIds: the notifications this stands for. They are cleared if the person opens the app from here. */
-    static void show(Context context, Set<Integer> noteIds) {
+    /** covers: the notifications this stands for, each with the share it opens, or "" for the list. */
+    static void show(Context context, Map<Integer, String> covers) {
         Context c = context.getApplicationContext();
         if (!allowed(c)) return;
-        Set<Integer> ids = new HashSet<>(noteIds);
+        Map<Integer, String> copy = new HashMap<>(covers);
         new Handler(Looper.getMainLooper()).post(() -> {
-            notes.addAll(ids);
+            notes.putAll(copy);
             if (shade != null) return;
             try {
                 open(c);
@@ -91,9 +91,12 @@ final class Popup {
         LinearLayout row = new LinearLayout(c);
         TextView go = button(c, "खोलें", Color.WHITE, 0xFF1240E0), no = button(c, "बंद करें", 0x33FFFFFF, Color.WHITE);
         go.setOnClickListener(v -> {
-            for (int id : notes) c.getSystemService(NotificationManager.class).cancel(id);
+            // Opens the list if there is a new stock in it, else one share. Clears only the alerts for what it opens.
+            String share = notes.isEmpty() || notes.containsValue("") ? "" : notes.values().iterator().next();
+            for (Map.Entry<Integer, String> n : notes.entrySet())
+                if (n.getValue().equals(share)) c.getSystemService(NotificationManager.class).cancel(n.getKey());
             close(c);
-            c.startActivity(Alerts.openApp(c));
+            c.startActivity(Alerts.openApp(c, share));
         });
         no.setOnClickListener(v -> close(c));
         row.addView(go, new LinearLayout.LayoutParams(0, LayoutParams.MATCH_PARENT, 1));

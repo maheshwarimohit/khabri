@@ -38,6 +38,11 @@ final class Feed {
         return b;
     }
 
+    /** Downloads a file only if the saved copy is a day old. */
+    static void daily(Context c, String name) throws IOException {
+        if (System.currentTimeMillis() - new File(c.getFilesDir(), name).lastModified() > 86_400_000) download(c, name);
+    }
+
     /** Replaces the saved copy in one step, so a half-written file is never left behind. */
     static void save(Context c, String name, byte[] b) throws IOException {
         synchronized (Feed.class) {

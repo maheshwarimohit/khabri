@@ -93,6 +93,7 @@ public final class MainActivity extends Activity {
         web.getSettings().setDomStorageEnabled(true);
         web.getSettings().setAllowFileAccess(false);
         agent = web.getSettings().getUserAgentString();
+        Alerts.prefs(this).edit().putString("agent", agent).apply(); // for checks while the app is closed
         web.addJavascriptInterface(new Page(), "App");
         web.setWebViewClient(new Client());
         setContentView(frame());
@@ -234,13 +235,12 @@ public final class MainActivity extends Activity {
         super.onPause();
     }
 
-    /** After an alert about an answer (see Asks), the share to open. Used once. */
+    /** After an alert about one share, that share. Used once. */
     private String share() {
         if (!getIntent().getBooleanExtra("alert", false)) return null;
         getIntent().removeExtra("alert");
-        String share = Alerts.prefs(this).getString("answer", null);
-        if (share != null) Alerts.prefs(this).edit().remove("answer").commit();
-        return share;
+        String share = getIntent().getStringExtra("share");
+        return share == null || share.isEmpty() ? null : share;
     }
 
     private void load() {
@@ -288,6 +288,14 @@ public final class MainActivity extends Activity {
         @JavascriptInterface public boolean saveStars(String json) {
             try { Feed.save(MainActivity.this, Feed.STARS, json.getBytes(StandardCharsets.UTF_8)); return true; }
             catch (IOException notSaved) { return false; }
+        }
+
+        /** My shares: see Mine. */
+        @JavascriptInterface public String mine() { return Mine.all(MainActivity.this).toString(); }
+
+        @JavascriptInterface public boolean setMine(String symbol, String name, String series, boolean on) {
+            try { Mine.set(MainActivity.this, symbol, name, series, on); return true; }
+            catch (IOException | JSONException notSaved) { return false; }
         }
 
         /** The shares this phone asked about and has no answer for yet: see Asks. */

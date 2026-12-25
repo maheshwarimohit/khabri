@@ -28,9 +28,9 @@ const icon=d=>{const s=document.createElementNS('http://www.w3.org/2000/svg','sv
 const names={on:['Pop-up settings','पॉप-अप की सेटिंग'],off:['Turn on pop-ups','पॉप-अप चालू करें']};
 // Stars: {story key: {at, story}}, newest first when listed. The app keeps them on this phone.
 // The key is the same on every phone, so stars could later be shared between phones.
-let stars={},starRow;
+let stars={},starRow,mineRow;
 try{stars=JSON.parse(App.stars()).stars||{}}catch{}
-const count=()=>{if(!starRow)return;const n=Object.keys(stars).length;starRow[1]=[`Starred news (${n})`,`स्टार वाली खबरें (${n})`];starRow[0].textContent=starRow[1][hi()]};
+const count=()=>{if(!starRow)return;const m=Object.keys(JSON.parse(App.mine())).length;mineRow[1]=[`My shares (${m})`,`मेरे शेयर (${m})`];mineRow[0].textContent=mineRow[1][hi()];const n=Object.keys(stars).length;starRow[1]=[`Starred news (${n})`,`स्टार वाली खबरें (${n})`];starRow[0].textContent=starRow[1][hi()]};
 window.khabriStars={
  has:k=>Object.hasOwn(stars,k),
  all:()=>Object.entries(stars).sort((a,b)=>b[1].at-a[1].at).map(([k,x])=>[k,x.story]),
@@ -38,6 +38,7 @@ window.khabriStars={
  set:(k,story)=>{const next={...stars};if(story)next[k]={at:Date.now(),story};else delete next[k];if(!App.saveStars(JSON.stringify({version:1,stars:next})))return false;stars=next;count();return true},
  open:on=>{starsOpen=on;back()}
 };
+window.khabriCount=count;
 window.khabriSearch=true; // the app can pass the page's questions on to NSE
 let starsOpen=false;
 const back=()=>App.menu(starsOpen||root.classList.contains('menu')); // the phone's Back button closes these first
@@ -60,6 +61,9 @@ addEventListener('DOMContentLoaded',()=>{
  h1.after(open);
  const row=(href,d,w)=>{const s=make('span');say(s,w);const a=make('a',{href},icon(d),s);a.addEventListener('click',()=>set(false));return a};
  const popupLink=row('/popups','M4 5h16v14H4zM9 10h6v4H9z',popup?names.on:names.off);popupRow=words[words.length-1];
+ const mineLink=row('#','M4 8h16v11H4zM9 8V5h6v3M4 13h16',['','']);mineRow=words[words.length-1];
+ mineLink.hidden=!window.khabriMine;
+ mineLink.addEventListener('click',ev=>{ev.preventDefault();khabriMine()});
  const starLink=row('#',"M12 3.2l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 17l-5.4 2.9 1.1-6.1-4.5-4.2 6.1-.8z",['','']);starRow=words[words.length-1];count();
  starLink.hidden=!window.khabriStarred; // an older saved page has no starred list
  starLink.addEventListener('click',ev=>{ev.preventDefault();khabriStarred(true)});
@@ -71,6 +75,7 @@ addEventListener('DOMContentLoaded',()=>{
   make('div',{className:'top'},say(make('span'),['Menu','मेन्यू']),close),
   lang,
   lookLink,
+  mineLink,
   starLink,
   row(document.getElementById('again').getAttribute('href'),'M20 11a8 8 0 1 0-2.3 6.3M20 5v6h-6',['Refresh','ताज़ा करें']),
   row('/alerts','M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15zM10 21h4',['Alert and sound settings','सूचना और आवाज़ की सेटिंग']),
