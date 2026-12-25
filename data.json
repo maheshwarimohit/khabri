@@ -65,6 +65,16 @@
    "price": 326.6,
    "prev": 332.95,
    "at": "2026-12-24T16:00"
+  },
+  "ATOMBERG": {
+   "price": 172.54,
+   "prev": 172.48,
+   "at": "2026-12-24T16:00"
+  },
+  "PWL": {
+   "price": 143.14,
+   "prev": 147.57,
+   "at": "2026-12-24T16:00"
   }
  },
  "tags": {
@@ -180,6 +190,22 @@
    "watch": []
   },
   "RAMKY": {
+   "at": "2026-12-24",
+   "series": "EQ",
+   "limit": "20",
+   "tight": false,
+   "suspended": false,
+   "watch": []
+  },
+  "ATOMBERG": {
+   "at": "2026-12-24",
+   "series": "EQ",
+   "limit": "20",
+   "tight": false,
+   "suspended": false,
+   "watch": []
+  },
+  "PWL": {
    "at": "2026-12-24",
    "series": "EQ",
    "limit": "20",
@@ -977,6 +1003,103 @@
     }
    ],
    "note_hi": "ये शेयर खबर आने के बाद जोड़े गए, इसलिए ज़्यादातर के भाव पहले ही बदल चुके थे।"
+  }
+ ],
+ "asked": [
+  {
+   "symbol": "PWL",
+   "name": "PhysicsWallah",
+   "asked_at": "2026-12-25T10:37",
+   "checked_at": "2026-12-25T10:40",
+   "about": "Teaches students online and at coaching centres, mainly for school, engineering and medical entrance exams.",
+   "now": "It is moving into online college degrees, by buying into two companies in that business and setting up its own digital university. The amounts paid so far are small for a company worth about ₹41,700 crore.",
+   "news": [
+    {
+     "filed": "2026-12-19T17:21",
+     "link": "https://nsearchives.nseindia.in/corporate/NEAPSPW_19122026171450_AcqusitionCVSigned.pdf",
+     "text": "It paid ₹60 crore for 30% of College Vidya, which helps students choose and join online degrees. It plans to buy another 40% by March 2032."
+    },
+    {
+     "filed": "2026-12-01T20:28",
+     "link": "https://nsearchives.nseindia.in/corporate/NEAPSPW_01122026202834_IntimationAcquisitionsSigned.pdf",
+     "text": "Its board approved paying ₹74 crore for 51% of TeamLease Edtech, which runs online degree courses for universities. The rest is to be bought by March 2032."
+    },
+    {
+     "filed": "2026-11-23T16:09",
+     "link": "https://nsearchives.nseindia.in/corporate/NEAPSPW_23112026160912_PressreleaseIntimation.pdf",
+     "text": "The Punjab government cleared its digital university in Patiala. Classes are planned to start in July 2027."
+    }
+   ],
+   "results": "From July to September 2026, sales grew 18% to ₹1,242 crore and profit doubled to ₹142 crore, from ₹70 crore a year earlier. In the three months before that, it lost ₹88 crore.",
+   "results_link": "https://nsearchives.nseindia.in/corporate/NEAPSPW_04112026171920_Pressreleasesd.pdf",
+   "catch": "Its profit goes up and down a lot during the year, because it depends on exam and admission seasons. Its coaching centres are still losing money.",
+   "watch": "The October to December results, and whether the TeamLease Edtech purchase is completed.",
+   "hi": {
+    "about": "बच्चों को ऑनलाइन और कोचिंग सेंटर में पढ़ाती है, ज़्यादातर स्कूल, इंजीनियरिंग और मेडिकल की प्रवेश परीक्षाओं के लिए।",
+    "now": "यह ऑनलाइन कॉलेज डिग्री के कारोबार में उतर रही है। इसके लिए यह इसी काम की दो कंपनियों में हिस्सा खरीद रही है और अपनी डिजिटल यूनिवर्सिटी बना रही है। लगभग ₹41,700 करोड़ की कंपनी के लिए अब तक की रकम छोटी है।",
+    "news": [
+     "इसने ₹60 करोड़ में College Vidya का 30% हिस्सा खरीदा। यह कंपनी छात्रों को ऑनलाइन डिग्री चुनने और दाखिला लेने में मदद करती है। मार्च 2032 तक 40% हिस्सा और खरीदने की योजना है।",
+     "इसके बोर्ड ने ₹74 करोड़ में TeamLease Edtech का 51% हिस्सा खरीदने की मंज़ूरी दी। यह कंपनी यूनिवर्सिटियों के लिए ऑनलाइन डिग्री कोर्स चलाती है। बाकी हिस्सा मार्च 2032 तक खरीदना है।",
+     "पंजाब सरकार ने पटियाला में इसकी डिजिटल यूनिवर्सिटी को मंज़ूरी दी। पढ़ाई जुलाई 2027 से शुरू करने की योजना है।"
+    ],
+    "results": "जुलाई से सितंबर 2026 में बिक्री 18% बढ़कर ₹1,242 करोड़ हुई और मुनाफ़ा दोगुना होकर ₹142 करोड़ हो गया। एक साल पहले मुनाफ़ा ₹70 करोड़ था। पर उससे पिछले तीन महीनों में ₹88 करोड़ का घाटा हुआ था।",
+    "catch": "इसका मुनाफ़ा साल भर में बहुत ऊपर-नीचे होता है, क्योंकि वह परीक्षा और दाखिले के समय पर निर्भर है। इसके कोचिंग सेंटर अभी भी घाटे में हैं।",
+    "watch": "अक्टूबर से दिसंबर के नतीजे, और क्या TeamLease Edtech की खरीद पूरी होती है।"
+   },
+   "checks": {
+    "company_cr": 41658,
+    "traded_cr": 66.82,
+    "loans_cr": 12,
+    "own_cr": 4709,
+    "loans_at": "2026-09-30",
+    "lender": false,
+    "price_times": 444.9,
+    "price_why": null,
+    "few": "ok",
+    "debt": "ok",
+    "cost": "warn"
+   }
+  },
+  {
+   "symbol": "ATOMBERG",
+   "name": "Atomberg",
+   "asked_at": "2026-12-25T10:37",
+   "checked_at": "2026-12-25T10:40",
+   "about": "Makes power-saving fans, smart locks and kitchen appliances.",
+   "now": "It is new on the stock market. It sold its shares to the public at ₹127 each, and trading began on 18 December 2026. On 24 December the price was about 36% above that.",
+   "news": [
+    {
+     "filed": "2026-12-24T15:21",
+     "link": "https://nsearchives.nseindia.in/corporate/9969426767_24122026152027_Reg30_Issuance_of_Corporate_guarantee.pdf",
+     "text": "It promised a bank that it will repay loans of up to ₹75 crore if its own subsidiary cannot. This is a routine step, not new business."
+    }
+   ],
+   "results": "From April to September 2026, sales grew about 48% to ₹964 crore and it showed a profit of ₹16 crore. That profit came from a one-time gain of ₹93 crore. Without it, the company would have made a loss. These figures are from news reports on its share sale document.",
+   "catch": "It has not made a profit in any full year so far, and it lost ₹149 crore in the year to March 2026. Two online shopping companies bring in about a quarter of its sales.",
+   "watch": "Its first quarterly results since joining the stock market, and whether it makes a profit without one-time gains.",
+   "hi": {
+    "about": "कम बिजली खाने वाले पंखे, स्मार्ट ताले और रसोई के उपकरण बनाती है।",
+    "now": "यह शेयर बाज़ार में नई है। इसने लोगों को ₹127 प्रति शेयर के भाव पर शेयर बेचे, और 18 दिसंबर 2026 से इनकी खरीद-बिक्री शुरू हुई। 24 दिसंबर को भाव उससे लगभग 36% ऊपर था।",
+    "news": [
+     "इसने एक बैंक से वादा किया है कि इसकी सहायक कंपनी ₹75 करोड़ तक का कर्ज़ न चुका पाए, तो यह चुकाएगी। यह आम कदम है, नया कारोबार नहीं।"
+    ],
+    "results": "अप्रैल से सितंबर 2026 में बिक्री लगभग 48% बढ़कर ₹964 करोड़ हुई और ₹16 करोड़ का मुनाफ़ा दिखा। यह मुनाफ़ा ₹93 करोड़ की एक बार की कमाई से आया। उसके बिना कंपनी को घाटा होता। ये आँकड़े इसके शेयर बेचने के दस्तावेज़ पर छपी खबरों से हैं।",
+    "catch": "इसे अब तक किसी भी पूरे साल में मुनाफ़ा नहीं हुआ है, और मार्च 2026 तक के साल में ₹149 करोड़ का घाटा हुआ। इसकी लगभग एक-चौथाई बिक्री सिर्फ दो ऑनलाइन शॉपिंग कंपनियों से आती है।",
+    "watch": "शेयर बाज़ार में आने के बाद इसके पहले तिमाही नतीजे, और क्या एक बार की कमाई के बिना भी मुनाफ़ा होता है।"
+   },
+   "checks": {
+    "company_cr": 9468,
+    "traded_cr": 739.8,
+    "loans_cr": null,
+    "own_cr": null,
+    "loans_at": null,
+    "lender": false,
+    "price_times": null,
+    "price_why": "no_year",
+    "few": "ok",
+    "debt": "unknown",
+    "cost": "unknown"
+   }
   }
  ]
 }
