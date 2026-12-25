@@ -333,7 +333,7 @@ function judge(price,size,industry,trades,q){
   else c.price_times=c.company_cr*1e7/profit;
  }
  c.few=c.traded_cr==null?'unknown':c.traded_cr<2?'warn':'ok';
- c.debt=/bank|financ|nbfc/i.test(industry)?'lender':c.loans_cr==null?'unknown':c.own_cr<=0||c.loans_cr/c.own_cr>=1?'warn':'ok';
+ c.debt=/bank|financ(?!ial technology)|nbfc/i.test(industry)?'lender':c.loans_cr==null?'unknown':c.own_cr<=0||c.loans_cr/c.own_cr>=1?'warn':'ok';
  c.cost=c.price_why=='loss'||c.price_why=='usual_loss'?'warn':c.price_times==null?'unknown':c.price_times>=50?'warn':'ok';
  return c;
 }
