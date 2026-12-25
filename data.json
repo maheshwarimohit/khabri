@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-25T20:50",
+ "checked": "2026-12-26T00:03",
  "prices": {
   "AEROFLEX": {
    "price": 531.1,
@@ -124,6 +124,11 @@
   "WEWORK": {
    "price": 648.15,
    "prev": 655.6,
+   "at": "2026-12-24T16:00"
+  },
+  "DATAPATTNS": {
+   "price": 5225.6,
+   "prev": 5217.6,
    "at": "2026-12-24T16:00"
   }
  },
@@ -344,6 +349,14 @@
    "at": "2026-12-24",
    "series": "EQ",
    "limit": "20",
+   "tight": false,
+   "suspended": false,
+   "watch": []
+  },
+  "DATAPATTNS": {
+   "at": "2026-12-24",
+   "series": "EQ",
+   "limit": "No Band",
    "tight": false,
    "suspended": false,
    "watch": []
@@ -578,6 +591,64 @@
       "debt": "ok",
       "cost": "warn"
      }
+    },
+    {
+     "symbol": "DATAPATTNS",
+     "name": "Data Patterns",
+     "news": "Its group is chosen to build India's new fighter jet",
+     "filed": "2026-12-25T23:06",
+     "link": "https://nsearchives.nseindia.in/corporate/Datapatterns_25122026230540_SEIntimationAMCA.pdf",
+     "prev_close": 5225.6,
+     "listed_price": 5225.6,
+     "listed_at": "2026-12-26T00:03",
+     "about": "Makes electronics for India's armed forces, such as radars and systems for aircraft.",
+     "happened": "This is the same news as Bharat Forge's and BEML's. Data Patterns is the third company in the group chosen for the AMCA fighter jet programme. The order will go to a new company that they will set up together.",
+     "how_big": "The company gave no amount. News reports say about ₹15,000 crore over 7 years, and that Data Patterns will hold 20% of the new company. That would be about ₹3,000 crore, or 10% of what Data Patterns is worth on the stock market.",
+     "catch": "The order itself has not been placed yet. News that this group had made the lowest bid came out on 8 December, so the price may already include it.",
+     "watch": "The signed order, its exact value and how much of the work goes to Data Patterns.",
+     "amount": "About ₹15,000 crore (from news reports, shared by 3 companies)",
+     "amount_note": "Data Patterns' 20% would be about 10% of what it is worth. The company has not announced the amount yet.",
+     "strength": {
+      "amount_cr": null,
+      "firm": "chosen",
+      "money": null,
+      "share_unknown": true,
+      "label": "weak",
+      "points": [
+       0,
+       1,
+       0
+      ],
+      "missing": [
+       "share",
+       "money"
+      ]
+     },
+     "strength_why": "The order is not placed yet, and the company has not told us the amount, its share or the start date. Going by news reports, its part would be about 10% of what it is worth, spread over 7 years.",
+     "hi": {
+      "news": "भारत का नया लड़ाकू विमान बनाने के लिए इसका समूह चुना गया",
+      "amount": "लगभग ₹15,000 करोड़ (खबरों के मुताबिक, 3 कंपनियों में बँटेगा)",
+      "amount_note": "इसमें Data Patterns का 20% हिस्सा उसकी कीमत का लगभग 10% होगा। कंपनी ने रकम अभी नहीं बताई है।",
+      "about": "भारतीय सेना के लिए रडार और विमानों के सिस्टम जैसा इलेक्ट्रॉनिक सामान बनाती है।",
+      "happened": "यह वही खबर है जो Bharat Forge और BEML की है। AMCA लड़ाकू विमान के लिए चुने गए समूह की तीसरी कंपनी Data Patterns है। ऑर्डर एक नई कंपनी को मिलेगा, जिसे तीनों मिलकर बनाएँगी।",
+      "how_big": "कंपनी ने रकम नहीं बताई। खबरों के मुताबिक यह 7 साल में लगभग ₹15,000 करोड़ का काम है और नई कंपनी में Data Patterns का हिस्सा 20% होगा। यह लगभग ₹3,000 करोड़ बनता है, यानी शेयर बाज़ार में Data Patterns की कीमत का 10%।",
+      "catch": "ऑर्डर अभी दिया नहीं गया है। इस समूह की बोली सबसे कम होने की खबर 8 दिसंबर को ही आ गई थी, इसलिए हो सकता है कि भाव में इसका असर पहले से हो।",
+      "watch": "ऑर्डर पर दस्तखत, उसकी सही रकम और Data Patterns के हिस्से का काम।",
+      "strength_why": "ऑर्डर अभी नहीं मिला है, और कंपनी ने रकम, अपना हिस्सा या शुरू होने की तारीख नहीं बताई है। खबरों के हिसाब से इसका हिस्सा कंपनी की कीमत का लगभग 10% होगा, और वह भी 7 साल में।"
+     },
+     "checks": {
+      "company_cr": 29255,
+      "traded_cr": 598.47,
+      "loans_cr": 0,
+      "own_cr": 1724,
+      "loans_at": "2026-09-30",
+      "lender": false,
+      "price_times": 121.5,
+      "price_why": null,
+      "few": "ok",
+      "debt": "ok",
+      "cost": "warn"
+     }
     }
    ],
    "left_out": [
@@ -620,6 +691,11 @@
      "name": "IOL Chemicals",
      "why": "American drug inspectors checked its factory and raised one point about procedure. No new business came with it.",
      "why_hi": "अमेरिका के दवा जाँच अधिकारियों ने इसकी फैक्ट्री देखी और काम के तरीके पर एक कमी बताई। इससे कोई नया काम नहीं मिला।"
+    },
+    {
+     "name": "Newgen Software",
+     "why": "It won an order worth about ₹15 crore in Saudi Arabia. That is small for its size.",
+     "why_hi": "इसे सऊदी अरब में लगभग ₹15 करोड़ का ऑर्डर मिला। यह इसके आकार के हिसाब से छोटा है।"
     }
    ],
    "note_hi": "आज क्रिसमस की वजह से शेयर बाज़ार बंद है, इसलिए भाव 24 दिसंबर के हैं।"
