@@ -383,7 +383,7 @@
        "money"
       ]
      },
-     "strength_why": "The group has been chosen, but the order is not placed yet and the company gave no amount or start date.",
+     "strength_why": "The group is chosen, but the order is not placed yet. Going by news reports, Bharat Forge's half would be about 8% of what the company is worth, spread over 7 years.",
      "hi": {
       "news": "भारत का नया लड़ाकू विमान बनाने के लिए इसका समूह चुना गया",
       "amount": "रकम नहीं बताई गई",
@@ -393,7 +393,7 @@
       "how_big": "कंपनी ने रकम नहीं बताई। खबरों के मुताबिक पहले पाँच परीक्षण विमानों का यह काम 7 साल में लगभग ₹15,000 करोड़ का है, और नई कंपनी में आधा हिस्सा Bharat Forge का होगा। शेयर बाज़ार में Bharat Forge की कीमत लगभग ₹90,000 करोड़ है।",
       "catch": "ऑर्डर अभी दिया नहीं गया है। इस समूह की बोली सबसे कम होने की खबर 8 दिसंबर को ही आ गई थी, इसलिए हो सकता है कि भाव में इसका असर पहले से हो।",
       "watch": "ऑर्डर पर दस्तखत, उसकी सही रकम और Bharat Forge के हिस्से का काम।",
-      "strength_why": "समूह चुन लिया गया है, पर ऑर्डर अभी नहीं मिला है और कंपनी ने न रकम बताई है, न शुरू होने की तारीख।"
+      "strength_why": "समूह चुन लिया गया है, पर ऑर्डर अभी नहीं मिला है। खबरों के हिसाब से Bharat Forge का आधा हिस्सा कंपनी की कुल कीमत का लगभग 8% होगा, और वह भी 7 साल में।"
      },
      "checks": {
       "company_cr": 89959,
