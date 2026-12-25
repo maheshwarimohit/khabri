@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-25T11:50",
+ "checked": "2026-12-25T15:50",
  "prices": {
   "AEROFLEX": {
    "price": 531.1,
@@ -89,6 +89,21 @@
   "PINELABS": {
    "price": 157.84,
    "prev": 163.43,
+   "at": "2026-12-24T16:00"
+  },
+  "APOLLO": {
+   "price": 413.65,
+   "prev": 414.45,
+   "at": "2026-12-24T16:00"
+  },
+  "BHARATFORG": {
+   "price": 1840.9,
+   "prev": 1893.5,
+   "at": "2026-12-24T16:00"
+  },
+  "PRISMOYO": {
+   "price": 17.23,
+   "prev": 15.07,
    "at": "2026-12-24T16:00"
   }
  },
@@ -251,6 +266,30 @@
    "tight": false,
    "suspended": false,
    "watch": []
+  },
+  "APOLLO": {
+   "at": "2026-12-24",
+   "series": "EQ",
+   "limit": "20",
+   "tight": false,
+   "suspended": false,
+   "watch": []
+  },
+  "BHARATFORG": {
+   "at": "2026-12-24",
+   "series": "EQ",
+   "limit": "No Band",
+   "tight": false,
+   "suspended": false,
+   "watch": []
+  },
+  "PRISMOYO": {
+   "at": "2026-12-24",
+   "series": "EQ",
+   "limit": "20",
+   "tight": false,
+   "suspended": false,
+   "watch": []
   }
  },
  "lists": [
@@ -311,6 +350,64 @@
       "debt": "ok",
       "cost": "ok"
      }
+    },
+    {
+     "symbol": "BHARATFORG",
+     "name": "Bharat Forge",
+     "news": "Its group is chosen to build India's new fighter jet",
+     "filed": "2026-12-25T14:32",
+     "link": "https://nsearchives.nseindia.in/corporate/ANILSHINDE_25122026142813_SEIntimationAMCA_2026-12-25-final_sd.pdf",
+     "prev_close": 1840.9,
+     "listed_price": 1840.9,
+     "listed_at": "2026-12-25T15:50",
+     "about": "Makes metal parts for vehicles, aircraft, defence and industry.",
+     "happened": "The government's aircraft agency formally told the group led by Bharat Forge that it is chosen for the AMCA fighter jet programme. The order will go to a new company that Bharat Forge, BEML and Data Patterns will set up.",
+     "how_big": "The company gave no amount. News reports say the programme is worth about ₹15,000 crore over 7 years, for the first five test aircraft, and that Bharat Forge will hold half of the new company. Bharat Forge is worth about ₹90,000 crore on the stock market.",
+     "catch": "The order itself has not been placed yet. News that this group had made the lowest bid came out on 8 December, so the price may already include it.",
+     "watch": "The signed order, its exact value and how much of the work goes to Bharat Forge.",
+     "amount": "No amount given",
+     "amount_note": "News reports say about ₹15,000 crore in all, shared by three companies",
+     "strength": {
+      "amount_cr": null,
+      "firm": "chosen",
+      "money": null,
+      "share_unknown": true,
+      "label": "weak",
+      "points": [
+       0,
+       1,
+       0
+      ],
+      "missing": [
+       "share",
+       "money"
+      ]
+     },
+     "strength_why": "The group has been chosen, but the order is not placed yet and the company gave no amount or start date.",
+     "hi": {
+      "news": "भारत का नया लड़ाकू विमान बनाने के लिए इसका समूह चुना गया",
+      "amount": "रकम नहीं बताई गई",
+      "amount_note": "खबरों के मुताबिक कुल लगभग ₹15,000 करोड़, जिसमें तीन कंपनियों का हिस्सा है",
+      "about": "गाड़ियों, विमानों, रक्षा और उद्योगों के लिए धातु के पुर्ज़े बनाती है।",
+      "happened": "सरकार की विमान एजेंसी ने बताया है कि AMCA लड़ाकू विमान के लिए Bharat Forge की अगुवाई वाला समूह चुना गया है। ऑर्डर एक नई कंपनी को मिलेगा, जिसे Bharat Forge, BEML और Data Patterns मिलकर बनाएँगी।",
+      "how_big": "कंपनी ने रकम नहीं बताई। खबरों के मुताबिक पहले पाँच परीक्षण विमानों का यह काम 7 साल में लगभग ₹15,000 करोड़ का है, और नई कंपनी में आधा हिस्सा Bharat Forge का होगा। शेयर बाज़ार में Bharat Forge की कीमत लगभग ₹90,000 करोड़ है।",
+      "catch": "ऑर्डर अभी दिया नहीं गया है। इस समूह की बोली सबसे कम होने की खबर 8 दिसंबर को ही आ गई थी, इसलिए हो सकता है कि भाव में इसका असर पहले से हो।",
+      "watch": "ऑर्डर पर दस्तखत, उसकी सही रकम और Bharat Forge के हिस्से का काम।",
+      "strength_why": "समूह चुन लिया गया है, पर ऑर्डर अभी नहीं मिला है और कंपनी ने न रकम बताई है, न शुरू होने की तारीख।"
+     },
+     "checks": {
+      "company_cr": 89959,
+      "traded_cr": 172.65,
+      "loans_cr": 7391,
+      "own_cr": 11486,
+      "loans_at": "2026-09-30",
+      "lender": false,
+      "price_times": 131.7,
+      "price_why": null,
+      "few": "ok",
+      "debt": "ok",
+      "cost": "warn"
+     }
     }
    ],
    "left_out": [
@@ -318,6 +415,26 @@
      "name": "KNR Constructions",
      "why": "Its ₹665 crore highway in Andhra Pradesh was certified as complete, but this is an old project, not a new order.",
      "why_hi": "आंध्र प्रदेश में इसका ₹665 करोड़ का हाईवे पूरा होने का प्रमाणपत्र मिला, पर यह पुराना प्रोजेक्ट है, नया ऑर्डर नहीं।"
+    },
+    {
+     "name": "Panache Digilife",
+     "why": "It signed a deal to make 5 lakh tablets over three years, but gave no amount. Very few of its shares are being traded.",
+     "why_hi": "इसने तीन साल में 5 लाख टैबलेट बनाने का सौदा किया, पर रकम नहीं बताई। इसके बहुत कम शेयर खरीदे-बेचे जा रहे हैं।"
+    },
+    {
+     "name": "Waaree Renewable Technologies",
+     "why": "Its subsidiary won an order to build two power substations, but the company did not say how much it is worth.",
+     "why_hi": "इसकी सहायक कंपनी को बिजली के दो सबस्टेशन बनाने का ऑर्डर मिला, पर रकम नहीं बताई गई।"
+    },
+    {
+     "name": "BF Utilities",
+     "why": "Its own share of profit rose 27% to ₹54 crore in July to September. That is good, but not a sharp jump, and these results came late.",
+     "why_hi": "जुलाई से सितंबर में इसके अपने हिस्से का मुनाफ़ा 27% बढ़कर ₹54 करोड़ हुआ। यह अच्छा है, पर बहुत बड़ी छलाँग नहीं, और ये नतीजे देर से आए।"
+    },
+    {
+     "name": "Minda Corporation",
+     "why": "It agreed to work with a Chinese car electronics company, but gave no amount.",
+     "why_hi": "इसने गाड़ियों के इलेक्ट्रॉनिक सामान की एक चीनी कंपनी के साथ काम करने का समझौता किया, पर रकम नहीं बताई।"
     }
    ],
    "note_hi": "आज क्रिसमस की वजह से शेयर बाज़ार बंद है, इसलिए भाव 24 दिसंबर के हैं।"
@@ -1113,6 +1230,161 @@
   }
  ],
  "asked": [
+  {
+   "symbol": "HCC",
+   "name": "Hindustan Construction Company (HCC)",
+   "asked_at": "2026-12-25T13:54",
+   "about": "Builds dams, tunnels, bridges, roads and power plants.",
+   "now": "It is winning new work and has a new chief executive since November. But its profit fell in its latest results.",
+   "news": [
+    {
+     "filed": "2026-12-25T10:26",
+     "link": "https://nsearchives.nseindia.in/corporate/HCC_25122026102648_Exchange.pdf",
+     "text": "It won a ₹234 crore contract on the new railway line to Sikkim, to finish in 12 months. That is about 6% of what the company is worth."
+    },
+    {
+     "filed": "2026-12-18T19:26",
+     "link": "https://nsearchives.nseindia.in/corporate/HCC_18122026192621_Exchange.pdf",
+     "text": "The rating agency ICRA raised its score for the company's loans by one step. The score is still in the range seen as risky."
+    },
+    {
+     "filed": "2026-12-04T14:54",
+     "link": "https://nsearchives.nseindia.in/corporate/HCC_04122026145408_Exchange.pdf",
+     "text": "It won a second contract of about ₹204 crore from Hindalco, for an aluminium plant in Odisha."
+    }
+   ],
+   "results": "From July to September 2026, profit fell to ₹23 crore from ₹48 crore a year earlier. Its total income fell 6% to ₹925 crore.",
+   "results_link": "https://nsearchives.nseindia.in/corporate/HCC_05112026170505_Results.pdf",
+   "catch": "Its profit goes up and down a lot from quarter to quarter. Large building work can also face delays and extra costs.",
+   "watch": "Whether profit recovers in the October to December results, and whether new orders keep coming.",
+   "hi": {
+    "about": "बाँध, सुरंगें, पुल, सड़कें और बिजली घर बनाती है।",
+    "now": "इसे नए काम मिल रहे हैं और नवंबर से इसके नए मुख्य अधिकारी हैं। पर पिछले नतीजों में इसका मुनाफ़ा घटा है।",
+    "news": [
+     "इसे सिक्किम जाने वाली नई रेल लाइन पर ₹234 करोड़ का ठेका मिला, जिसे 12 महीने में पूरा करना है। यह कंपनी की कुल कीमत का लगभग 6% है।",
+     "रेटिंग एजेंसी ICRA ने कंपनी के कर्ज़ की रेटिंग एक कदम बढ़ाई। यह रेटिंग अभी भी जोखिम वाली श्रेणी में है।",
+     "इसे Hindalco से लगभग ₹204 करोड़ का दूसरा ठेका मिला, ओडिशा के एक एल्युमिनियम प्लांट के लिए।"
+    ],
+    "results": "जुलाई से सितंबर 2026 में मुनाफ़ा घटकर ₹23 करोड़ रह गया, जो एक साल पहले ₹48 करोड़ था। कुल कमाई 6% घटकर ₹925 करोड़ रही।",
+    "catch": "इसका मुनाफ़ा हर तिमाही में बहुत ऊपर-नीचे होता है। बड़े निर्माण के काम में देरी और बढ़े हुए खर्च का जोखिम भी रहता है।",
+    "watch": "क्या अक्टूबर से दिसंबर के नतीजों में मुनाफ़ा सुधरता है, और क्या नए ऑर्डर मिलते रहते हैं।"
+   },
+   "checked_at": "2026-12-25T15:53",
+   "checks": {
+    "company_cr": 3793,
+    "traded_cr": 24.88,
+    "loans_cr": 957,
+    "own_cr": 2168,
+    "loans_at": "2026-09-30",
+    "lender": false,
+    "price_times": 27.0,
+    "price_why": null,
+    "few": "ok",
+    "debt": "ok",
+    "cost": "ok"
+   }
+  },
+  {
+   "symbol": "PRISMOYO",
+   "name": "Oravel Stays (OYO)",
+   "asked_at": "2026-12-25T13:52",
+   "about": "Runs hotel and holiday home brands such as OYO and Motel 6, in India and abroad.",
+   "now": "It is new on the stock market. It sold its shares to the public at ₹13 each, and trading began on 18 December 2026. On 24 December the price was about 33% above that. It is using most of the money to pay back loans.",
+   "news": [
+    {
+     "filed": "2026-12-23T09:05",
+     "link": "https://nsearchives.nseindia.in/corporate/OYO_23122026090423_PRISM_Reg_30_Intimation_-_Prepayment_Notice_to_Lenders_-Signed.pdf",
+     "text": "It told its lenders that it will pay back at least ₹2,500 crore of loans early. It still needs some approvals to send the money abroad."
+    },
+    {
+     "filed": "2026-12-23T08:58",
+     "link": "https://nsearchives.nseindia.in/corporate/OYO_23122026085557_PRISM_Covering_Letter_with_Reg_31_Disclosure_enclosed.pdf",
+     "text": "It said that shares of one of its main owners' companies are held by lenders as security for a loan. This was set up in October 2025."
+    }
+   ],
+   "results": "In the year to March 2026, sales grew about 50% to ₹9,358 crore and profit was ₹994 crore. About ₹678 crore of that profit was a tax adjustment, not money earned from hotels. These figures are from news reports on its share sale document.",
+   "catch": "It had loans of about ₹8,476 crore in September 2026, so a lot will remain even after this repayment. Another company, Zostel, is also fighting in court for about 7% of its shares.",
+   "watch": "Its first quarterly results since joining the stock market, and whether the ₹2,500 crore is actually paid back.",
+   "hi": {
+    "about": "भारत और विदेश में OYO और Motel 6 जैसे होटल और छुट्टियों के घरों के ब्रांड चलाती है।",
+    "now": "यह शेयर बाज़ार में नई है। इसने लोगों को ₹13 प्रति शेयर के भाव पर शेयर बेचे, और 18 दिसंबर 2026 से इनकी खरीद-बिक्री शुरू हुई। 24 दिसंबर को भाव उससे लगभग 33% ऊपर था। इस पैसे का ज़्यादातर हिस्सा कर्ज़ चुकाने में जा रहा है।",
+    "news": [
+     "इसने कर्ज़ देने वालों को बताया है कि यह कम से कम ₹2,500 करोड़ का कर्ज़ समय से पहले चुकाएगी। पैसा विदेश भेजने के लिए कुछ मंज़ूरियाँ अभी बाकी हैं।",
+     "इसने बताया कि इसके मुख्य मालिकों की एक कंपनी के शेयर कर्ज़ के बदले गिरवी हैं। यह व्यवस्था अक्टूबर 2025 में हुई थी।"
+    ],
+    "results": "मार्च 2026 तक के साल में बिक्री लगभग 50% बढ़कर ₹9,358 करोड़ हुई और मुनाफ़ा ₹994 करोड़ रहा। इसमें से लगभग ₹678 करोड़ टैक्स के हिसाब से आए, होटलों की कमाई से नहीं। ये आँकड़े इसके शेयर बेचने के दस्तावेज़ पर छपी खबरों से हैं।",
+    "catch": "सितंबर 2026 में इस पर लगभग ₹8,476 करोड़ का कर्ज़ था, इसलिए यह रकम चुकाने के बाद भी काफी कर्ज़ बचेगा। Zostel नाम की कंपनी इसके लगभग 7% शेयरों के लिए अदालत में केस भी लड़ रही है।",
+    "watch": "शेयर बाज़ार में आने के बाद इसके पहले तिमाही नतीजे, और क्या ₹2,500 करोड़ सच में चुका दिए जाते हैं।"
+   },
+   "checked_at": "2026-12-25T15:53",
+   "checks": {
+    "company_cr": 30427,
+    "traded_cr": 1112.39,
+    "loans_cr": null,
+    "own_cr": null,
+    "loans_at": null,
+    "lender": false,
+    "price_times": null,
+    "price_why": "no_year",
+    "few": "ok",
+    "debt": "unknown",
+    "cost": "unknown"
+   }
+  },
+  {
+   "symbol": "APOLLO",
+   "name": "Apollo Micro Systems",
+   "asked_at": "2026-12-25T13:50",
+   "about": "Makes electronics and weapon systems for India's armed forces.",
+   "now": "It is growing fast and buying Premier Explosives, which makes explosives and rocket fuel. It has raised ₹2,265 crore by selling new shares and rights to buy shares. Part of that money comes in later.",
+   "news": [
+    {
+     "filed": "2026-12-14T09:21",
+     "link": "https://nsearchives.nseindia.in/corporate/APOLLO_14122026092056_Apollo_Micro_Systems_Limited_update_on_Preferential_Issue.pdf",
+     "text": "It finished signing up investors for the ₹2,265 crore. The owners' group is to put in about ₹1,087 crore of it, and has paid ₹272 crore so far."
+    },
+    {
+     "filed": "2026-12-08T13:07",
+     "link": "https://nsearchives.nseindia.in/corporate/APOLLO_08122026130707_AMS_Intimation_on_TOTs_08122026.pdf",
+     "text": "The government's defence research body gave it the know-how to make five systems, two of them for the Pralay missile project. This is not an order yet."
+    },
+    {
+     "filed": "2026-12-07T08:56",
+     "link": "https://nsearchives.nseindia.in/corporate/APOLLO_07122026085518_AMS-Business_Update.pdf",
+     "text": "It received orders worth about ₹440 crore from government defence bodies and private companies. That is about 3% of what the company is worth."
+    }
+   ],
+   "results": "From July to September 2026, sales grew 72% to ₹388 crore and profit grew 54% to ₹46 crore, compared with a year earlier.",
+   "results_link": "https://nsearchives.nseindia.in/corporate/APOLLO_24102026165256_AMS_press_release.pdf",
+   "catch": "Buying Premier Explosives is a very large step: it set aside ₹986 crore just for the shares bought from the public. The new shares also mean each old share owns a smaller part of the company.",
+   "watch": "Whether the Premier Explosives purchase is completed, and whether sales keep growing in the October to December results.",
+   "hi": {
+    "about": "भारतीय सेना के लिए इलेक्ट्रॉनिक सामान और हथियारों के सिस्टम बनाती है।",
+    "now": "यह तेज़ी से बढ़ रही है और विस्फोटक और रॉकेट का ईंधन बनाने वाली कंपनी Premier Explosives को खरीद रही है। इसने नए शेयर और शेयर खरीदने के अधिकार बेचकर ₹2,265 करोड़ जुटाए हैं। इसमें से कुछ पैसा बाद में आएगा।",
+    "news": [
+     "₹2,265 करोड़ के लिए निवेशक जुटाने का काम पूरा हुआ। इसमें लगभग ₹1,087 करोड़ मालिकों का समूह देगा, जिसमें से ₹272 करोड़ वह दे चुका है।",
+     "सरकार की रक्षा अनुसंधान संस्था ने इसे पाँच सिस्टम बनाने की तकनीक दी है, जिनमें से दो Pralay मिसाइल के लिए हैं। यह अभी ऑर्डर नहीं है।",
+     "इसे सरकारी रक्षा संस्थाओं और निजी कंपनियों से लगभग ₹440 करोड़ के ऑर्डर मिले। यह कंपनी की कुल कीमत का लगभग 3% है।"
+    ],
+    "results": "जुलाई से सितंबर 2026 में बिक्री एक साल पहले से 72% बढ़कर ₹388 करोड़ और मुनाफ़ा 54% बढ़कर ₹46 करोड़ हुआ।",
+    "catch": "Premier Explosives को खरीदना बहुत बड़ा कदम है। सिर्फ आम लोगों से शेयर खरीदने के लिए इसने ₹986 करोड़ अलग रखे। नए शेयर आने से हर पुराने शेयर का कंपनी में हिस्सा भी घटता है।",
+    "watch": "क्या Premier Explosives की खरीद पूरी होती है, और क्या अक्टूबर से दिसंबर के नतीजों में बिक्री बढ़ती रहती है।"
+   },
+   "checked_at": "2026-12-25T15:53",
+   "checks": {
+    "company_cr": 15371,
+    "traded_cr": 212.58,
+    "loans_cr": 654,
+    "own_cr": 1510,
+    "loans_at": "2026-09-30",
+    "lender": false,
+    "price_times": 110.6,
+    "price_why": null,
+    "few": "ok",
+    "debt": "ok",
+    "cost": "warn"
+   }
+  },
   {
    "symbol": "PINELABS",
    "name": "Pine Labs",
