@@ -70,6 +70,7 @@ final class Alerts {
     }
 
     static void check(Context c) throws IOException {
+        Asks.send(c);
         byte[] b = Feed.download(c, Feed.DATA);
         try { Feed.download(c, Feed.PAGE); } catch (IOException keepSavedPage) { }
         try { Updater.check(c); } catch (IOException nextTime) { }
@@ -81,7 +82,8 @@ final class Alerts {
         SharedPreferences p = prefs(c);
         Set<String> seen = p.getStringSet("seen", null), now = new HashSet<>();
         List<JSONObject> fresh = new ArrayList<>();
-        JSONArray lists = new JSONObject(new String(data, StandardCharsets.UTF_8)).getJSONArray("lists");
+        JSONObject all = new JSONObject(new String(data, StandardCharsets.UTF_8));
+        JSONArray lists = all.getJSONArray("lists");
         for (int i = 0; i < lists.length(); i++) {
             JSONArray stocks = lists.getJSONObject(i).getJSONArray("stocks");
             for (int j = 0; j < stocks.length(); j++) {
@@ -93,8 +95,14 @@ final class Alerts {
         }
         if (seen != null) now.addAll(seen);
         p.edit().putStringSet("seen", now).commit();
-        if (!alert) return;
+        List<JSONObject> answers = Asks.answered(c, all);
         Set<Integer> notes = new HashSet<>();
+        // Told even while the app is open: the person asked for these and may be looking at something else.
+        for (JSONObject a : answers) {
+            answer(c, a);
+            notes.add(answerId(a));
+        }
+        if (!alert) return;
         for (JSONObject s : fresh) {
             show(c, s);
             notes.add(id(s));
@@ -103,6 +111,15 @@ final class Alerts {
     }
 
     static int id(JSONObject s) { return (s.optString("symbol") + "|" + s.optString("filed")).hashCode(); }
+
+    static int answerId(JSONObject a) { return ("asked|" + a.optString("symbol")).hashCode(); }
+
+    private static void answer(Context c, JSONObject a) {
+        prefs(c).edit().putString("answer", a.optString("symbol")).commit(); // opened by a touch on the alert
+        boolean hi = hindi(c);
+        String t = hi ? "आपने इस शेयर के बारे में पूछा था। पढ़ने के लिए दबाएँ।" : "You asked about this share. Tap to read it.";
+        post(c, answerId(a), (hi ? "जानकारी आ गई: " : "Ready to read: ") + a.optString("name"), t, t);
+    }
 
     static Intent openApp(Context c) {
         return new Intent(c, MainActivity.class).putExtra("alert", true)

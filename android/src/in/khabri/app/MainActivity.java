@@ -44,6 +44,7 @@ public final class MainActivity extends Activity {
     private WebView web;
     private long loaded;
     private boolean menu, askedForPopup;
+    private volatile String agent; // this phone's own browser name: NSE does not answer without one
     private Object back; // an OnBackInvokedCallback, which older Android versions don't have
 
     @Override protected void onCreate(Bundle b) {
@@ -91,6 +92,7 @@ public final class MainActivity extends Activity {
         web.getSettings().setJavaScriptEnabled(true);
         web.getSettings().setDomStorageEnabled(true);
         web.getSettings().setAllowFileAccess(false);
+        agent = web.getSettings().getUserAgentString();
         web.addJavascriptInterface(new Page(), "App");
         web.setWebViewClient(new Client());
         setContentView(frame());
@@ -232,14 +234,25 @@ public final class MainActivity extends Activity {
         super.onPause();
     }
 
+    /** After an alert about an answer (see Asks), the share to open. Used once. */
+    private String share() {
+        if (!getIntent().getBooleanExtra("alert", false)) return null;
+        getIntent().removeExtra("alert");
+        String share = Alerts.prefs(this).getString("answer", null);
+        if (share != null) Alerts.prefs(this).edit().remove("answer").commit();
+        return share;
+    }
+
     private void load() {
         loaded = System.currentTimeMillis();
         // A different address each time, so that a # change alone never skips the reload.
-        web.loadUrl(HOME + "?" + loaded + "#" + (Alerts.hindi(this) ? "hi" : "en"));
+        String share = share();
+        web.loadUrl(HOME + "?" + loaded + (share == null ? "" : "&share=" + Uri.encode(share)) + "#" + (Alerts.hindi(this) ? "hi" : "en"));
     }
 
     @Override protected void onNewIntent(Intent i) {
         super.onNewIntent(i);
+        setIntent(i);
         if (i.getBooleanExtra("alert", false) && web != null) load();
     }
 
@@ -277,6 +290,19 @@ public final class MainActivity extends Activity {
             catch (IOException notSaved) { return false; }
         }
 
+        /** The shares this phone asked about and has no answer for yet: see Asks. */
+        @JavascriptInterface public String asks() { return Asks.all(MainActivity.this).toString(); }
+
+        /** Returns false if it could not be saved. Sending happens after this; the page hears when it is done. */
+        @JavascriptInterface public boolean ask(String symbol, String name) {
+            try { Asks.add(MainActivity.this, symbol, name); } catch (IOException | JSONException e) { return false; }
+            new Thread(() -> {
+                Asks.send(MainActivity.this);
+                runOnUiThread(() -> { if (web != null) web.evaluateJavascript("window.khabriAsked&&khabriAsked()", null); });
+            }).start();
+            return true;
+        }
+
         /** Alerts use this language too, and the app opens in it next time. */
         @JavascriptInterface public void lang(String l) {
             if ("hi".equals(l) || "en".equals(l)) Alerts.prefs(MainActivity.this).edit().putString("lang", l).commit();
@@ -294,6 +320,11 @@ public final class MainActivity extends Activity {
                     // They are looking at the list now, so these need no alert later.
                     Alerts.compare(MainActivity.this, b, false);
                     return answer("application/json", b);
+                }
+                if ("/shares.json".equals(u.getPath())) return answer("application/json", Feed.newest(MainActivity.this, Feed.SHARES, PAGE_WAIT));
+                if ("/nse".equals(u.getPath())) {
+                    String url = String.valueOf(u.getQueryParameter("u"));
+                    if (Feed.nse(url)) return answer("text/plain", Feed.fetch(url, agent, 15_000));
                 }
             } catch (IOException | JSONException e) { }
             return new WebResourceResponse("text/plain", "utf-8", 404, "Not found", null, new ByteArrayInputStream(new byte[0]));

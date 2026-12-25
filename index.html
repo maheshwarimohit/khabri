@@ -40,6 +40,9 @@ html[lang=hi] :is(h1,h2,h3,.amt,.head,summary){line-height:1.35}html[lang=hi] bo
 .lang{display:flex;border:1px solid #8b92a6;border-radius:4px;overflow:hidden}.lang button{height:44px;min-width:76px;padding:0 14px;border:0;background:#fff;color:var(--ink);font:500 16px Inter,"Noto Sans Devanagari",sans-serif;cursor:pointer}.lang button[aria-pressed=true]{background:var(--blue);color:#fff}.lang button:focus-visible{outline-offset:-4px;outline-color:currentColor}
 .new{color:var(--blue)}
 .story{display:flex;align-items:flex-start;gap:4px}.story .head{flex:1;min-width:0}.star{flex:none;width:48px;height:48px;margin:-11px -8px -8px 0;padding:0;display:grid;place-items:center;border:0;border-radius:8px;background:none;color:#6b7183;cursor:pointer}.star[aria-pressed=true]{color:#a86a00}.star[aria-pressed=true] path{fill:#ffc02e}
+#look form{display:flex;gap:8px;max-width:560px}#look input{flex:1;min-width:0;height:52px;padding:0 14px;border:1.5px solid #6b7183;border-radius:4px;background:#fff;color:var(--ink);font:500 18px Inter,"Noto Sans Devanagari",sans-serif}
+#hits{max-width:560px}#hits button{display:block;width:100%;min-height:56px;padding:8px 2px;border:0;border-bottom:1px solid var(--line);background:none;color:var(--ink);font:600 17px/1.35 Inter,"Noto Sans Devanagari",sans-serif;text-align:left;cursor:pointer}#hits small{display:block}
+#share{margin-top:20px}.ask{margin-top:18px;padding:16px;border-radius:8px;background:#e8edfd}.ask button{width:100%;min-height:52px;margin-bottom:10px;border:0;border-radius:8px;background:var(--blue);color:#fff;font:600 18px Inter,"Noto Sans Devanagari",sans-serif;cursor:pointer}#share .part{margin-top:22px}#share h3{margin-bottom:6px}#share .part h3{font-size:19px}#share .list{display:block}#share .list li{padding:12px 0;border-bottom:1px solid var(--line)}#share .list .go{display:flex;width:max-content}#share .list p{color:var(--soft);font-size:15px;overflow-wrap:anywhere}
 #back{height:48px;margin:0 0 14px;padding:0 16px;border:1px solid #8b92a6;border-radius:4px;background:#fff;color:var(--blue);font:600 16px Inter,"Noto Sans Devanagari",sans-serif;cursor:pointer}
 #askedwhy{margin:8px 0 18px;color:var(--soft)}.bits{display:grid;gap:12px}.bits a{display:inline-flex;align-items:center;min-height:44px}.bits small{display:block}
 #rules{margin-top:8px;max-width:75ch}
@@ -63,6 +66,7 @@ article,article dl{grid-template-columns:minmax(0,1fr)}#old{font-size:14px}}
 <main>
 <div class="band" id="stale" role="status" hidden><p data-t="newer">A newer update should be ready.</p><a id="latest" href="https://claude.ai/artifact/QAYcabFzdGCPN5hBJAqJf7" target="_blank" rel="noopener" data-t="latest">Show the latest</a></div>
 <section class="band" id="top"><button id="back" data-t="back" hidden>Back to the list</button><h2 id="find">Loading the list…</h2><p id="when"></p><p id="meaning" data-t="meaning">"News strength" describes the news itself. It does not say whether the price will rise.</p></section>
+<section class="band" id="look" hidden><form><input id="q" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"></form><div id="hits"></div><div id="share" aria-live="polite"></div></section>
 <section class="band" id="stocks" aria-label="Stocks"></section>
 <section class="band zone" id="asked" hidden><h2 data-t="asked"></h2><p id="askedwhy" data-t="askedwhy"></p><div id="askedlist"></div></section>
 <section class="band zone" id="past"><h2 data-t="earlier">Earlier lists</h2><p id="sum" style="margin-top:8px"></p>
@@ -123,6 +127,12 @@ en:{title:'Khabri',refresh:'Refresh',newer:'A newer update should be ready.',lat
   ['NSE tags','These come from the lists NSE puts out after each trading day. We look them up again at every update. A daily limit is shown only when it is 10% or less.'],
   ['Shares you asked about','The warnings are worked out in the same way, but with the latest price and trading days. There is no news strength, because these are not picked for one piece of news.'],
   ['When a figure is missing','We say so. We never guess.']],
+ look:'Search any share',lookhow:'Type the name of a company in English letters. The details come straight from NSE at that moment.',lookbox:'Company name, like Suzlon',nohit:'No share with this name on NSE. Try fewer letters, or the English spelling.',nolist:'The list of shares could not load. Check your internet connection and try again.',getting:n=>`Getting the latest on ${n} from NSE…`,noshare:'NSE did not answer. Check your internet connection and touch the name again.',
+ kind:x=>'Business: '+x,worth:x=>`The whole company is worth about ₹${x} crore on the stock market.`,range:(a,b)=>`In the last one year its price was between ${a} and ${b}.`,asof:x=>`Price on ${x}`,
+ result:'Latest results',months:(a,b)=>`From ${a} to ${b}`,sales:'Income',gain:'Profit',lossw:'Loss',crore:x=>`₹${x} crore`,yearago:(a,b)=>`${a} in the same months a year earlier`,nores:'No recent results found on NSE.',
+ caution:'Warnings',told:'What the company told NSE',told2:'Last 3 months, newest first. Routine notices are left out.',nothing:'No important announcement in the last 3 months.',nonews:'The announcements could not load. Touch the name again to retry.',readit:'Read it (in English)',
+ askfor:'Ask for the full analysis',askwhy:'We read the company\'s latest news and results and explain them in simple words.',askok:x=>`Your request is saved. The analysis usually comes with the next update, at about ${x}. This phone will get an alert.`,askwait:'Your request is saved. It will be sent when the internet works.',askno:'Could not save the request. Please try again.',ready:'Ready to read',waiting:'Waiting for the next update',
+ unread:'Khabri has not read or checked these announcements. This page shows facts from NSE. It does not say whether to buy or sell.',ours:'Khabri has written about this share',
  asked:'Shares you asked about',askedwhy:'These were looked up because someone asked. They were not picked from the news, and they are not advice to buy.',
  nowhead:'What is going on now',recent:'Recent announcements',norecent:'No big news from the company in the last three months.',money:'Sales and profit',readres:'Read the results',studied:t=>`We last studied this share on ${t}`,
  star:n=>`Star this news: ${n}`,starred:'Starred. To see it later, open ☰ and touch Starred news.',unstarred:'Star removed.',nostar:'Could not save the star. Please try again.',stars:n=>'Starred news: '+n,nostars:'No starred news yet',starhow:'Touch the star beside any news to keep it here.',starkept:'The newest star comes first. Stars are saved only on this phone.',back:'‹ Back to the list',
@@ -170,6 +180,12 @@ hi:{title:'खबरी',refresh:'ताज़ा करें',newer:'नई �
   ['NSE के टैग','ये NSE की उन सूचियों से आते हैं जो हर कारोबारी दिन के बाद निकलती हैं। हम इन्हें हर अपडेट पर दोबारा देखते हैं। रोज़ की सीमा तभी दिखाते हैं जब वह 10% या कम हो।'],
   ['आपके पूछे हुए शेयर','चेतावनियाँ इसी तरह निकालते हैं, पर सबसे नए भाव और हाल के कारोबारी दिनों से। इनमें खबर की ताकत नहीं होती, क्योंकि ये किसी एक खबर की वजह से नहीं चुने गए।'],
   ['जब कोई आँकड़ा न मिले','हम साफ़ बता देते हैं। अंदाज़ा कभी नहीं लगाते।']],
+ look:'कोई भी शेयर खोजें',lookhow:'कंपनी का नाम अंग्रेज़ी अक्षरों में लिखें। जानकारी उसी समय सीधे NSE से आती है।',lookbox:'कंपनी का नाम, जैसे Suzlon',nohit:'इस नाम का शेयर NSE पर नहीं मिला। कम अक्षर लिखें या अंग्रेज़ी स्पेलिंग जाँचें।',nolist:'शेयरों की सूची नहीं खुली। इंटरनेट देखें और फिर कोशिश करें।',getting:n=>`NSE से ${n} की ताज़ा जानकारी आ रही है…`,noshare:'NSE से जवाब नहीं आया। इंटरनेट देखें और नाम को फिर दबाएँ।',
+ kind:x=>'कारोबार: '+x,worth:x=>`शेयर बाज़ार में पूरी कंपनी की कीमत लगभग ₹${x} करोड़ है।`,range:(a,b)=>`पिछले एक साल में इसका भाव ${a} और ${b} के बीच रहा।`,asof:x=>`${x} का भाव`,
+ result:'सबसे नए नतीजे',months:(a,b)=>`${a} से ${b} तक`,sales:'कमाई',gain:'मुनाफ़ा',lossw:'घाटा',crore:x=>`₹${x} करोड़`,yearago:(a,b)=>`एक साल पहले इन्हीं महीनों में ${a}`,nores:'NSE पर हाल के नतीजे नहीं मिले।',
+ caution:'चेतावनी',told:'कंपनी ने NSE को क्या बताया',told2:'पिछले 3 महीने की सूचनाएँ, सबसे नई ऊपर। रोज़मर्रा की सूचनाएँ नहीं दिखाई गई हैं।',nothing:'पिछले 3 महीने में कोई खास सूचना नहीं है।',nonews:'सूचनाएँ नहीं खुलीं। नाम को फिर दबाएँ।',readit:'पढ़ें (अंग्रेज़ी में)',
+ askfor:'पूरी जानकारी माँगें',askwhy:'हम कंपनी की ताज़ा खबरें और नतीजे पढ़कर आसान शब्दों में समझाएँगे।',askok:x=>`आपकी माँग सेव हो गई है। जानकारी आम तौर पर अगले अपडेट में, लगभग ${x} आ जाती है। इस फ़ोन पर सूचना आएगी।`,askwait:'आपकी माँग सेव हो गई है। इंटरनेट चलते ही भेज दी जाएगी।',askno:'माँग सेव नहीं हुई। फिर कोशिश करें।',ready:'जानकारी तैयार है',waiting:'अगले अपडेट का इंतज़ार है',
+ unread:'खबरी ने ये सूचनाएँ पढ़ी या जाँची नहीं हैं। यहाँ NSE से मिली जानकारी है। यह नहीं बताती कि शेयर खरीदें या बेचें।',ours:'इस शेयर पर खबरी में खबर है',
  asked:'आपके पूछे हुए शेयर',askedwhy:'इन शेयरों के बारे में किसी ने पूछा था, इसलिए हमने इन्हें देखा। ये खबरों से चुने हुए नहीं हैं, और यह खरीदने की सलाह नहीं है।',
  nowhead:'अभी क्या चल रहा है',recent:'कंपनी की हाल की घोषणाएँ',norecent:'पिछले तीन महीनों में कंपनी की कोई बड़ी खबर नहीं है।',money:'बिक्री और मुनाफ़ा',readres:'नतीजे पढ़ें (अंग्रेज़ी में)',studied:t=>`हमने इस शेयर को पिछली बार देखा: ${t}`,
  star:n=>`इस खबर पर स्टार लगाएँ: ${n}`,starred:'स्टार लग गया। बाद में देखने के लिए ☰ खोलें और "स्टार वाली खबरें" दबाएँ।',unstarred:'स्टार हटा दिया।',nostar:'स्टार सेव नहीं हुआ। फिर कोशिश करें।',stars:n=>'स्टार वाली खबरें: '+n,nostars:'अभी किसी खबर पर स्टार नहीं है',starhow:'किसी भी खबर के पास बने स्टार को दबाएँ, वह खबर यहाँ मिल जाएगी।',starkept:'जिस पर सबसे बाद में स्टार लगाया, वह सबसे ऊपर है। स्टार सिर्फ इसी फ़ोन में सेव रहते हैं।',back:'‹ सूची पर वापस जाएँ',
@@ -231,12 +247,149 @@ let starred=null; // the stories on the starred list while it is open
 const starOf=s=>{if(!stars)return '';const k=key(s);return `<button class="star" data-k="${e(k)}" aria-pressed="${stars.has(k)}" aria-label="${e(t.star(s.name))}"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.2l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 17l-5.4 2.9 1.1-6.1-4.5-4.2 6.1-.8z"/></svg></button>`};
 // A starred story is taken from today's data when it is there, else from the copy saved with its star.
 const stories=()=>new Map(D.lists.flatMap(l=>l.stocks.map(s=>[key(s),s])));
+let looking=false; // true while the share search is open
 function openStars(on){
- if(!stars||!D||!on&&!starred)return;
+ if(!stars||!D||!on&&!starred&&!looking)return;
+ looking=false;
  if(on){const now=stories();starred=stars.all().map(([k,s])=>now.get(k)||s)}else starred=null;
  $('toast').textContent='';stars.open(on);show();scrollTo(0,0);
 }
 if(stars)window.khabriStarred=openStars;
+// Search of any share. Only the Khabri app can do this: it passes requests on to NSE at /nse.
+let names=null,found=null,turn=0;
+function openLook(y){
+ if(!D)return;
+ starred=null;looking=true;turn++;found=null;$('q').value='';stars.open(true);show();scrollTo(0,0);if(y&&names)look(y);if(!y)$('q').focus();
+ if(!names)fetch('shares.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{names=d;y?look(y):hits()}).catch(()=>{$('hits').innerHTML=`<p>${e(t.nolist)}</p>`});
+}
+if(window.khabriSearch)window.khabriLook=openLook;
+const flat=x=>x.toLowerCase().replace(/&/g,' and ').replace(/[^a-z0-9]+/g,' ').trim();
+// Best matches first: the exact symbol, then names and symbols that start with the words, then the rest.
+function match(q){
+ q=flat(q);if(!q)return [];
+ const joined=q.replace(/ /g,'');
+ return names.shares.map(r=>{const n=flat(r[1]),y=flat(r[0]).replace(/ /g,'');
+  return [y==joined?0:n.startsWith(q)?1:y.startsWith(joined)?2:(' '+n).includes(' '+q)?3:n.replace(/ /g,'').includes(joined)?4:9,n.length,r]})
+  .filter(x=>x[0]<9).sort((a,b)=>a[0]-b[0]||a[1]-b[1]).slice(0,8).map(x=>x[2]);
+}
+// Requests for the full analysis: the app keeps them, sends them, and drops each one when its answer arrives.
+const asks=()=>{try{return JSON.parse(App.asks())}catch{return {}}};
+const answer=y=>(D.asked||[]).find(a=>a.symbol==y);
+const live=a=>a&&Date.now()-a.at<72*36e5;
+// The first daily update that is at least 15 minutes away, so that its run still sees the request.
+const nextRun=()=>{const n=new Date(Date.now()+345*6e4),m=n.getUTCHours()*60+n.getUTCMinutes(),x=[530,720,960,1140,1260,1440].find(x=>x>m)??530,h=Math.floor(x/60)%24;return tm('2000-01-01T'+String(h).padStart(2,'0')+':'+String(x%60).padStart(2,'0'))};
+function askBox(y){
+ if(!window.App?.ask)return '';
+ const w=asks()[y];
+ return `<div class="ask">${live(w)?`<p role="status">${e(w.sent?t.askok(nextRun()):t.askwait)}</p>`:`<button type="button" data-ask="${e(y)}">${t.askfor}</button><p>${e(t.askwhy)}</p>`}</div>`;
+}
+window.khabriAsked=()=>{if(looking)drawShare()};
+function mine(){
+ const w=asks(),A=[...Object.keys(w).filter(y=>live(w[y])).map(y=>[y,w[y].name,t.waiting]),...(D.asked||[]).filter(a=>!live(w[a.symbol])).map(a=>[a.symbol,a.name,t.ready])];
+ return A.length?`<h3 style="margin-top:26px">${e(t.asked)}</h3>`+A.map(a=>`<button type="button" data-y="${e(a[0])}">${e(a[1])}<small>${e(a[2])}</small></button>`).join(''):'';
+}
+function hits(){
+ const q=$('q').value,A=names&&q.trim()?match(q):[];
+ $('hits').innerHTML=A.map(r=>`<button type="button" data-y="${e(r[0])}">${e(r[1])}<small>${e(r[0])}</small></button>`).join('')||(names&&q.trim()?`<p style="margin-top:12px">${e(t.nohit)}</p>`:found?'':mine());
+}
+const nse=(u,text)=>fetch('/nse?u='+encodeURIComponent(u)).then(r=>{if(!r.ok)throw 0;return text?r.text():r.json()});
+const API='https://www.nseindia.in/api/',QUOTE=API+'NextApi/apiClient/GetQuoteApi?functionName=';
+const MON=['jan','feb','mar','apr','may','jun','jul','aug','sep','oct','nov','dec'];
+const iso=x=>{const m=/(\d{1,2})[- ]([A-Za-z]{3})[a-z]*[- ](\d{4})(?: (\d\d:\d\d))?/.exec(x);return m?`${m[3]}-${String(MON.indexOf(m[2].toLowerCase())+1).padStart(2,'0')}-${m[1].padStart(2,'0')}`+(m[4]?'T'+m[4]:''):''};
+const dmy=d=>d.split('-').reverse().join('-'),days=(a,b)=>(Date.parse(a)-Date.parse(b))/864e5;
+const india=back=>new Date(Date.now()+330*6e4-back*864e5).toISOString();
+// The same figures and limits as figures.py, which explains them. Keep the two alike.
+function quarter(x,row){
+ const val=(tag,ctx)=>{const m=new RegExp(`<[\\w-]+:${tag}\\s[^>]*contextRef="${ctx}"[^>]*>\\s*([-\\d.]+)\\s*<`).exec(x);return m?+m[1]:null};
+ const total=val('ProfitLossForPeriod','OneD'),shown=+row.gfrNetProLoss;
+ if(total!=null&&Math.abs(total/1e5-shown)>Math.max(2,Math.abs(shown)*.02))return {end:iso(row.gfrQuaterEnded),profit:null,usual:null,own:null,loans:null};
+ const a=val('BorrowingsNoncurrent','OneI'),b=val('BorrowingsCurrent','OneI');
+ return {end:iso(row.gfrQuaterEnded),profit:val('ProfitOrLossAttributableToOwnersOfParent','OneD')||total,usual:val('ProfitBeforeExceptionalItemsAndTax','OneD'),own:val('Equity','OneI'),loans:a==null||b==null?null:a+b};
+}
+// One row for each quarter, newest first: the whole group if it is filed for as many quarters, else the company alone.
+function quarters(rows){
+ let best=[];
+ for(const kind of['Consolidated','Standalone']){
+  const by={};
+  for(const r of rows)if(r.gfrConsolidated==kind){const k=iso(r.gfrQuaterEnded);if(!by[k]||iso(r.gfSystym)>iso(by[k].gfSystym))by[k]=r}
+  const A=Object.keys(by).sort().reverse().map(k=>by[k]);
+  if(Math.min(A.length,4)>Math.min(best.length,4))best=A;
+ }
+ return best;
+}
+const sum=a=>a.reduce((x,y)=>x+y,0);
+function judge(price,size,industry,trades,q){
+ const today=india(0).slice(0,10),c={company_cr:size?size*price/1e7:null,traded_cr:null,loans_cr:null,own_cr:null,loans_at:null,price_times:null,price_why:null};
+ const by={};for(const r of trades||[]){const k=iso(r.mTIMESTAMP);by[k]=(by[k]||0)+r.CH_TOT_TRADED_VAL}
+ const v=Object.keys(by).sort().slice(-20).map(k=>by[k]).sort((a,b)=>a-b),h=v.length>>1;
+ if(v.length>=5)c.traded_cr=(v.length%2?v[h]:(v[h-1]+v[h])/2)/1e7;
+ const b=q.find(r=>r.own!=null&&r.loans!=null&&days(today,r.end)<=400);
+ if(b)Object.assign(c,{loans_cr:Math.round(b.loans/1e7),own_cr:Math.round(b.own/1e7),loans_at:b.end});
+ if(q.length<4||days(q[0].end,q[3].end)>280||days(today,q[0].end)>200||q.some(r=>r.profit==null))c.price_why='no_year';
+ else if(c.company_cr){
+  const profit=sum(q.map(r=>r.profit)),usual=q.some(r=>r.usual==null)?null:sum(q.map(r=>r.usual));
+  if(profit<=0)c.price_why='loss';else if(usual!=null&&usual<=0)c.price_why='usual_loss';
+  else if(usual!=null&&profit>usual){c.price_why='one_time';const n=c.company_cr*1e7/usual;if(n>=50)c.price_times=n}
+  else c.price_times=c.company_cr*1e7/profit;
+ }
+ c.few=c.traded_cr==null?'unknown':c.traded_cr<2?'warn':'ok';
+ c.debt=/bank|financ|nbfc/i.test(industry)?'lender':c.loans_cr==null?'unknown':c.own_cr<=0||c.loans_cr/c.own_cr>=1?'warn':'ok';
+ c.cost=c.price_why=='loss'||c.price_why=='usual_loss'?'warn':c.price_times==null?'unknown':c.price_times>=50?'warn':'ok';
+ return c;
+}
+// NSE's own names for announcements, in plain words. The rest keep NSE's English name.
+const KIND=[[/^(Bagging|Awarding)/,'Order or contract','ऑर्डर या ठेका'],[/^Press Release/,'Press release','प्रेस नोट'],[/^Outcome of Board/,'What the board decided','बोर्ड की बैठक का फ़ैसला'],[/^(General )?Updates|^Disclosure of material/,'Company update','कंपनी की सूचना'],
+ [/^Acquisition/,'Buying a company or a stake','दूसरी कंपनी या हिस्सा खरीदना'],[/^Credit Rating/,'Rating of its loans','कर्ज़ चुकाने की क्षमता की रेटिंग'],[/^Action\(s\)/,'Action by an authority','किसी सरकारी विभाग की कार्रवाई'],[/^(Amalgamation|Scheme|Demerger|Other Restructuring)/,'Merging or splitting companies','कंपनियों को मिलाना या अलग करना'],
+ [/^Investor Presentation/,'Presentation for investors','निवेशकों के लिए प्रस्तुति'],[/^Capacity addition/,'Raising its capacity','उत्पादन क्षमता बढ़ाना'],[/^Commencement/,'Production has started','उत्पादन शुरू'],[/^(Buyback|Public Announcement - Buyback)/,'Buying back its own shares','अपने शेयर वापस खरीदना'],
+ [/^(Agreements|Memorandum|Arrangements)/,'Agreement','समझौता'],[/^(Sale or disposal|Diversification)/,'Selling a business or property','कारोबार या संपत्ति बेचना'],[/^(Issue of Securities|Qualified|Preferential|Rights)/,'Raising money with new shares','नए शेयरों से पैसा जुटाना'],[/^Dividend/,'Dividend','लाभांश'],[/^Bonus/,'Bonus shares','बोनस शेयर'],[/^Stock split/,'Share split','शेयर का बँटवारा'],
+ [/^(Rumour|News) Verif/,'Reply about a news report','किसी खबर पर कंपनी का जवाब'],[/^(Spurt|Price movement)/,'Reply about a sudden price or trading change','भाव या खरीद-बिक्री में अचानक बदलाव पर जवाब'],[/Insolvency/,'Insolvency (bankruptcy) case','दिवालिया मामला'],[/^(Disruption|Strikes|Closure of op)/,'Work stopped or disturbed','काम रुका या रुकावट आई'],[/^(Defaults|Delay|Fraud)/,'Missed payment or fraud','भुगतान में चूक या धोखाधड़ी'],[/^Product launch/,'New product','नया उत्पाद'],[/^Monthly Business/,'Monthly business figures','महीने के कारोबार के आँकड़े'],[/^Pendency/,'Court case or dispute','अदालती मामला या विवाद'],[/^Granting/,'Licence or approval','लाइसेंस या मंज़ूरी'],[/^Change in Management/,'Change in management','प्रबंधन में बदलाव']];
+const ROUTINE=/^(Trading Window|Copy of Newspaper|Shareholders meeting|Analysts|ESOP|Loss of Share|Change in (Auditors|Company Sec|Director)|Record Date|Appointment|Resignation|Cessation|Retirement|Demise|Amendment|Clarification|Reply to Clar|Allotment|Certificate under|Committee|Options|Registrar|Address|Structural|Trading Plan|Corrigendum|Addendum|Disclosure under SEBI)/;
+const DULL=/interest payment|payment of interest|loss of share|newspaper|trading window|regulation 57|commercial paper|stock option|IEPF/i;
+function told(rows){
+ return rows.filter(r=>!ROUTINE.test(r.desc)&&!DULL.test(r.attchmntText||'')).sort((a,b)=>b.sort_date.localeCompare(a.sort_date)).slice(0,10).map(r=>{
+  const k=KIND.find(x=>x[0].test(r.desc)),say=(r.attchmntText||'').replace(/\s+/g,' ').replace(/^.{0,90}?(has )?informed the Exchange (about|regarding|that)?\s*/i,'').trim();
+  return {at:r.sort_date.replace(' ','T'),en:k?k[1]:r.desc,hi:k?k[2]:r.desc,say:flat(say)==flat(r.desc)||say.length<12?'':say.length>260?say.slice(0,257).replace(/\s\S*$/,'')+'…':say,link:r.attchmntFile};
+ });
+}
+async function look(y){
+ const row=names.shares.find(r=>r[0]==y);if(!row)return;const mine=++turn,k=encodeURIComponent(y),small=/^S/.test(row[2]);
+ found={y,name:row[1],state:'getting'};$('q').value=row[1];$('q').blur();$('hits').innerHTML='';drawShare();
+ const ask=(f,...a)=>f(...a).catch(()=>null);
+ const [quote,filed,trades,news]=await Promise.all([
+  ask(nse,QUOTE+`getSymbolData&marketType=N&series=${row[2]}&symbol=${k}`),ask(nse,QUOTE+'getIntegratedFilingData&symbol='+k),
+  ask(nse,API+`historicalOR/generateSecurityWiseHistoricalData?from=${dmy(india(45).slice(0,10))}&to=${dmy(india(0).slice(0,10))}&symbol=${k}&type=priceVolumeDeliverable&series=ALL`),
+  ask(nse,API+`corporate-announcements?index=${small?'sme':'equities'}&symbol=${k}&from_date=${dmy(india(90).slice(0,10))}&to_date=${dmy(india(0).slice(0,10))}`)]);
+ const a=quote?.equityResponse?.[0];
+ if(mine!=turn)return;
+ if(!a?.metaData){found.state='failed';drawShare();return}
+ const Q=quarters(Array.isArray(filed)?filed:[]),xs=await Promise.all(Q.slice(0,4).map(r=>(r.gfrXbrlFname||'').startsWith('https://nsearchives.nseindia')?ask(nse,r.gfrXbrlFname,true).then(x=>quarter(x||'',r)):quarter('',r)));
+ if(mine!=turn)return;
+ const price=a.metaData.closePrice||a.orderBook?.lastPrice||a.metaData.previousClose,industry=a.secInfo?.basicIndustry||'';
+ const last=Q[0],before=last&&Q.find(r=>Math.abs(days(iso(last.gfrQuaterEnded),iso(r.gfrQuaterEnded))-365)<8);
+ found={y,name:row[1],state:'ready',price,prev:a.metaData.previousClose,at:iso(a.lastUpdateTime||'')||names.at,industry,low:a.priceInfo?.yearLow,high:a.priceInfo?.yearHigh,
+  checks:judge(price,a.tradeInfo?.issuedSize,industry,trades?.data,xs),last,before,news:Array.isArray(news)?told(news):news&&Array.isArray(news.data)?told(news.data):null,
+  tag:{at:names.at,series:row[2],limit:row[3],tight:/^\d+$/.test(row[3]||'')&&+row[3]<=10,suspended:!!row[4],watch:row[5].map(([tag,stage])=>({tag,stage}))}};
+ drawShare();
+}
+function drawShare(){
+ const f=found;if(!f){$('share').innerHTML='';return}
+ if(f.state!='ready'){$('share').innerHTML=`<p>${e(f.state=='getting'?t.getting(f.name):t.noshare)}</p>`;return}
+ const s={symbol:f.y,name:f.name,checks:f.checks};
+ D.tags??={};D.tags[f.y]=f.tag;
+ const m=f.prev?(f.price/f.prev-1)*100:null,c=m==null?'':cls(m),lakh=x=>cr(Math.abs(+x/100).toFixed(Math.abs(x)<1000?1:0));
+ const done=answer(f.y);
+ const line=(word,now,then)=>`<p><b>${e(word)}: ${e(t.crore(now))}</b>${then?`<br><span style="color:var(--soft)">${e(t.yearago(then))}</span>`:''}</p>`;
+ const gain=x=>+x<0?t.lossw:t.gain;
+ const start=x=>{const d=new Date(x+'T00:00Z');d.setUTCDate(1);d.setUTCMonth(d.getUTCMonth()-2);return d.toISOString().slice(0,10)};
+ const L=f.last,B=f.before,ours=D.lists.flatMap(l=>l.stocks).filter(x=>x.symbol==f.y);
+ $('share').innerHTML=(done?askedCard(done):`<h3>${e(f.name)}</h3>${badges(s)}${f.industry&&f.industry!='-'?`<p>${e(t.kind(f.industry))}</p>`:''}
+<p class="lab">${t.price}</p><p class="price num">${rs(f.price)}</p>${c?`<p class="${c}">${t[c=='flat'?'same':c](...(c=='flat'?[]:[Math.abs(m).toFixed(1)]),dt(f.at))}</p>`:''}
+${f.low&&f.high?`<p>${e(t.range(rs(f.low),rs(f.high)))}</p>`:''}${f.checks.company_cr?`<p>${e(t.worth(cr(Math.round(f.checks.company_cr))))}</p>`:''}
+<a class="go" href="https://www.nseindia.com/get-quotes/equity?symbol=${encodeURIComponent(f.y)}" target="_blank" rel="noopener">${t.live}</a>`)+(done&&!live(asks()[f.y])?'':askBox(f.y))+`${done?'':`<div class="part lead"><h3>${t.caution}</h3>${warns(s)}${marks(s)}</div>`}
+<div class="part"><h3>${t.result}</h3>${L?`<p>${e(t.months(dt(start(iso(L.gfrQuaterEnded))),dt(iso(L.gfrQuaterEnded))+' '+iso(L.gfrQuaterEnded).slice(0,4)))}</p>${+L.gfrTotalIncome?line(t.sales,lakh(L.gfrTotalIncome),B&&t.crore(lakh(B.gfrTotalIncome))):''}${line(gain(L.gfrNetProLoss),lakh(L.gfrNetProLoss),B&&gain(B.gfrNetProLoss)+' '+t.crore(lakh(B.gfrNetProLoss)))}`:`<p>${e(t.nores)}</p>`}</div>
+<div class="part"><h3>${t.told}</h3>${f.news?.length?`<small>${e(t.told2)}</small><ul class="list">`+f.news.map(n=>`<li><b>${e(n[lang])}</b> <small>${when(n.at)}</small>${n.say?`<p lang="en">${e(n.say)}</p>`:''}${/^https:/.test(n.link||'')?`<a class="go" href="${url(n.link)}" target="_blank" rel="noopener">${t.readit}</a>`:''}</li>`).join('')+'</ul>':`<p>${e(f.news?t.nothing:t.nonews)}</p>`}</div>
+<p class="part" style="color:var(--soft)">${e(t.unread)}</p>${ours.length?`<div class="part"><h3>${e(t.ours)}</h3>${ours.map(card).join('')}</div>`:''}`;
+}
 // The first column of a card: name, tags, what the company does and its price.
 function side(s){
  const p=px(s),m=p&&p.prev?(p.price/p.prev-1)*100:null,c=m==null?'':cls(m);
@@ -260,7 +413,9 @@ function askedCard(a){
 }
 function show(){
  for(const i of['past','how','outs','meaning'])$(i).hidden=!!starred;
- $('back').hidden=!starred;
+ if(looking)for(const i of['past','how','outs','meaning','stocks','asked'])$(i).hidden=true;
+ $('back').hidden=!starred&&!looking;$('look').hidden=!looking;
+ if(looking){$('find').textContent=t.look;$('when').textContent=t.lookhow;$('q').placeholder=t.lookbox;$('q').setAttribute('aria-label',t.lookbox);hits();drawShare();return}
  const Q=D.asked||[];$('asked').hidden=!!starred||!Q.length;$('askedlist').innerHTML=starred?'':Q.map(askedCard).join('');
  if(starred){
   $('find').textContent=starred.length?t.stars(starred.length):t.nostars;
@@ -298,7 +453,7 @@ function words(){
  else{$('find').textContent=failed?t.failed:t.loading;$('when').textContent=failed?t.retry:''}
 }
 const keep=()=>{if(location.hash!=tag())location.hash=tag()};
-const go=i=>{if(starred){starred=null;stars.open(false)}at=Math.max(0,Math.min(D.lists.length-1,i));keep();show()};
+const go=i=>{if(starred||looking){starred=null;looking=false;stars.open(false)}at=Math.max(0,Math.min(D.lists.length-1,i));keep();show()};
 const pick=l=>{lang=l;try{localStorage.setItem('watchlist-lang',l)}catch{}words();keep()};
 function route(){
  const h=location.hash.slice(1),l=/^(en|hi)(-|$)/.exec(h)?.[1],d=/\d{4}-\d\d-\d\d$/.exec(h)?.[0];
@@ -308,7 +463,7 @@ function route(){
 }
 try{if(localStorage.getItem('watchlist-lang')=='hi')lang='hi'}catch{}
 route();
-fetch('data.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{D=d;route()})
+fetch('data.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{D=d;route();const y=new URLSearchParams(location.search).get('share');if(y&&window.khabriSearch)openLook(y)})
  .catch(()=>{failed=true;words();for(const i of['stocks','asked','past','outs'])$(i).hidden=true});
 $('to-en').onclick=()=>pick('en');$('to-hi').onclick=()=>pick('hi');
 $('day').onchange=ev=>go(+ev.target.value);$('prev').onclick=()=>go(at+1);$('next').onclick=()=>go(at-1);
@@ -316,9 +471,13 @@ $('old').onclick=ev=>{const b=ev.target.closest('.day');if(b){go(+b.dataset.i);s
 let off;
 const toast=x=>{$('toast').textContent=x;clearTimeout(off);off=setTimeout(()=>{$('toast').textContent='';for(const b of document.querySelectorAll('.copy.ok'))b.classList.remove('ok')},2500)};
 $('back').onclick=()=>openStars(false);
-$('stocks').onclick=$('askedlist').onclick=async ev=>{
+$('q').oninput=()=>{turn++;found=null;drawShare();hits()};
+$('look').querySelector('form').onsubmit=ev=>{ev.preventDefault();$('hits').querySelector('button')?.click()};
+$('hits').onclick=ev=>{const b=ev.target.closest('button');if(b)look(b.dataset.y)};
+$('share').addEventListener('click',ev=>{const b=ev.target.closest('[data-ask]');if(!b)return;if(!App.ask(b.dataset.ask,found.name))toast(t.askno);drawShare()});
+$('stocks').onclick=$('askedlist').onclick=$('look').onclick=async ev=>{
  const g=ev.target.closest('button.badges');
- if(g){const x=g.closest('article').querySelector('.tagged');x.scrollIntoView({block:'start'});x.focus({preventScroll:true});return}
+ if(g){const x=(g.closest('article')||$('share')).querySelector('.tagged');x.scrollIntoView({block:'start'});x.focus({preventScroll:true});return}
  const r=ev.target.closest('.star');
  if(r){
   const k=r.dataset.k,on=!stars.has(k),ok=stars.set(k,on?stories().get(k)||starred?.find(s=>key(s)==k):null);

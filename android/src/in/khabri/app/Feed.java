@@ -15,7 +15,7 @@ import org.json.JSONObject;
 /** The list and the page: newest from the internet, else the last saved copy, else the one in the app. */
 final class Feed {
     static String base = "https://raw.githubusercontent.com/maheshwarimohit/khabri/main/";
-    static final String DATA = "data.json", PAGE = "index.html", STARS = "stars.json";
+    static final String DATA = "data.json", PAGE = "index.html", STARS = "stars.json", SHARES = "shares.json";
 
     private Feed() {}
 
@@ -29,6 +29,8 @@ final class Feed {
             } catch (org.json.JSONException e) {
                 throw new IOException("bad list", e);
             }
+        } else if (name.equals(SHARES)) {
+            if (!s.contains("\"shares\":[[") || !s.trim().endsWith("]]}")) throw new IOException("bad list of shares");
         } else if (!s.contains("fetch('data.json')") || !s.contains("</html>")) {
             throw new IOException("bad page");
         }
@@ -45,11 +47,19 @@ final class Feed {
         }
     }
 
-    static byte[] get(String name) throws IOException {
-        HttpURLConnection h = (HttpURLConnection) new URL(base + name).openConnection();
+    static byte[] get(String name) throws IOException { return fetch(base + name, null, 8000); }
+
+    /** What a page's search may ask NSE for. Nothing else is passed on. */
+    static boolean nse(String url) {
+        return url.startsWith("https://www.nseindia.in/api/") || url.startsWith("https://nsearchives.nseindia.in/corporate/xbrl/");
+    }
+
+    static byte[] fetch(String url, String agent, int wait) throws IOException {
+        HttpURLConnection h = (HttpURLConnection) new URL(url).openConnection();
         h.setConnectTimeout(4000);
-        h.setReadTimeout(8000);
+        h.setReadTimeout(wait);
         h.setUseCaches(false);
+        if (agent != null) h.setRequestProperty("User-Agent", agent);
         try {
             if (h.getResponseCode() != 200) throw new IOException("HTTP " + h.getResponseCode());
             try (InputStream in = h.getInputStream()) { return readAll(in); }
