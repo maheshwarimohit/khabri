@@ -22,6 +22,7 @@ nav button{width:44px;padding:0;font-size:20px}#again{display:inline-flex;align-
 .up{color:var(--up)}.down{color:var(--down)}.flat{color:var(--soft)}
 small{font-size:14px;font-weight:400;color:var(--soft)}
 article{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1.15fr) minmax(0,1.25fr) minmax(0,1.25fr);gap:16px 36px;margin-top:18px;padding:24px;border:1.5px solid #b9c0d2;border-radius:12px}
+article.shut{display:flex;gap:12px;justify-content:space-between;align-items:center;padding:14px 24px;background:#f2f4f8}.shut small{display:block;margin-top:2px;color:var(--soft);font-size:14px}
 .price{font-size:24px;line-height:1.3}.about{margin-top:4px}.lab{font-size:15px;color:var(--soft);margin-top:14px}
 .head{font-weight:600;font-size:18px;line-height:1.3}.amt{font:600 28px/1.15 "Space Grotesk",Inter,"Noto Sans Devanagari",sans-serif;color:var(--blue);margin:8px 0 4px}
 .mark{margin-top:16px}.tag{display:inline-block;font-weight:600;padding:3px 12px;border:1.5px solid var(--blue);border-radius:4px;color:var(--blue);margin-bottom:4px}.tag.strong{background:var(--blue);color:#fff}.tag.weak,.tag.unknown{border-color:#8b92a6;color:var(--soft)}
@@ -29,7 +30,7 @@ article{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1.15fr) min
 .badges{display:flex;flex-wrap:wrap;align-items:center;gap:6px;min-height:44px;margin:0;padding:4px 0;border:0;background:none;color:var(--soft);font:600 15px/1.4 Inter,"Noto Sans Devanagari",sans-serif;text-align:left;border-radius:4px}button.badges{cursor:pointer}.badges span{border:1.5px solid #8b92a6;border-radius:4px;padding:2px 9px}.badges.bad{color:var(--care)}.badges.bad span{border-color:var(--care)}
 .tagged{scroll-margin-top:16px;outline-offset:4px;margin-top:16px;font-weight:600}.tagged+.warn{margin-top:6px}
 .warn{list-style:none;margin:14px 0 0;padding:0;display:grid;grid-template-columns:minmax(0,1fr);gap:10px}.warn li{padding-left:12px;border-left:3px solid var(--line);color:var(--soft);font-size:15px}.warn .bad{border-color:var(--care);color:var(--ink);font-size:16px}.warn .bad b{color:var(--care)}
-.name{display:flex;align-items:flex-start;gap:12px;justify-content:space-between}.name time{flex:none;font-size:14px;line-height:1.35;color:var(--soft);white-space:nowrap}.copy{flex:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;margin-top:8px;padding:0 14px;font:600 17px Inter,sans-serif;color:var(--blue);background:#e8edfd;border:0;border-radius:8px;cursor:pointer}.copy.ok{color:var(--up)}
+.name{display:flex;align-items:flex-start;gap:12px;justify-content:space-between}.name time{flex:none;font-size:14px;line-height:1.35;color:var(--soft);white-space:nowrap}.copy{flex:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;margin-top:8px;padding:0 14px;font:600 17px Inter,sans-serif;color:var(--blue);background:#e8edfd;border:0;border-radius:8px;cursor:pointer}.acts{display:flex;justify-content:space-between;gap:10px}.hide{flex:none;min-height:44px;margin-top:8px;padding:0 14px;font:600 16px Inter,"Noto Sans Devanagari",sans-serif;color:var(--blue);background:#fff;border:1.5px solid var(--blue);border-radius:8px;cursor:pointer}.shut .hide{margin:0}.copy.ok{color:var(--up)}
 .meta{grid-column:1/-1;max-width:none;display:flex;flex-wrap:wrap;align-items:center;gap:0 24px;font-size:15px;color:var(--soft)}
 .go{display:inline-flex;align-items:center;min-height:44px}
 dl{margin:0;display:grid;gap:16px;align-content:start}dt{font-weight:600}dd{margin:0}
@@ -59,7 +60,7 @@ footer{color:var(--soft);font-size:15px}footer p+p{margin-top:8px}
 [hidden]{display:none!important}
 @media(max-width:1100px){article{grid-template-columns:minmax(0,1fr) minmax(0,1.3fr)}article dl{grid-column:1/-1;grid-template-columns:1fr 1fr;gap:16px 36px}}
 @media(max-width:600px){h1{font-size:30px}nav{width:100%}nav{gap:6px}nav select{flex:1;padding:0 4px}#again{padding:0 10px}
-article,article dl{grid-template-columns:minmax(0,1fr)}article{padding:18px 16px}#old{font-size:14px}}
+article,article dl{grid-template-columns:minmax(0,1fr)}article{padding:18px 16px}article.shut{padding:12px 16px}#old{font-size:14px}}
 </style></head><body>
 <header class="band"><h1 data-t="title">Khabri</h1>
 <div class="lang" role="group" aria-label="Language / भाषा"><button id="to-en" lang="en" aria-pressed="true">English</button><button id="to-hi" lang="hi" aria-pressed="false">हिन्दी</button></div>
@@ -133,7 +134,7 @@ en:{title:'Khabri',refresh:'Refresh',newer:'A newer update should be ready.',lat
  kind:x=>'Business: '+x,worth:x=>`The whole company is worth about ₹${x} crore on the stock market.`,range:(a,b)=>`In the last one year its price was between ${a} and ${b}.`,asof:x=>`Price on ${x}`,
  result:'Latest results',months:(a,b)=>`From ${a} to ${b}`,sales:'Income',gain:'Profit',lossw:'Loss',crore:x=>`₹${x} crore`,yearago:(a,b)=>`${a} in the same months a year earlier`,nores:'No recent results found on NSE.',
  caution:'Warnings',told:'What the company told NSE',told2:'Last 3 months, newest first. Routine notices are left out.',nothing:'No important announcement in the last 3 months.',nonews:'The announcements could not load. Touch the name again to retry.',readit:'Read it (in English)',
- mine:n=>'My shares: '+n,nomine:'No shares here yet',mineline:'Touch a share to see more. This phone gets an alert when one of these companies tells NSE something important. The list stays only on this phone.',minehow:'Search a share and add it here. This phone then gets an alert when that company tells NSE something important. The list stays only on this phone.',more:'+ Add a share',quiet:'No important news in 30 days',nonews1:'News could not load',backmine:'‹ My shares',
+ hide:'Hide',show:'Show',hidden:'News hidden',tohide:n=>'Hide the news about '+n,toshow:n=>'Show the news about '+n,mine:n=>'My shares: '+n,nomine:'No shares here yet',mineline:'Touch a share to see more. This phone gets an alert when one of these companies tells NSE something important. The list stays only on this phone.',minehow:'Search a share and add it here. This phone then gets an alert when that company tells NSE something important. The list stays only on this phone.',more:'+ Add a share',quiet:'No important news in 30 days',nonews1:'News could not load',backmine:'‹ My shares',
  keep:'Add to My shares',keepwhy:'This phone will get an alert when the company tells NSE something important.',have:'In My shares',havewhy:'This phone gets an alert when the company tells NSE something important.',drop:'Remove from My shares',kept:'Added to My shares.',dropped:'Removed from My shares.',nokeep:'Could not save. Please try again.',full:'My shares can hold 30 shares. Remove one first.',
  askfor:'Ask for the full analysis',askwhy:'We read the company\'s latest news and results and explain them in simple words.',askok:x=>`Your request is saved. The analysis usually comes with the next update, at about ${x}. This phone will get an alert.`,askwait:'Your request is saved. It will be sent when the internet works.',askno:'Could not save the request. Please try again.',ready:'Ready to read',waiting:'Waiting for the next update',
  unread:'Khabri has not read or checked these announcements. This page shows facts from NSE. It does not say whether to buy or sell.',ours:'Khabri has written about this share',
@@ -188,7 +189,7 @@ hi:{title:'खबरी',refresh:'ताज़ा करें',newer:'नई �
  kind:x=>'कारोबार: '+x,worth:x=>`शेयर बाज़ार में पूरी कंपनी की कीमत लगभग ₹${x} करोड़ है।`,range:(a,b)=>`पिछले एक साल में इसका भाव ${a} और ${b} के बीच रहा।`,asof:x=>`${x} का भाव`,
  result:'सबसे नए नतीजे',months:(a,b)=>`${a} से ${b} तक`,sales:'कमाई',gain:'मुनाफ़ा',lossw:'घाटा',crore:x=>`₹${x} करोड़`,yearago:(a,b)=>`एक साल पहले इन्हीं महीनों में ${a}`,nores:'NSE पर हाल के नतीजे नहीं मिले।',
  caution:'चेतावनी',told:'कंपनी ने NSE को क्या बताया',told2:'पिछले 3 महीने की सूचनाएँ, सबसे नई ऊपर। रोज़मर्रा की सूचनाएँ नहीं दिखाई गई हैं।',nothing:'पिछले 3 महीने में कोई खास सूचना नहीं है।',nonews:'सूचनाएँ नहीं खुलीं। नाम को फिर दबाएँ।',readit:'पढ़ें (अंग्रेज़ी में)',
- mine:n=>'मेरे शेयर: '+n,nomine:'यहाँ अभी कोई शेयर नहीं है',mineline:'ज़्यादा जानने के लिए शेयर को दबाएँ। इनमें से कोई कंपनी NSE को खास बात बताएगी, तो इस फ़ोन पर सूचना आएगी। यह सूची सिर्फ इसी फ़ोन में रहती है।',minehow:'कोई शेयर खोजें और यहाँ जोड़ें। फिर वह कंपनी NSE को कोई खास बात बताएगी, तो इस फ़ोन पर सूचना आएगी। यह सूची सिर्फ इसी फ़ोन में रहती है।',more:'+ शेयर जोड़ें',quiet:'30 दिन में कोई खास खबर नहीं',nonews1:'खबर नहीं खुली',backmine:'‹ मेरे शेयर',
+ hide:'छिपाएँ',show:'दिखाएँ',hidden:'खबर छिपी है',tohide:n=>n+' की खबर छिपाएँ',toshow:n=>n+' की खबर दिखाएँ',mine:n=>'मेरे शेयर: '+n,nomine:'यहाँ अभी कोई शेयर नहीं है',mineline:'ज़्यादा जानने के लिए शेयर को दबाएँ। इनमें से कोई कंपनी NSE को खास बात बताएगी, तो इस फ़ोन पर सूचना आएगी। यह सूची सिर्फ इसी फ़ोन में रहती है।',minehow:'कोई शेयर खोजें और यहाँ जोड़ें। फिर वह कंपनी NSE को कोई खास बात बताएगी, तो इस फ़ोन पर सूचना आएगी। यह सूची सिर्फ इसी फ़ोन में रहती है।',more:'+ शेयर जोड़ें',quiet:'30 दिन में कोई खास खबर नहीं',nonews1:'खबर नहीं खुली',backmine:'‹ मेरे शेयर',
  keep:'मेरे शेयर में जोड़ें',keepwhy:'कंपनी NSE को कोई खास बात बताएगी, तो इस फ़ोन पर सूचना आएगी।',have:'मेरे शेयर में है',havewhy:'कंपनी NSE को कोई खास बात बताएगी, तो इस फ़ोन पर सूचना आएगी।',drop:'मेरे शेयर से हटाएँ',kept:'मेरे शेयर में जुड़ गया।',dropped:'मेरे शेयर से हटा दिया।',nokeep:'सेव नहीं हुआ। फिर कोशिश करें।',full:'मेरे शेयर में 30 शेयर रख सकते हैं। पहले कोई एक हटाएँ।',
  askfor:'पूरी जानकारी माँगें',askwhy:'हम कंपनी की ताज़ा खबरें और नतीजे पढ़कर आसान शब्दों में समझाएँगे।',askok:x=>`आपकी माँग सेव हो गई है। जानकारी आम तौर पर अगले अपडेट में, लगभग ${x} आ जाती है। इस फ़ोन पर सूचना आएगी।`,askwait:'आपकी माँग सेव हो गई है। इंटरनेट चलते ही भेज दी जाएगी।',askno:'माँग सेव नहीं हुई। फिर कोशिश करें।',ready:'जानकारी तैयार है',waiting:'अगले अपडेट का इंतज़ार है',
  unread:'खबरी ने ये सूचनाएँ पढ़ी या जाँची नहीं हैं। यहाँ NSE से मिली जानकारी है। यह नहीं बताती कि शेयर खरीदें या बेचें।',ours:'इस शेयर पर खबरी में खबर है',
@@ -428,12 +429,18 @@ ${f.low&&f.high?`<p>${e(t.range(rs(f.low),rs(f.high)))}</p>`:''}${f.checks.compa
 // Copies the NSE symbol, because a broker app's search may not find a share by its full name.
 const code=y=>`<button type="button" class="copy" data-n="${e(y)}" aria-label="${e(t.copy(y))}">${e(y)}<svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="1.5"/><path d="M4.5 13H3V3h10v1.5"/></svg></button>`;
 // The first column of a card: name, tags, what the company does and its price.
-function side(s){
+function side(s,more=''){
  const p=px(s),m=p&&p.prev?(p.price/p.prev-1)*100:null,c=m==null?'':cls(m);
- return `<div><div class="name"><h3>${e(s.name)}</h3>${s.filed?`<time datetime="${e(s.filed)}+05:30" aria-label="${e(t.filed(when(s.filed)))}">${dt(s.filed)}<br>${tm(s.filed)}</time>`:''}</div>${code(s.symbol)}${badges(s)}<p class="about">${e(tr(s,'about'))}</p><p class="lab">${t.price}</p><p class="price num">${p?rs(p.price):t.noprice}</p>${c?`<p class="${c}">${t[c=='flat'?'same':c](...(c=='flat'?[]:[Math.abs(m).toFixed(1)]),dt(p.at))}</p>`:''}<a class="go" href="https://www.nseindia.com/get-quotes/equity?symbol=${encodeURIComponent(s.symbol)}" target="_blank" rel="noopener">${t.live}</a></div>`;
+ return `<div><div class="name"><h3>${e(s.name)}</h3>${s.filed?`<time datetime="${e(s.filed)}+05:30" aria-label="${e(t.filed(when(s.filed)))}">${dt(s.filed)}<br>${tm(s.filed)}</time>`:''}</div><div class="acts">${code(s.symbol)}${more}</div>${badges(s)}<p class="about">${e(tr(s,'about'))}</p><p class="lab">${t.price}</p><p class="price num">${p?rs(p.price):t.noprice}</p>${c?`<p class="${c}">${t[c=='flat'?'same':c](...(c=='flat'?[]:[Math.abs(m).toFixed(1)]),dt(p.at))}</p>`:''}<a class="go" href="https://www.nseindia.com/get-quotes/equity?symbol=${encodeURIComponent(s.symbol)}" target="_blank" rel="noopener">${t.live}</a></div>`;
 }
+// Stories hidden on this phone, by key. Hiding covers one piece of news, so newer news about the same share still shows.
+const HID='khabri-hidden';let hid=[];
+try{hid=JSON.parse(localStorage.getItem(HID))||[]}catch{}
+const hider=(s,on)=>`<button type="button" class="hide" data-h="${e(key(s))}" aria-expanded="${!on}" aria-label="${e((on?t.toshow:t.tohide)(s.name))}">${on?t.show:t.hide}</button>`;
 function card(s){
- return `<article>${side(s)}
+ const can=!starred&&!looking; // the starred list and a searched share always show the whole story
+ if(can&&hid.includes(key(s)))return `<article class="shut"><div><h3>${e(s.name)}</h3><small>${t.hidden}</small></div>${hider(s,true)}</article>`;
+ return `<article>${side(s,can?hider(s,false):'')}
 <div class="lead"><div class="story"><p class="head">${e(tr(s,'news'))}</p>${starOf(s)}</div><p class="amt">${e(tr(s,'amount'))}</p><p>${e(tr(s,'amount_note'))}</p>${force(s)}${warns(s)}${marks(s)}</div>
 <dl><div><dt>${t.happened}</dt><dd>${e(tr(s,'happened'))}</dd></div><div><dt>${t.big}</dt><dd>${e(tr(s,'how_big'))}</dd></div></dl>
 <dl><div><dt>${t.care}</dt><dd>${e(tr(s,'catch'))}</dd></div><div><dt>${t.next}</dt><dd>${e(tr(s,'watch'))}</dd></div></dl>
@@ -522,6 +529,14 @@ $('stocks').onclick=$('askedlist').onclick=$('look').onclick=async ev=>{
  if(r){
   const k=r.dataset.k,on=!stars.has(k),ok=stars.set(k,on?stories().get(k)||starred?.find(s=>key(s)==k):null);
   r.setAttribute('aria-pressed',stars.has(k));toast(!ok?t.nostar:on?t.starred:t.unstarred);return;
+ }
+ const h=ev.target.closest('.hide');
+ if(h){
+  const k=h.dataset.h,box=h.closest('article'),s=stories().get(k);if(!s)return;
+  hid=hid.includes(k)?hid.filter(x=>x!=k):[...hid,k].slice(-500);
+  try{localStorage.setItem(HID,JSON.stringify(hid))}catch{} // then it lasts until the page is closed
+  box.insertAdjacentHTML('afterend',card(s));const now=box.nextElementSibling;box.remove();
+  now.querySelector('.hide').focus({preventScroll:true});if(hid.includes(k))now.scrollIntoView({block:'nearest'});return;
  }
  const b=ev.target.closest('.copy');if(!b)return;
  let ok=false;
