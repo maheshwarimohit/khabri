@@ -301,10 +301,11 @@ const india=back=>new Date(Date.now()+330*6e4-back*864e5).toISOString();
 // The same figures and limits as figures.py, which explains them. Keep the two alike.
 function quarter(x,row){
  const val=(tag,ctx)=>{const m=new RegExp(`<[\\w-]+:${tag}\\s[^>]*contextRef="${ctx}"[^>]*>\\s*([-\\d.]+)\\s*<`).exec(x);return m?+m[1]:null};
- const total=val('ProfitLossForPeriod','OneD'),shown=+row.gfrNetProLoss;
+ // Banks file the same figures under other names.
+ const tax=val('ProfitLossFromOrdinaryActivitiesBeforeTax','OneD'),total=val('ProfitLossForPeriod','OneD')??val('ProfitLossForThePeriod','OneD'),shown=+row.gfrNetProLoss;
  if(total!=null&&Math.abs(total/1e5-shown)>Math.max(2,Math.abs(shown)*.02))return {end:iso(row.gfrQuaterEnded),profit:null,usual:null,own:null,loans:null};
  const a=val('BorrowingsNoncurrent','OneI'),b=val('BorrowingsCurrent','OneI');
- return {end:iso(row.gfrQuaterEnded),profit:val('ProfitOrLossAttributableToOwnersOfParent','OneD')||total,usual:val('ProfitBeforeExceptionalItemsAndTax','OneD'),own:val('Equity','OneI'),loans:a==null||b==null?null:a+b};
+ return {end:iso(row.gfrQuaterEnded),profit:val('ProfitOrLossAttributableToOwnersOfParent','OneD')||val('ProfitLossAfterTaxesMinorityInterestAndShareOfProfitLossOfAssociates','OneD')||total,usual:val('ProfitBeforeExceptionalItemsAndTax','OneD')??(tax==null?null:tax-(val('ExceptionalItems','OneD')||0)),own:val('Equity','OneI'),loans:a==null||b==null?null:a+b};
 }
 // One row for each quarter, newest first: the whole group if it is filed for as many quarters, else the company alone.
 function quarters(rows){
