@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-25T15:50",
+ "checked": "2026-12-25T18:50",
  "prices": {
   "AEROFLEX": {
    "price": 531.1,
@@ -104,6 +104,26 @@
   "PRISMOYO": {
    "price": 17.23,
    "prev": 15.07,
+   "at": "2026-12-24T16:00"
+  },
+  "BEML": {
+   "price": 2383.5,
+   "prev": 2428.7,
+   "at": "2026-12-24T16:00"
+  },
+  "HMAAGRO": {
+   "price": 38.34,
+   "prev": 38.24,
+   "at": "2026-12-24T16:00"
+  },
+  "SWIGGY": {
+   "price": 205.93,
+   "prev": 206.7,
+   "at": "2026-12-24T16:00"
+  },
+  "WEWORK": {
+   "price": 648.15,
+   "prev": 655.6,
    "at": "2026-12-24T16:00"
   }
  },
@@ -290,6 +310,43 @@
    "tight": false,
    "suspended": false,
    "watch": []
+  },
+  "BEML": {
+   "at": "2026-12-24",
+   "series": "EQ",
+   "limit": "20",
+   "tight": false,
+   "suspended": false,
+   "watch": []
+  },
+  "HMAAGRO": {
+   "at": "2026-12-24",
+   "series": "EQ",
+   "limit": "10",
+   "tight": true,
+   "suspended": false,
+   "watch": [
+    {
+     "tag": "asm_long",
+     "stage": 1
+    }
+   ]
+  },
+  "SWIGGY": {
+   "at": "2026-12-24",
+   "series": "EQ",
+   "limit": "No Band",
+   "tight": false,
+   "suspended": false,
+   "watch": []
+  },
+  "WEWORK": {
+   "at": "2026-12-24",
+   "series": "EQ",
+   "limit": "20",
+   "tight": false,
+   "suspended": false,
+   "watch": []
   }
  },
  "lists": [
@@ -408,6 +465,119 @@
       "debt": "ok",
       "cost": "warn"
      }
+    },
+    {
+     "symbol": "WEWORK",
+     "name": "WeWork India",
+     "news": "Big office contract from the medicine company Amgen",
+     "filed": "2026-12-25T17:29",
+     "link": "https://nsearchives.nseindia.in/corporate/WEWORK_25122026172923_WeWork_-_Receipt_of_Order_-_Amgen.pdf",
+     "prev_close": 648.15,
+     "listed_price": 648.15,
+     "listed_at": "2026-12-25T18:50",
+     "about": "Rents buildings, sets them up as ready offices and gives them to companies for a monthly fee.",
+     "happened": "It signed an agreement to set up and run a large office in Hyderabad for Amgen, a medicine company. The office will be handed over in three parts, in February, March and July 2027.",
+     "how_big": "₹464 crore over 31 months is about ₹180 crore a year. The full amount is about 5% of what the whole company is worth on the stock market.",
+     "catch": "It must first spend about ₹144 crore to set up this space. It has not said how much profit the contract will bring.",
+     "watch": "Whether the first part is handed over on 15 February 2027.",
+     "amount": "₹464 crore",
+     "amount_note": "Over 31 months, from February 2027",
+     "strength": {
+      "amount_cr": 464.2,
+      "years": 2.6,
+      "firm": "done",
+      "money": "2027-02",
+      "label": "medium",
+      "points": [
+       1,
+       2,
+       2
+      ],
+      "missing": []
+     },
+     "strength_why": "The agreement is signed and the money starts within a few months. The amount is about 5% of what the company is worth, so it is useful but not huge.",
+     "hi": {
+      "news": "दवा कंपनी Amgen से ऑफिस का बड़ा ठेका",
+      "amount": "₹464 करोड़",
+      "amount_note": "31 महीनों में, फरवरी 2027 से",
+      "about": "इमारतें किराए पर लेकर उनमें तैयार ऑफिस बनाती है और कंपनियों को महीने की फीस पर देती है।",
+      "happened": "इसने दवा कंपनी Amgen के लिए हैदराबाद में एक बड़ा ऑफिस बनाने और चलाने का समझौता किया है। ऑफिस तीन हिस्सों में, फरवरी, मार्च और जुलाई 2027 में सौंपा जाएगा।",
+      "how_big": "31 महीनों में ₹464 करोड़ यानी साल के लगभग ₹180 करोड़। पूरी रकम शेयर बाज़ार में पूरी कंपनी की कीमत का लगभग 5% है।",
+      "catch": "इस जगह को तैयार करने में इसे पहले लगभग ₹144 करोड़ खर्च करने होंगे। इसने नहीं बताया कि इस ठेके से मुनाफ़ा कितना होगा।",
+      "watch": "क्या पहला हिस्सा 15 फरवरी 2027 को सौंप दिया जाता है।",
+      "strength_why": "समझौते पर दस्तखत हो चुके हैं और पैसा कुछ ही महीनों में आना शुरू होगा। रकम कंपनी की कीमत का लगभग 5% है, इसलिए यह अच्छी है पर बहुत बड़ी नहीं।"
+     },
+     "checks": {
+      "company_cr": 9009,
+      "traded_cr": 5.32,
+      "loans_cr": 390,
+      "own_cr": 342,
+      "loans_at": "2026-09-30",
+      "lender": false,
+      "price_times": 115.7,
+      "price_why": "one_time",
+      "few": "ok",
+      "debt": "warn",
+      "cost": "warn"
+     }
+    },
+    {
+     "symbol": "BEML",
+     "name": "BEML",
+     "news": "Its group is chosen to build India's new fighter jet",
+     "filed": "2026-12-25T16:20",
+     "link": "https://nsearchives.nseindia.in/corporate/BEML_25122026161831_Intimation_25_signed.pdf",
+     "prev_close": 2383.5,
+     "listed_price": 2383.5,
+     "listed_at": "2026-12-25T18:50",
+     "about": "A government company that makes defence vehicles, mining machines and train and metro coaches.",
+     "happened": "This is the same news as Bharat Forge's. BEML is one of the three companies chosen for the AMCA fighter jet programme. The order will go to a new company that they will set up together.",
+     "how_big": "The company gave no amount. News reports say about ₹15,000 crore over 7 years, and that BEML will hold 30% of the new company. That would be about ₹4,500 crore, or 22% of what BEML is worth on the stock market.",
+     "catch": "The order itself has not been placed yet. News that this group had made the lowest bid came out on 8 December, so the price may already include it.",
+     "watch": "The signed order, its exact value and how much of the work goes to BEML.",
+     "amount": "No amount given",
+     "amount_note": "News reports say about ₹15,000 crore in all, shared by three companies",
+     "strength": {
+      "amount_cr": null,
+      "firm": "chosen",
+      "money": null,
+      "share_unknown": true,
+      "label": "weak",
+      "points": [
+       0,
+       1,
+       0
+      ],
+      "missing": [
+       "share",
+       "money"
+      ]
+     },
+     "strength_why": "The order is not placed yet, and the company has not told us the amount, its share or the start date. If the reported amount is confirmed, this would be large for BEML.",
+     "hi": {
+      "news": "भारत का नया लड़ाकू विमान बनाने के लिए इसका समूह चुना गया",
+      "amount": "रकम नहीं बताई गई",
+      "amount_note": "खबरों के मुताबिक कुल लगभग ₹15,000 करोड़, जिसमें तीन कंपनियों का हिस्सा है",
+      "about": "सरकारी कंपनी, जो रक्षा की गाड़ियाँ, खदान की मशीनें और ट्रेन और मेट्रो के डिब्बे बनाती है।",
+      "happened": "यह वही खबर है जो Bharat Forge की है। AMCA लड़ाकू विमान के लिए चुनी गई तीन कंपनियों में BEML भी है। ऑर्डर एक नई कंपनी को मिलेगा, जिसे तीनों मिलकर बनाएँगी।",
+      "how_big": "कंपनी ने रकम नहीं बताई। खबरों के मुताबिक यह 7 साल में लगभग ₹15,000 करोड़ का काम है और नई कंपनी में BEML का हिस्सा 30% होगा। यह लगभग ₹4,500 करोड़ बनता है, यानी शेयर बाज़ार में BEML की कीमत का 22%।",
+      "catch": "ऑर्डर अभी दिया नहीं गया है। इस समूह की बोली सबसे कम होने की खबर 8 दिसंबर को ही आ गई थी, इसलिए हो सकता है कि भाव में इसका असर पहले से हो।",
+      "watch": "ऑर्डर पर दस्तखत, उसकी सही रकम और BEML के हिस्से का काम।",
+      "strength_why": "ऑर्डर अभी नहीं मिला है, और कंपनी ने रकम, अपना हिस्सा या शुरू होने की तारीख नहीं बताई है। अगर खबरों वाली रकम पक्की होती है, तो यह BEML के लिए बड़ा काम होगा।"
+     },
+     "checks": {
+      "company_cr": 19852,
+      "traded_cr": 135.27,
+      "loans_cr": 630,
+      "own_cr": 2873,
+      "loans_at": "2026-09-30",
+      "lender": false,
+      "price_times": 121.3,
+      "price_why": null,
+      "few": "ok",
+      "debt": "ok",
+      "cost": "warn"
+     }
     }
    ],
    "left_out": [
@@ -435,6 +605,21 @@
      "name": "Minda Corporation",
      "why": "It agreed to work with a Chinese car electronics company, but gave no amount.",
      "why_hi": "इसने गाड़ियों के इलेक्ट्रॉनिक सामान की एक चीनी कंपनी के साथ काम करने का समझौता किया, पर रकम नहीं बताई।"
+    },
+    {
+     "name": "Mehta Hitech Industries",
+     "why": "Its profit rose 31% to ₹7.6 crore in July to September. That is good, but not a sharp jump, and it has been on the stock market only since 15 December.",
+     "why_hi": "जुलाई से सितंबर में इसका मुनाफ़ा 31% बढ़कर ₹7.6 करोड़ हुआ। यह अच्छा है, पर बहुत बड़ी छलाँग नहीं, और यह शेयर बाज़ार में 15 दिसंबर को ही आई है।"
+    },
+    {
+     "name": "RailTel",
+     "why": "It won an order worth ₹40.5 crore to scan court records. That is small for its size.",
+     "why_hi": "इसे अदालतों के रिकॉर्ड स्कैन करने का ₹40.5 करोड़ का ऑर्डर मिला। यह इसके आकार के हिसाब से छोटा है।"
+    },
+    {
+     "name": "IOL Chemicals",
+     "why": "American drug inspectors checked its factory and raised one point about procedure. No new business came with it.",
+     "why_hi": "अमेरिका के दवा जाँच अधिकारियों ने इसकी फैक्ट्री देखी और काम के तरीके पर एक कमी बताई। इससे कोई नया काम नहीं मिला।"
     }
    ],
    "note_hi": "आज क्रिसमस की वजह से शेयर बाज़ार बंद है, इसलिए भाव 24 दिसंबर के हैं।"
@@ -1230,6 +1415,108 @@
   }
  ],
  "asked": [
+  {
+   "symbol": "SWIGGY",
+   "name": "Swiggy",
+   "asked_at": "2026-12-25T18:09",
+   "about": "Delivers food from restaurants, and groceries through Instamart.",
+   "now": "Its food delivery business is earning more, but Instamart is still losing a lot of money. The company as a whole makes a loss, though a smaller one than a year ago.",
+   "news": [
+    {
+     "filed": "2026-12-09T13:18",
+     "link": "https://nsearchives.nseindia.in/corporate/SWIGGY_09122026131829_Rumour_Verification_-_Stock_Exchange_Intimation_-_IM.pdf",
+     "text": "It confirmed that Instamart is cutting back in some smaller cities. News reports say it will leave about 10 cities. Swiggy says the effect on its sales and profit will be small."
+    },
+    {
+     "filed": "2026-10-22T15:54",
+     "link": "https://nsearchives.nseindia.in/corporate/SWIGGY_22102026155420_Covering_Letter_Press_Release_Signed.pdf",
+     "text": "It said food delivery earned a record ₹341 crore from July to September, before some costs. By the same measure, Instamart lost ₹895 crore."
+    }
+   ],
+   "results": "From July to September 2026, sales grew 36% to ₹7,571 crore. It made a loss of ₹922 crore, against a loss of ₹1,092 crore a year earlier.",
+   "results_link": "https://nsearchives.nseindia.in/corporate/SWIGGY_22102026154451_SE_intimation_Financials_Signed.pdf",
+   "catch": "Instamart's losses are more than twice what food delivery earns. Several other companies also deliver groceries quickly, so it may have to keep spending.",
+   "watch": "Whether Instamart's loss gets smaller in the October to December results.",
+   "hi": {
+    "about": "रेस्टोरेंट का खाना और Instamart के ज़रिए किराने का सामान घर पहुँचाती है।",
+    "now": "खाना पहुँचाने के काम से इसकी कमाई बढ़ रही है, पर Instamart में अभी भी बहुत घाटा है। पूरी कंपनी घाटे में है, हालाँकि घाटा एक साल पहले से कम है।",
+    "news": [
+     "इसने माना कि Instamart कुछ छोटे शहरों में काम घटा रहा है। खबरों के मुताबिक यह लगभग 10 शहरों से हटेगा। Swiggy का कहना है कि इसका बिक्री और मुनाफ़े पर असर कम होगा।",
+     "इसने बताया कि जुलाई से सितंबर में खाना पहुँचाने के काम से, कुछ खर्च घटाने से पहले, रिकॉर्ड ₹341 करोड़ की कमाई हुई। इसी हिसाब से Instamart को ₹895 करोड़ का घाटा हुआ।"
+    ],
+    "results": "जुलाई से सितंबर 2026 में बिक्री 36% बढ़कर ₹7,571 करोड़ हुई। घाटा ₹922 करोड़ रहा, जो एक साल पहले ₹1,092 करोड़ था।",
+    "catch": "Instamart का घाटा खाना पहुँचाने की कमाई के दोगुने से भी ज़्यादा है। कई दूसरी कंपनियाँ भी जल्दी किराना पहुँचाती हैं, इसलिए इसे खर्च करते रहना पड़ सकता है।",
+    "watch": "क्या अक्टूबर से दिसंबर के नतीजों में Instamart का घाटा घटता है।"
+   },
+   "checked_at": "2026-12-25T18:53",
+   "checks": {
+    "company_cr": 56843,
+    "traded_cr": 790.7,
+    "loans_cr": 0,
+    "own_cr": 16970,
+    "loans_at": "2026-09-30",
+    "lender": false,
+    "price_times": null,
+    "price_why": "loss",
+    "few": "ok",
+    "debt": "ok",
+    "cost": "warn"
+   }
+  },
+  {
+   "symbol": "HMAAGRO",
+   "name": "HMA Agro Industries",
+   "asked_at": "2026-12-25T18:08",
+   "about": "Sells frozen buffalo meat and other food products, mostly to other countries.",
+   "now": "Its sales are growing fast. It says it sells to about 49 countries. It is now also looking at two new businesses, chicken and electricity.",
+   "news": [
+    {
+     "filed": "2026-12-23T16:53",
+     "link": "https://nsearchives.nseindia.in/corporate/HMA_23122026165317_OutcomeofBoardMeeting.pdf",
+     "text": "It agreed to take loan facilities of up to ₹90 crore from HDFC Bank."
+    },
+    {
+     "filed": "2026-12-16T17:07",
+     "link": "https://nsearchives.nseindia.in/corporate/HMA_16122026170655_IntimationofSubsidiaryIncorporation.pdf",
+     "text": "It started a new company to make and supply electricity. This is a very small start, with only ₹10 lakh put in so far, and it is far from its main business."
+    },
+    {
+     "filed": "2026-11-25T09:49",
+     "link": "https://nsearchives.nseindia.in/corporate/HMA_25112026094928_Intimation_under_Reg-30_Poultry_India.pdf",
+     "text": "It took part in a poultry fair in Hyderabad to look for chances to enter the chicken business."
+    }
+   ],
+   "results": "From July to September 2026, sales grew 29% to ₹2,779 crore and profit grew 16% to ₹105 crore, compared with a year earlier.",
+   "results_link": "https://nsearchives.nseindia.in/corporate/HMA_03112026130454_OUTCOMEOFBMSeptemberQ22627.pdf",
+   "catch": "It keeps less than ₹4 as profit from every ₹100 of sales, so a small rise in costs can hurt. The company says shipping costs have gone up a lot, and trouble in the countries it sells to can also affect it.",
+   "watch": "Whether profit keeps growing in the October to December results, and how much money it puts into the new businesses.",
+   "hi": {
+    "about": "जमा हुआ भैंस का मांस और खाने का दूसरा सामान बेचती है, ज़्यादातर दूसरे देशों को।",
+    "now": "इसकी बिक्री तेज़ी से बढ़ रही है। कंपनी के मुताबिक यह लगभग 49 देशों में बेचती है। अब यह दो नए काम, चिकन और बिजली, में भी जाने की सोच रही है।",
+    "news": [
+     "इसने HDFC Bank से ₹90 करोड़ तक का कर्ज़ लेने का फैसला किया।",
+     "इसने बिजली बनाने और बेचने के लिए एक नई कंपनी शुरू की। यह बहुत छोटी शुरुआत है, जिसमें अभी सिर्फ ₹10 लाख लगे हैं, और यह इसके मुख्य काम से बहुत अलग है।",
+     "चिकन के काम में मौके ढूँढने के लिए इसने हैदराबाद के एक पोल्ट्री मेले में हिस्सा लिया।"
+    ],
+    "results": "जुलाई से सितंबर 2026 में बिक्री एक साल पहले से 29% बढ़कर ₹2,779 करोड़ और मुनाफ़ा 16% बढ़कर ₹105 करोड़ हुआ।",
+    "catch": "हर ₹100 की बिक्री पर इसे ₹4 से भी कम मुनाफ़ा बचता है, इसलिए खर्च थोड़ा बढ़ने से भी नुकसान हो सकता है। कंपनी के मुताबिक माल भेजने का खर्च बहुत बढ़ा है, और जिन देशों में यह बेचती है वहाँ की परेशानी का असर भी इस पर पड़ सकता है।",
+    "watch": "क्या अक्टूबर से दिसंबर के नतीजों में मुनाफ़ा बढ़ता रहता है, और नए कामों में यह कितना पैसा लगाती है।"
+   },
+   "checked_at": "2026-12-25T18:53",
+   "checks": {
+    "company_cr": 1920,
+    "traded_cr": 18.12,
+    "loans_cr": 1083,
+    "own_cr": 1119,
+    "loans_at": "2026-09-30",
+    "lender": false,
+    "price_times": 8.4,
+    "price_why": null,
+    "few": "ok",
+    "debt": "ok",
+    "cost": "ok"
+   }
+  },
   {
    "symbol": "HCC",
    "name": "Hindustan Construction Company (HCC)",
