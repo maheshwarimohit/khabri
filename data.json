@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-25T08:50",
+ "checked": "2026-12-25T11:50",
  "prices": {
   "AEROFLEX": {
    "price": 531.1,
@@ -74,6 +74,21 @@
   "PWL": {
    "price": 143.14,
    "prev": 147.57,
+   "at": "2026-12-24T16:00"
+  },
+  "HCC": {
+   "price": 14.48,
+   "prev": 13.97,
+   "at": "2026-12-24T16:00"
+  },
+  "MOSCHIP": {
+   "price": 156.86,
+   "prev": 159.23,
+   "at": "2026-12-24T16:00"
+  },
+  "PINELABS": {
+   "price": 157.84,
+   "prev": 163.43,
    "at": "2026-12-24T16:00"
   }
  },
@@ -212,9 +227,101 @@
    "tight": false,
    "suspended": false,
    "watch": []
+  },
+  "HCC": {
+   "at": "2026-12-24",
+   "series": "EQ",
+   "limit": "20",
+   "tight": false,
+   "suspended": false,
+   "watch": []
+  },
+  "MOSCHIP": {
+   "at": "2026-12-24",
+   "series": "EQ",
+   "limit": "20",
+   "tight": false,
+   "suspended": false,
+   "watch": []
+  },
+  "PINELABS": {
+   "at": "2026-12-24",
+   "series": "EQ",
+   "limit": "20",
+   "tight": false,
+   "suspended": false,
+   "watch": []
   }
  },
  "lists": [
+  {
+   "date": "2026-12-25",
+   "note": "The stock market is closed today for Christmas, so prices are from 24 December.",
+   "stocks": [
+    {
+     "symbol": "HCC",
+     "name": "Hindustan Construction Company (HCC)",
+     "news": "New contract for work on the railway line to Sikkim",
+     "filed": "2026-12-25T10:26",
+     "link": "https://nsearchives.nseindia.in/corporate/HCC_25122026102648_Exchange.pdf",
+     "prev_close": 14.48,
+     "listed_price": 14.48,
+     "listed_at": "2026-12-25T11:50",
+     "about": "Builds dams, tunnels, bridges, roads and power plants.",
+     "happened": "Government-owned IRCON gave it a contract to make the hill slopes safe and do related building work at Melli in West Bengal, on the new railway line to Sikkim.",
+     "how_big": "The contract is worth ₹234 crore. That is about 6% of what the whole company is worth on the stock market. The work is to be finished in 12 months.",
+     "catch": "This is hard work on Himalayan slopes, where delays and extra costs are possible. The company has not said how much profit it expects.",
+     "watch": "Whether the work stays on track to finish in 12 months, and any more large orders.",
+     "amount": "₹234 crore contract",
+     "amount_note": "About 6% of what the company is worth, to finish in 12 months",
+     "strength": {
+      "amount_cr": 234.07,
+      "firm": "done",
+      "money": "2026-12",
+      "label": "medium",
+      "points": [
+       1,
+       2,
+       2
+      ],
+      "missing": []
+     },
+     "strength_why": "The contract is confirmed and the work must finish in a year, but the amount is only a fair size for this company.",
+     "hi": {
+      "news": "सिक्किम जाने वाली रेल लाइन पर काम का नया ठेका",
+      "amount": "₹234 करोड़ का ठेका",
+      "amount_note": "कंपनी की कुल कीमत का लगभग 6%, 12 महीने में पूरा करना है",
+      "about": "बाँध, सुरंगें, पुल, सड़कें और बिजली घर बनाती है।",
+      "happened": "सरकारी कंपनी IRCON ने इसे पश्चिम बंगाल के मेल्ली में पहाड़ की ढलानों को मज़बूत करने और उससे जुड़े निर्माण का ठेका दिया है। यह काम सिक्किम जाने वाली नई रेल लाइन पर है।",
+      "how_big": "ठेका ₹234 करोड़ का है। यह शेयर बाज़ार में पूरी कंपनी की कीमत का लगभग 6% है। काम 12 महीने में पूरा करना है।",
+      "catch": "हिमालय की ढलानों पर यह काम मुश्किल है, इसलिए देरी हो सकती है और खर्च बढ़ सकता है। कंपनी ने नहीं बताया कि इससे कितना मुनाफ़ा होगा।",
+      "watch": "क्या काम 12 महीने में पूरा होने की राह पर है, और क्या और बड़े ऑर्डर मिलते हैं।",
+      "strength_why": "ठेका पक्का है और काम एक साल में पूरा करना है, पर कंपनी के हिसाब से रकम बस ठीक-ठाक है।"
+     },
+     "checks": {
+      "company_cr": 3793,
+      "traded_cr": 24.88,
+      "loans_cr": 957,
+      "own_cr": 2168,
+      "loans_at": "2026-09-30",
+      "lender": false,
+      "price_times": 27.0,
+      "price_why": null,
+      "few": "ok",
+      "debt": "ok",
+      "cost": "ok"
+     }
+    }
+   ],
+   "left_out": [
+    {
+     "name": "KNR Constructions",
+     "why": "Its ₹665 crore highway in Andhra Pradesh was certified as complete, but this is an old project, not a new order.",
+     "why_hi": "आंध्र प्रदेश में इसका ₹665 करोड़ का हाईवे पूरा होने का प्रमाणपत्र मिला, पर यह पुराना प्रोजेक्ट है, नया ऑर्डर नहीं।"
+    }
+   ],
+   "note_hi": "आज क्रिसमस की वजह से शेयर बाज़ार बंद है, इसलिए भाव 24 दिसंबर के हैं।"
+  },
   {
    "date": "2026-12-24",
    "note": "These were added after the news was out, so most prices had already moved.",
@@ -1006,6 +1113,102 @@
   }
  ],
  "asked": [
+  {
+   "symbol": "PINELABS",
+   "name": "Pine Labs",
+   "asked_at": "2026-12-25T11:02",
+   "checked_at": "2026-12-25T11:52",
+   "about": "Supplies the card and UPI payment machines used in shops, and runs online payments and gift cards.",
+   "now": "Its sales and profit are growing. It is also dealing with a tax demand from the Income Tax department, which it says it will fight.",
+   "news": [
+    {
+     "filed": "2026-12-04T00:30",
+     "link": "https://nsearchives.nseindia.in/corporate/PINELABS_04122026002918_SEBI_Disclosure_-_TPO_Order.pdf",
+     "text": "The Income Tax department asked it to pay about ₹73 crore, including interest. The company expects to win its appeal and does not expect a big effect."
+    },
+    {
+     "filed": "2026-09-29T11:17",
+     "link": "https://nsearchives.nseindia.in/corporate/PINELABS_29092026111658_PR_PLL_Woolworths.pdf",
+     "text": "It extended its five-year-old deal to run the gift card system of Woolworths Group. No amount or end date was given."
+    }
+   ],
+   "results": "From July to September 2026, sales grew 24% to ₹806 crore and profit rose to ₹39 crore, from ₹6 crore a year earlier.",
+   "results_link": "https://nsearchives.nseindia.in/corporate/PINELABS_29102026132211_Final_signed.pdf",
+   "catch": "The tax demand is almost twice its profit for July to September. If it loses the case, it would have to pay.",
+   "watch": "What happens in the tax appeal, and whether profit keeps growing in the October to December results.",
+   "hi": {
+    "about": "दुकानों में कार्ड और UPI से पैसे लेने वाली मशीनें देती है, और ऑनलाइन पेमेंट और गिफ़्ट कार्ड का काम भी करती है।",
+    "now": "इसकी बिक्री और मुनाफ़ा बढ़ रहे हैं। साथ ही आयकर विभाग ने इससे टैक्स माँगा है, जिसके खिलाफ़ कंपनी अपील करेगी।",
+    "news": [
+     "आयकर विभाग ने इससे ब्याज समेत लगभग ₹73 करोड़ माँगे हैं। कंपनी को अपील जीतने की उम्मीद है, और वह इसका बड़ा असर नहीं मानती।",
+     "इसने Woolworths Group के गिफ़्ट कार्ड का सिस्टम चलाने का अपना पाँच साल पुराना सौदा आगे बढ़ाया। रकम या आखिरी तारीख नहीं बताई गई।"
+    ],
+    "results": "जुलाई से सितंबर 2026 में बिक्री 24% बढ़कर ₹806 करोड़ हुई और मुनाफ़ा बढ़कर ₹39 करोड़ हो गया। एक साल पहले मुनाफ़ा ₹6 करोड़ था।",
+    "catch": "माँगा गया टैक्स जुलाई से सितंबर के मुनाफ़े का लगभग दोगुना है। केस हारने पर कंपनी को यह पैसा देना होगा।",
+    "watch": "टैक्स की अपील में क्या होता है, और क्या अक्टूबर से दिसंबर के नतीजों में मुनाफ़ा बढ़ता रहता है।"
+   },
+   "checks": {
+    "company_cr": 18240,
+    "traded_cr": 78.23,
+    "loans_cr": 183,
+    "own_cr": 6019,
+    "loans_at": "2026-09-30",
+    "lender": false,
+    "price_times": 114.1,
+    "price_why": null,
+    "few": "ok",
+    "debt": "ok",
+    "cost": "warn"
+   }
+  },
+  {
+   "symbol": "MOSCHIP",
+   "name": "MosChip Technologies",
+   "asked_at": "2026-12-25T10:52",
+   "checked_at": "2026-12-25T11:52",
+   "about": "Designs computer chips and electronic products for other companies.",
+   "now": "It is going through a difficult time. One large chip project cost more than planned and pushed it into a loss. It is also buying a software company, Vayavya Labs.",
+   "news": [
+    {
+     "filed": "2026-11-25T17:47",
+     "link": "https://nsearchives.nseindia.in/corporate/MOSCHIP_25112026174706_Votingresults.pdf",
+     "text": "Its shareholders approved giving new shares to the owners of Vayavya Labs, as part of the payment for that company."
+    },
+    {
+     "filed": "2026-10-28T23:14",
+     "link": "https://nsearchives.nseindia.in/corporate/MOSCHIP_28102026231445_Outcome_of_BM_-_28-10-2026.pdf",
+     "text": "It agreed to buy 73% of Vayavya Labs for ₹267 crore, partly in cash and partly in its own shares. That is about 9% of what MosChip is worth. We found no announcement yet that the purchase is complete."
+    }
+   ],
+   "results": "From July to September 2026, it lost ₹30 crore, after a profit of ₹12 crore a year earlier. From April to September, sales fell 17% to ₹235 crore.",
+   "results_link": "https://nsearchives.nseindia.in/corporate/MOSCHIP_28102026233901_Market_Release_to_stock_exchanges.pdf",
+   "catch": "It is asking the customer to pay for some of the extra costs of the large project, but nothing is agreed yet. More costs could mean more losses.",
+   "watch": "Whether the customer pays part of the extra costs, and whether the October to December results show a profit again.",
+   "hi": {
+    "about": "दूसरी कंपनियों के लिए कंप्यूटर चिप और इलेक्ट्रॉनिक सामान डिज़ाइन करती है।",
+    "now": "कंपनी मुश्किल दौर में है। चिप के एक बड़े प्रोजेक्ट पर सोच से ज़्यादा खर्च हुआ, जिससे इसे घाटा हुआ। यह Vayavya Labs नाम की एक सॉफ़्टवेयर कंपनी भी खरीद रही है।",
+    "news": [
+     "इसके शेयरधारकों ने Vayavya Labs के मालिकों को नए शेयर देने की मंज़ूरी दी। यह उस कंपनी की कीमत चुकाने का एक हिस्सा है।",
+     "इसने ₹267 करोड़ में Vayavya Labs का 73% हिस्सा खरीदने का समझौता किया, कुछ पैसा नकद और कुछ अपने शेयरों में। यह MosChip की कुल कीमत का लगभग 9% है। खरीद पूरी होने की घोषणा हमें अभी नहीं मिली।"
+    ],
+    "results": "जुलाई से सितंबर 2026 में ₹30 करोड़ का घाटा हुआ, जबकि एक साल पहले ₹12 करोड़ का मुनाफ़ा था। अप्रैल से सितंबर में बिक्री 17% घटकर ₹235 करोड़ रह गई।",
+    "catch": "बड़े प्रोजेक्ट के बढ़े हुए खर्च का कुछ हिस्सा यह ग्राहक से माँग रही है, पर अभी कुछ तय नहीं हुआ है। खर्च और बढ़ा तो घाटा भी बढ़ सकता है।",
+    "watch": "क्या ग्राहक बढ़े हुए खर्च का कुछ हिस्सा देता है, और क्या अक्टूबर से दिसंबर के नतीजों में फिर मुनाफ़ा होता है।"
+   },
+   "checks": {
+    "company_cr": 3071,
+    "traded_cr": 8.91,
+    "loans_cr": 46,
+    "own_cr": 404,
+    "loans_at": "2026-09-30",
+    "lender": false,
+    "price_times": null,
+    "price_why": "loss",
+    "few": "ok",
+    "debt": "ok",
+    "cost": "warn"
+   }
+  },
   {
    "symbol": "PWL",
    "name": "PhysicsWallah",
