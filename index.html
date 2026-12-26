@@ -17,7 +17,7 @@ header{border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;gap:16px;
 nav{display:flex;gap:8px}
 nav button,nav select,#again{height:44px;font:500 16px Inter,"Noto Sans Devanagari",sans-serif;color:var(--ink);background:#fff;border:1px solid #8b92a6;border-radius:4px;padding:0 12px;cursor:pointer}
 nav button{width:44px;padding:0;font-size:20px}#again{display:inline-flex;align-items:center;padding:0 14px;text-decoration:none}nav button:disabled{opacity:.4;cursor:default}
-#top{padding-bottom:8px}#top p{margin-top:8px;color:var(--soft)}
+#top{padding-bottom:8px}#top p{margin-top:8px;color:var(--soft)}#when:empty{display:none}#top:has(#when:empty)+#mylist+#look+#stocks{padding-top:0}#top:has(#when:empty){padding-bottom:0}
 .num{font-variant-numeric:tabular-nums;font-weight:600}
 .up{color:var(--up)}.down{color:var(--down)}.flat{color:var(--soft)}
 small{font-size:14px;font-weight:400;color:var(--soft)}
@@ -59,6 +59,7 @@ ul{margin:6px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:r
 footer{color:var(--soft);font-size:15px}footer p+p{margin-top:8px}
 #tabs{padding-top:16px;padding-bottom:0}#tabs div{display:grid;grid-template-columns:1fr 1fr;gap:4px;max-width:560px;padding:4px;border-radius:10px;background:#e8edfd}#tabs button{min-height:48px;padding:4px 8px;border:0;border-radius:7px;background:none;color:var(--ink);font:500 16px/1.3 Inter,"Noto Sans Devanagari",sans-serif;cursor:pointer}#tabs button[aria-pressed=true]{background:var(--blue);color:#fff;font-weight:600}
 article.fund{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.fund .again{margin-top:10px;font-weight:600;color:var(--care)}#funds .who{display:block;margin:4px 0 0}.who li{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--line)}.who li:last-child{border:0}.who b{flex:none;font-weight:600;font-variant-numeric:tabular-nums}
+#market{padding-top:16px;padding-bottom:0}#market>div{max-width:760px}.tomorrow{padding:16px;border-radius:12px;background:#f2f4f8}.tomorrow.open{background:#e4f4ea}.tomorrow.shut{background:#fdeee2}.tomorrow h2{font-size:24px;line-height:1.2}.tomorrow.open h2{color:var(--up)}.tomorrow.shut h2{color:var(--care)}.tomorrow p{margin-top:6px}.tip{margin-top:12px;padding:14px 16px 6px;border-radius:12px;background:#e8edfd}.tip b{font-weight:600}.tip p{margin-top:4px}.tip button{min-height:44px;padding:0;border:0;background:none;color:var(--blue);font:600 16px Inter,"Noto Sans Devanagari",sans-serif;cursor:pointer}#market+#quiet+#top{padding-top:24px}
 #quiet{padding-top:16px;padding-bottom:0}#quiet div{max-width:760px;padding:14px 16px;border-radius:10px;background:#e8edfd}#quiet div+div{margin-top:10px}#quiet b{font-size:18px;font-weight:600}#quiet p{margin-top:6px}#quiet+#top{padding-top:22px}#funds h2+p{margin-top:4px;color:var(--soft)}#funds h2.then{margin:36px 0 10px}
 #funds details{border-top:1px solid var(--line)}#funds summary{min-height:64px;padding:10px 0;font:inherit;line-height:1.4;gap:14px}#funds summary b{display:block;color:var(--ink);font-weight:600;font-size:17px}#funds summary span{color:var(--soft)}#funds summary::before{flex:none;font-size:24px}#funds details article{margin:4px 0 18px}#older{width:100%;max-width:560px;min-height:52px;margin-top:18px;border:1px solid #8b92a6;border-radius:8px;background:#fff;color:var(--blue);font:600 17px Inter,"Noto Sans Devanagari",sans-serif;cursor:pointer}
 [hidden]{display:none!important}
@@ -72,8 +73,9 @@ article,article.fund,article dl{grid-template-columns:minmax(0,1fr)}article{padd
 <div class="band" id="tabs" hidden><div role="group" aria-label="Khabri"><button type="button" id="tab-news" aria-pressed="true" data-t="tabnews">Company news</button><button type="button" id="tab-funds" aria-pressed="false" data-t="tabfunds">Mutual fund deals</button></div></div>
 <main>
 <div class="band" id="stale" role="status" hidden><p data-t="newer">A newer update should be ready.</p><a id="latest" href="https://claude.ai/artifact/QAYcabFzdGCPN5hBJAqJf7" target="_blank" rel="noopener" data-t="latest">Show the latest</a></div>
+<section class="band" id="market" hidden><div id="tomorrow"></div><div class="tip"><b data-t="tiphead">Did you know?</b><p id="tip" aria-live="polite"></p><button type="button" id="nexttip" data-t="tipnext">Show another</button></div></section>
 <section class="band" id="quiet" hidden></section>
-<section class="band" id="top"><button id="back" hidden>Back to the list</button><h2 id="find">Loading the list…</h2><p id="when"></p><p id="meaning" data-t="meaning">"News strength" describes the news itself. It does not say whether the price will rise.</p></section>
+<section class="band" id="top"><button id="back" hidden>Back to the list</button><h2 id="find">Loading the list…</h2><p id="when"></p></section>
 <section class="band" id="mylist" hidden></section>
 <section class="band" id="look" hidden><form><input id="q" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"></form><div id="hits"></div><div id="share" aria-live="polite"></div></section>
 <section class="band" id="stocks" aria-label="Stocks"></section>
@@ -86,7 +88,7 @@ article,article.fund,article dl{grid-template-columns:minmax(0,1fr)}article{padd
 <section class="band zone" id="outs"><details><summary data-t="left">News we looked at but did not add</summary><ul></ul></details></section>
 </main>
 <div id="toast" role="status"></div>
-<footer class="band zone"><p id="fundfoot" data-t="ffoot" hidden></p><p data-t="foot1">This is a list of stocks to watch, not advice to buy. When we tested news like this on past prices, buying as soon as the market opened did not make money on average.</p>
+<footer class="band zone"><p id="fundfoot" data-t="ffoot" hidden></p><p id="meaning"></p><p data-t="foot1">This is a list of stocks to watch, not advice to buy. When we tested news like this on past prices, buying as soon as the market opened did not make money on average.</p>
 <p data-t="foot2">We look for news every day at about 8:50 AM, 12 noon, 4 PM, 7 PM, 9 PM and midnight, India time. Prices on this page change only at those times. If the page has been open for a while, press Refresh. For the price right now, use "See the live price".</p></footer>
 <script>
 {
@@ -95,7 +97,31 @@ const e=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const url=u=>/^https:\/\//.test(u)?e(u):'#';
 const rs=n=>'₹'+Number(n).toLocaleString('en-IN',{minimumFractionDigits:2,maximumFractionDigits:2});
 const T={
-en:{tabnews:'Company news',tabfunds:'Mutual fund deals',fhead:'Shares that mutual funds bought',fintro:'These are only the big deals in which NSE names the buyer. A mutual fund buying a share does not mean its price will rise.',
+en:{tiphead:'Did you know?',tipnext:'Show another',
+ mopens:'It opens at 9:15 in the morning.',mopen:'Stock market is open tomorrow',mshut:'Stock market is closed tomorrow',mshort:'Stock market is open for a short time tomorrow',munsure:'Tomorrow is not confirmed yet',
+ mweekend:'It is the weekend.',mwhy:n=>`It is closed for ${n}.`,mhours:(a,b,n)=>`There is a special session for ${n}, from ${a} to ${b}.`,mnext:d=>`It opens again on ${d}.`,mstale:'This page is more than a day old. Press Refresh to see if the stock market is open.',mask:'We could not yet confirm with NSE if the stock market is open. We check again at every update.',
+ tips:[
+  'A share is a small part of a company. If you own one, you own a little of that company.',
+  'On a normal day, the stock market opens at 9:15 in the morning. It is closed on Saturdays, Sundays and some holidays.',
+  'Nifty 50 follows the shares of 50 large companies on NSE. When people say "the market went up", they often mean Nifty or Sensex.',
+  'Sensex follows 30 large companies on BSE. Its name comes from two words: "sensitive" and "index".',
+  'BSE in Mumbai began in 1875. It is Asia\'s oldest stock exchange.',
+  'In the 1850s, a few brokers in Mumbai traded shares under a banyan tree. That group later became BSE.',
+  'A ₹50 share is not always cheaper than a ₹5,000 share. It depends on how many shares the company has and how much it earns.',
+  'If a share falls by 50%, it must rise by 100% to come back to the same price. For example, ₹100 falls to ₹50, and ₹50 must double.',
+  'A big order is not the same as profit. The company must first pay for material, workers and other costs.',
+  'A price can fall even after good news. Sometimes people expected the news, and it was already in the price.',
+  'Some companies share part of their profit with shareholders. This is called a dividend. A company does not have to pay one.',
+  'When a company sells its shares to the public for the first time, it is called an IPO.',
+  'A "bull market" means prices are rising. A "bear market" means prices are falling.',
+  'Every share has a short code. HCC, for example, is Hindustan Construction Company. The code helps you find the right share.',
+  'Shares were once paper certificates. Since 1996 they can be kept electronically, in a demat account.',
+  'On Diwali, the stock market opens for a short special session. It is called Muhurat trading.',
+  'If Nifty or Sensex moves by 10% in one day, trading in all shares can be stopped for a while, so people can calm down.',
+  'If a company splits one share into two, you have twice as many shares, but each is worth about half. The total stays about the same.',
+  'Never share your account password or OTP with anyone, even if they say they are from your broker or bank.',
+  'Nobody can promise a sure profit from shares. If someone does, be careful: it may be a fraud.'],
+tabnews:'Company news',tabfunds:'Mutual fund deals',fhead:'Shares that mutual funds bought',fintro:'These are only the big deals in which NSE names the buyer. A mutual fund buying a share does not mean its price will rise.',
  qhead:(d,n)=>`${d}: No new mutual fund purchases${n?' so far':''}`,qwhy:p=>`NSE's list for this day has big deals, but ${!p?'all':p<=.1?'almost all':'many'} are by other investors, not mutual funds.`,qsofar:'NSE may add more deals this evening.',
  qboth:(f,s,same)=>`${f} Mutual Fund bought ${s} shares but ${same?'sold about as many the same day':'also sold some the same day'}, so we have not counted it.`,qsold:(f,s)=>`${f} Mutual Fund sold ${s} shares that day and did not buy any.`,fchecked:x=>`We last checked on ${x}.`,crores:n=>`₹${n} crore`,fday:(a,n)=>`${a} in ${n} ${n==1?'share':'shares'}`,fbought:a=>a+' bought',
  fline:(n,p,x)=>`By ${n} mutual ${n==1?'fund':'funds'}, at ${p} a share.`+(x==null?'':` That is ${x<1?'less than 1%':'about '+Math.round(x)+'%'} of the company.`),fagain:(d,a)=>`Mutual funds also bought it on ${d}, for ${a}.`,fwho:'Who bought',fearlier:'Earlier days',folder:'Show older deals',
@@ -159,7 +185,31 @@ en:{tabnews:'Company news',tabfunds:'Mutual fund deals',fhead:'Shares that mutua
  nowhead:'What is going on now',recent:'Recent announcements',norecent:'No big news from the company in the last three months.',money:'Sales and profit',readres:'Read the results',studied:t=>`We last studied this share on ${t}`,
  star:n=>`Star this news: ${n}`,starred:'Starred. To see it later, open ☰ and touch Starred news.',unstarred:'Star removed.',nostar:'Could not save the star. Please try again.',stars:n=>'Starred news: '+n,nostars:'No starred news yet',starhow:'Touch the star beside any news to keep it here.',starkept:'The newest star comes first. Stars are saved only on this phone.',back:'‹ Back to the list',
  copy:n=>`Copy the share's symbol ${n}`,copied:n=>`Copied: ${n}`,nocopy:'Could not copy. Please type the symbol in your share app.',prev:'Earlier list',nxt:'Later list',pick:'List date'},
-hi:{tabnews:'कंपनियों की खबरें',tabfunds:'म्यूचुअल फंड के सौदे',fhead:'म्यूचुअल फंड ने ये शेयर खरीदे',fintro:'यहाँ सिर्फ वे बड़े सौदे हैं, जिनमें NSE खरीदने वाले का नाम बताता है। म्यूचुअल फंड के खरीदने का मतलब यह नहीं कि भाव बढ़ेगा।',
+hi:{tiphead:'क्या आप जानते हैं?',tipnext:'एक और देखें',
+ mopens:'सुबह 9:15 बजे खुलेगा।',mopen:'कल शेयर बाज़ार खुला है',mshut:'कल शेयर बाज़ार बंद है',mshort:'कल शेयर बाज़ार थोड़ी देर के लिए खुलेगा',munsure:'कल के बारे में अभी पक्का नहीं है',
+ mweekend:'शनिवार-रविवार की छुट्टी है।',mwhy:n=>`${n} की छुट्टी है।`,mhours:(a,b,n)=>`${n} पर खास कारोबार ${a} से ${b} तक होगा।`,mnext:d=>`बाज़ार फिर ${d} को खुलेगा।`,mstale:'यह पेज एक दिन से ज़्यादा पुराना है। बाज़ार खुला है या नहीं, यह देखने के लिए "ताज़ा करें" दबाएँ।',mask:'NSE से अभी पक्का नहीं हो पाया कि बाज़ार खुला है या नहीं। हम हर अपडेट पर फिर देखते हैं।',
+ tips:[
+  'शेयर कंपनी का एक छोटा हिस्सा होता है। जिसके पास शेयर है, वह उस कंपनी के थोड़े से हिस्से का मालिक है।',
+  'आम दिनों में शेयर बाज़ार सुबह 9:15 बजे खुलता है। शनिवार, रविवार और कुछ त्योहारों पर बंद रहता है।',
+  'निफ्टी 50, NSE की 50 बड़ी कंपनियों के शेयरों का हाल बताता है। लोग जब कहते हैं "बाज़ार चढ़ा", तो अक्सर उनका मतलब निफ्टी या सेंसेक्स से होता है।',
+  'सेंसेक्स BSE की 30 बड़ी कंपनियों का हाल बताता है। इसका नाम अंग्रेज़ी के दो शब्दों से बना है: "sensitive" और "index"।',
+  'मुंबई का BSE 1875 में शुरू हुआ था। यह एशिया का सबसे पुराना शेयर बाज़ार है।',
+  '1850 के दशक में मुंबई में कुछ दलाल एक बरगद के पेड़ के नीचे शेयरों का सौदा करते थे। वही समूह आगे चलकर BSE बना।',
+  '₹50 का शेयर हमेशा ₹5,000 के शेयर से सस्ता नहीं होता। यह इस पर निर्भर है कि कंपनी के कितने शेयर हैं और वह कितना कमाती है।',
+  'शेयर 50% गिर जाए, तो पुराने भाव पर लौटने के लिए उसे 100% चढ़ना पड़ता है। जैसे ₹100 गिरकर ₹50 हुआ, तो ₹50 को दोगुना होना पड़ेगा।',
+  'बड़ा ऑर्डर मिलना और मुनाफ़ा होना एक बात नहीं है। कंपनी को पहले सामान, मज़दूरी और दूसरे खर्च चुकाने होते हैं।',
+  'अच्छी खबर के बाद भी भाव गिर सकता है। कई बार लोगों को खबर का अंदाज़ा पहले से होता है और भाव पहले ही चढ़ चुका होता है।',
+  'कुछ कंपनियाँ अपने मुनाफ़े का एक हिस्सा शेयर रखने वालों को देती हैं। इसे डिविडेंड कहते हैं। इसे देना कंपनी के लिए ज़रूरी नहीं है।',
+  'जब कोई कंपनी पहली बार आम लोगों को अपने शेयर बेचती है, तो उसे IPO कहते हैं।',
+  '"बुल मार्केट" यानी भाव चढ़ रहे हैं। "बेयर मार्केट" यानी भाव गिर रहे हैं। बुल का मतलब सांड और बेयर का मतलब भालू है।',
+  'हर शेयर का एक छोटा कोड होता है। जैसे HCC यानी Hindustan Construction Company। कोड से सही शेयर ढूँढना आसान होता है।',
+  'पहले शेयर कागज़ के होते थे। 1996 से इन्हें डीमैट खाते में इलेक्ट्रॉनिक रूप में रखा जाने लगा।',
+  'दिवाली पर शेयर बाज़ार थोड़ी देर के लिए खास तौर पर खुलता है। इसे मुहूर्त ट्रेडिंग कहते हैं।',
+  'अगर निफ्टी या सेंसेक्स एक दिन में 10% ऊपर या नीचे चला जाए, तो सभी शेयरों का कारोबार कुछ देर रोका जा सकता है, ताकि लोग शांत हो सकें।',
+  'कंपनी एक शेयर को दो में बाँट दे, तो शेयर दोगुने हो जाते हैं, पर हर एक की कीमत लगभग आधी रह जाती है। कुल कीमत लगभग उतनी ही रहती है।',
+  'अपने खाते का पासवर्ड या OTP किसी को न बताएँ, चाहे वह खुद को ब्रोकर या बैंक का आदमी बताए।',
+  'शेयरों में पक्के मुनाफ़े का वादा कोई नहीं कर सकता। कोई ऐसा वादा करे, तो सावधान रहें: यह धोखा हो सकता है।'],
+tabnews:'कंपनियों की खबरें',tabfunds:'म्यूचुअल फंड के सौदे',fhead:'म्यूचुअल फंड ने ये शेयर खरीदे',fintro:'यहाँ सिर्फ वे बड़े सौदे हैं, जिनमें NSE खरीदने वाले का नाम बताता है। म्यूचुअल फंड के खरीदने का मतलब यह नहीं कि भाव बढ़ेगा।',
  qhead:(d,n)=>`${d}: ${n?'अभी तक ':''}म्यूचुअल फंड की कोई नई खरीद नहीं`,qwhy:p=>`NSE की सूची में इस दिन के बड़े सौदे हैं, लेकिन ${!p?'सभी':p<=.1?'लगभग सभी':'बहुत से'} दूसरे निवेशकों के हैं, म्यूचुअल फंड के नहीं।`,qsofar:'NSE आज शाम और सौदे जोड़ सकता है।',
  qboth:(f,s,same)=>`${f} म्यूचुअल फंड ने ${s} के शेयर खरीदे, पर उसी दिन ${same?'लगभग उतने ही':'कुछ'} बेच भी दिए, इसलिए इसे नहीं गिना।`,qsold:(f,s)=>`${f} म्यूचुअल फंड ने उस दिन ${s} के शेयर सिर्फ बेचे, खरीदे नहीं।`,fchecked:x=>`हमने पिछली बार ${x} देखा।`,crores:n=>`₹${n} करोड़`,fday:(a,n)=>`${n} ${n==1?'कंपनी':'कंपनियों'} के ${a} के शेयर`,fbought:a=>a+' के शेयर खरीदे',
  fline:(n,p,x)=>`${n} म्यूचुअल फंड ने खरीदे, एक शेयर ${p} में।`+(x==null?'':` यह कंपनी के ${x<1?'1% से भी कम':'लगभग '+Math.round(x)+'%'} शेयर हैं।`),fagain:(d,a)=>`म्यूचुअल फंड ने ${d} को भी इसके ${a} के शेयर खरीदे थे।`,fwho:'किसने खरीदे',fearlier:'पिछले दिन',folder:'और पुराने सौदे दिखाएँ',
@@ -481,6 +531,23 @@ function askedCard(a){
 <dl><div><dt>${t.money}</dt><dd class="bits"><div>${e(tr(a,'results'))}${a.results_link?`<br><a href="${url(a.results_link)}" target="_blank" rel="noopener">${t.readres}</a>`:''}</div></dd></div><div><dt>${t.care}</dt><dd>${e(tr(a,'catch'))}</dd></div><div><dt>${t.next}</dt><dd>${e(tr(a,'watch'))}</dd></div></dl>
 <p class="meta"><span>${t.studied(when(a.checked_at))}</span></p></article>`;
 }
+// Tomorrow, from market.py's checked days. The day is taken from the clock, so a page left open never names the wrong
+// one. If the check is over a day old, or that day is not settled, the page says so instead of guessing.
+let tipped=0;
+function drawMarket(){
+ const m=D.market,day=n=>india(-n).slice(0,10),name=d=>new Date(d+'T00:00Z').toLocaleDateString(lang=='hi'?'hi-IN':'en-GB',{weekday:'long',timeZone:'UTC'})+(lang=='hi'?', ':' ')+dt(d);
+ const old=m?(Date.parse(india(0).slice(0,16)+'Z')-Date.parse(m.checked+'Z'))/6e4:0,stale=!!m&&(old>1440||old<-10),v=!stale&&m?.days[day(1)];
+ let next='';
+ if(v&&!v.open)for(let n=2;n<=15;n++){const x=m.days[day(n)];if(!x)break;if(x.open){next=t.mnext(name(day(n)));break}}
+ const clock=x=>tm('2000-01-01T'+x),who=v&&(lang=='hi'?v.hi:v.en),off=[0,6].includes(new Date(day(1)+'T00:00Z').getUTCDay());
+ const [kind,head,say]=!v?['',t.munsure,stale?t.mstale:t.mask]:v.from?['open',t.mshort,t.mhours(clock(v.from),clock(v.to),who)]:v.open?['open',t.mopen,t.mopens]:['shut',t.mshut,[who?t.mwhy(who):off?t.mweekend:'',next].filter(Boolean).join(' ')];
+ const html=`<div class="tomorrow ${kind}"><h2>${e(head)}</h2><p><b>${e(name(day(1)))}${lang=='hi'?'।':'.'}</b> ${e(say)}</p></div>`;
+ if($('tomorrow').innerHTML!=html)$('tomorrow').innerHTML=html;
+ $('tip').textContent=t.tips[(Math.floor(Date.parse(day(0))/864e5)+tipped)%t.tips.length];
+}
+$('nexttip').onclick=()=>{tipped++;drawMarket()};
+const tick=()=>{if(D&&!$('market').hidden)drawMarket()};
+setInterval(tick,3e4);document.addEventListener('visibilitychange',tick);
 // The second tab: shares that mutual funds bought in big deals. funds.py makes the list and explains its rules.
 let buying=false,older=false; // the tab is open; deals over 30 days old are showing
 const crs=n=>t.crores(Math.round(n).toLocaleString('en-IN'));
@@ -509,6 +576,7 @@ function show(){
  for(const x of document.querySelectorAll('[data-t^=foot]'))x.hidden=F;
  $('again').href=$('latest').href=PAGE+'#'+lang+(F?'-funds':'');
  for(const i of['past','how','outs','meaning'])$(i).hidden=!!starred||F;
+ $('market').hidden=F||!!starred||looking||minding||at>0;if(!$('market').hidden)drawMarket();
  if(F){for(const i of['stocks','asked','look','mylist','back'])$(i).hidden=true;drawFunds();return}
  if(looking||minding)for(const i of['past','how','outs','meaning','stocks','asked'])$(i).hidden=true;
  $('back').hidden=!starred&&!looking&&!minding;$('back').textContent=back?t.backmine:t.back;$('look').hidden=!looking;$('mylist').hidden=!minding;
@@ -525,7 +593,7 @@ function show(){
  $('day').value=at;$('prev').disabled=at>=D.lists.length-1;$('next').disabled=at<=0;
  $('find').textContent=S.length?t.count(S.length):t.none;
  const last=S.map(s=>px(s)?.at).filter(Boolean).sort().pop();
- $('when').textContent=[t.intro,lang=='hi'&&L.note_hi||L.note,D.checked?t.checked(when(D.checked,t.at)):'',last?t.priced(when(last,t.at)):''].filter(Boolean).join(' ');
+ $('when').textContent='';$('meaning').textContent=[D.checked?t.checked(when(D.checked,t.at)):'',last?t.priced(when(last,t.at)):'',t.meaning].filter(Boolean).join(' ');
  $('stocks').hidden=!S.length;
  $('stocks').innerHTML=S.map(card).join('');
  const O=L.left_out||[];$('outs').hidden=!O.length;
