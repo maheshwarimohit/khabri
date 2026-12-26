@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-26T08:50",
+ "checked": "2026-12-26T11:50",
  "prices": {
   "AEROFLEX": {
    "price": 531.1,
@@ -129,6 +129,16 @@
   "DATAPATTNS": {
    "price": 5225.6,
    "prev": 5217.6,
+   "at": "2026-12-24T16:00"
+  },
+  "MKJEWELS": {
+   "price": 180.06,
+   "prev": 172.17,
+   "at": "2026-12-24T16:00"
+  },
+  "OLAELEC": {
+   "price": 28.56,
+   "prev": 29.8,
    "at": "2026-12-24T16:00"
   }
  },
@@ -357,6 +367,22 @@
    "at": "2026-12-24",
    "series": "EQ",
    "limit": "No Band",
+   "tight": false,
+   "suspended": false,
+   "watch": []
+  },
+  "MKJEWELS": {
+   "at": "2026-12-24",
+   "series": "EQ",
+   "limit": "20",
+   "tight": false,
+   "suspended": false,
+   "watch": []
+  },
+  "OLAELEC": {
+   "at": "2026-12-24",
+   "series": "EQ",
+   "limit": "20",
    "tight": false,
    "suspended": false,
    "watch": []
@@ -1491,6 +1517,102 @@
   }
  ],
  "asked": [
+  {
+   "symbol": "MKJEWELS",
+   "name": "M. K. Sons Fine Jewels",
+   "asked_at": "2026-12-26T11:04",
+   "about": "Sells gold and diamond jewellery under the name MK Jewels, from showrooms in Mumbai and Ahmedabad.",
+   "now": "It is new on the stock market. It sold its shares to the public at ₹162 each, and trading began on 4 November 2026. On 24 December the price was about 11% above that. Both sales and profit are growing fast.",
+   "news": [
+    {
+     "filed": "2026-11-25T01:40",
+     "link": "https://nsearchives.nseindia.in/corporate/MK123_25112026014000_PRESS_RELEASE_MK.pdf",
+     "text": "It plans to open new shops in Mumbai and make one existing shop bigger between January and March 2027. It is also starting to sell jewellery to other businesses."
+    }
+   ],
+   "results": "From July to September 2026, sales grew 49% to ₹162 crore and profit grew 73% to ₹15.8 crore, compared with a year earlier.",
+   "results_link": "https://nsearchives.nseindia.in/corporate/MK123_24112026214754_MK_Results_300926_S.pdf",
+   "catch": "It is a small company. News reports say it had only five showrooms in June 2026, so trouble at one of them can hurt. Changes in the gold price can also affect how much people buy.",
+   "watch": "Whether the new shops open by March 2027, and the October to December results, which cover the festival and wedding season.",
+   "hi": {
+    "about": "MK Jewels के नाम से सोने और हीरे के गहने बेचती है। इसके शोरूम मुंबई और अहमदाबाद में हैं।",
+    "now": "यह शेयर बाज़ार में नई है। इसने लोगों को ₹162 प्रति शेयर के भाव पर शेयर बेचे, और 4 नवंबर 2026 से इनकी खरीद-बिक्री शुरू हुई। 24 दिसंबर को भाव उससे लगभग 11% ऊपर था। बिक्री और मुनाफ़ा दोनों तेज़ी से बढ़ रहे हैं।",
+    "news": [
+     "यह जनवरी से मार्च 2027 के बीच मुंबई में नई दुकानें खोलने और एक पुरानी दुकान को बड़ा करने की योजना बना रही है। यह दूसरे कारोबारियों को भी गहने बेचना शुरू कर रही है।"
+    ],
+    "results": "जुलाई से सितंबर 2026 में बिक्री एक साल पहले से 49% बढ़कर ₹162 करोड़ और मुनाफ़ा 73% बढ़कर ₹15.8 करोड़ हुआ।",
+    "catch": "यह छोटी कंपनी है। खबरों के मुताबिक जून 2026 में इसके सिर्फ पाँच शोरूम थे, इसलिए एक में भी परेशानी हुई तो असर पड़ सकता है। सोने का भाव बदलने से भी लोगों की खरीदारी पर असर पड़ता है।",
+    "watch": "क्या नई दुकानें मार्च 2027 तक खुलती हैं, और अक्टूबर से दिसंबर के नतीजे, जिनमें त्योहार और शादी का मौसम आता है।"
+   },
+   "checked_at": "2026-12-26T11:52",
+   "checks": {
+    "company_cr": 1014,
+    "traded_cr": 10.2,
+    "loans_cr": 74,
+    "own_cr": 199,
+    "loans_at": "2026-09-30",
+    "lender": false,
+    "price_times": null,
+    "price_why": "no_year",
+    "few": "ok",
+    "debt": "ok",
+    "cost": "unknown"
+   }
+  },
+  {
+   "symbol": "OLAELEC",
+   "name": "Ola Electric",
+   "asked_at": "2026-12-26T11:02",
+   "about": "Makes electric scooters and motorcycles, and the battery cells that go in them.",
+   "now": "It is closing its own shops and selling through dealers instead. Its sales have fallen a lot and it still makes a loss, but it has cut its loans. News reports based on government data say it sold 8,771 vehicles in November, down 28% from October, and was sixth in India.",
+   "news": [
+    {
+     "filed": "2026-12-10T19:29",
+     "link": "https://nsearchives.nseindia.in/corporate/OLAELECTRIC_10122026192846_Reg30SMPPlannedRetirementShaunCalvert.pdf",
+     "text": "Its head of operations, Shaun Calvert, will retire on 31 December 2026. The company says this was planned."
+    },
+    {
+     "filed": "2026-11-12T16:28",
+     "link": "https://nsearchives.nseindia.in/corporate/OLAELECTRIC_12112026162811_SEintimationshareholdersletter.pdf",
+     "text": "It said it had 319 dealer shops by 8 November and plans about 700 by March 2027. It said it can sell every vehicle it makes, but is not getting enough parts from its suppliers."
+    },
+    {
+     "filed": "2026-10-07T18:55",
+     "link": "https://nsearchives.nseindia.in/corporate/OLAELECTRIC_07102026185359_OutcomeRightsIssueOctober072026.pdf",
+     "text": "It decided to sell new shares worth about ₹1,000 crore to its shareholders at ₹27 each. Buyers paid 60% first, and the rest is expected by October 2027."
+    }
+   ],
+   "results": "From July to September 2026, sales fell 39% to ₹421 crore. It made a loss of ₹362 crore, against a loss of ₹418 crore a year earlier.",
+   "results_link": "https://nsearchives.nseindia.in/corporate/OLAELECTRIC_12112026160156_OutcomeofBMFS12112026.pdf",
+   "catch": "Its loss is almost as big as its sales, so it may need to raise more money. New shares also mean each old share owns a smaller part of the company.",
+   "watch": "The number of vehicles sold in December. The company expected to make about 25,000 that month.",
+   "hi": {
+    "about": "इलेक्ट्रिक स्कूटर और मोटरसाइकिल बनाती है, और उनमें लगने वाले बैटरी सेल भी।",
+    "now": "यह अपनी दुकानें बंद करके अब डीलरों के ज़रिए बेच रही है। बिक्री बहुत घटी है और कंपनी अभी भी घाटे में है, पर इसने अपना कर्ज़ घटाया है। सरकारी आँकड़ों पर आधारित खबरों के मुताबिक नवंबर में इसकी 8,771 गाड़ियाँ बिकीं, जो अक्टूबर से 28% कम हैं, और यह देश में छठे नंबर पर रही।",
+    "news": [
+     "इसके कामकाज के प्रमुख Shaun Calvert 31 दिसंबर 2026 को रिटायर होंगे। कंपनी के मुताबिक यह पहले से तय था।",
+     "इसने बताया कि 8 नवंबर तक डीलरों की 319 दुकानें खुल चुकी थीं और मार्च 2027 तक लगभग 700 करने की योजना है। कंपनी का कहना है कि वह जितनी गाड़ियाँ बनाए उतनी बेच सकती है, पर सप्लायरों से पुर्ज़े पूरे नहीं मिल रहे।",
+     "इसने अपने शेयरधारकों को ₹27 के भाव पर लगभग ₹1,000 करोड़ के नए शेयर बेचने का फैसला किया। खरीदारों ने 60% पैसा पहले दिया, बाकी अक्टूबर 2027 तक आने की उम्मीद है।"
+    ],
+    "results": "जुलाई से सितंबर 2026 में बिक्री 39% घटकर ₹421 करोड़ रही। घाटा ₹362 करोड़ रहा, जो एक साल पहले ₹418 करोड़ था।",
+    "catch": "इसका घाटा लगभग इसकी बिक्री जितना बड़ा है, इसलिए इसे और पैसा जुटाना पड़ सकता है। नए शेयर आने से हर पुराने शेयर का कंपनी में हिस्सा भी घटता है।",
+    "watch": "दिसंबर में कितनी गाड़ियाँ बिकीं। कंपनी को उस महीने लगभग 25,000 गाड़ियाँ बनाने की उम्मीद थी।"
+   },
+   "checked_at": "2026-12-26T11:52",
+   "checks": {
+    "company_cr": 13219,
+    "traded_cr": 265.49,
+    "loans_cr": 1819,
+    "own_cr": 3428,
+    "loans_at": "2026-09-30",
+    "lender": false,
+    "price_times": null,
+    "price_why": "loss",
+    "few": "ok",
+    "debt": "ok",
+    "cost": "warn"
+   }
+  },
   {
    "symbol": "SWIGGY",
    "name": "Swiggy",
