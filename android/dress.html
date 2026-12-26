@@ -12,11 +12,13 @@ header :focus-visible{outline-color:#fff}#stale{background:#0b0d14}
 #menu .top button{width:52px;height:52px;border:0;background:none;font-size:22px;color:#50566a;cursor:pointer}
 #menu .lang{margin:6px 22px 14px}#menu .lang button{flex:1;height:52px;font-size:18px}
 #menu a{display:flex;align-items:center;gap:16px;min-height:58px;padding:6px 22px;color:#0b0d14;text-decoration:none;font-size:18px;font-weight:500;line-height:1.35}
-#menu a[hidden]{display:none}#menu a:active{background:#e8edfd}#menu a svg{flex:none;color:#1240e0}
+#menu a[hidden],#menu .sub[hidden]{display:none}#menu a:active{background:#e8edfd}#menu a svg{flex:none;color:#1240e0}
+#menu .fold svg:last-child{margin-left:auto;margin-right:4px;color:#50566a;transition:transform .2s}#menu .fold[aria-expanded=true] svg:last-child{transform:rotate(180deg)}
+#menu .sub{background:#f2f4f8}#menu .sub a{min-height:54px;padding-left:40px;font-size:17px}
 #menu .info{margin-top:10px;border-top:1px solid #d9dde8;padding:16px 22px 26px;color:#50566a;font-size:16px;line-height:1.6}#menu .info b{color:#0b0d14}#menu .info p+p{margin-top:12px}
 #update{background:#e8edfd;display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between;padding-block:12px;font-weight:600}
 #update a{background:#1240e0;color:#fff;text-decoration:none;border-radius:8px;min-height:48px;padding:0 22px;display:inline-flex;align-items:center}
-@media(prefers-reduced-motion:reduce){#shade,#menu{transition:none}}
+@media(prefers-reduced-motion:reduce){#shade,#menu,#menu .fold svg{transition:none}}
 </style>
 <script>
 {
@@ -70,6 +72,15 @@ addEventListener('DOMContentLoaded',()=>{
  const lookLink=row('#','M10.5 4a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13zM15.3 15.3 20.5 20.5',['Search any share','कोई भी शेयर खोजें']);
  lookLink.hidden=!window.khabriLook;
  lookLink.addEventListener('click',ev=>{ev.preventDefault();khabriLook()});
+ // Settings opens in place and shows the three rows below it.
+ const sub=make('div',{className:'sub',hidden:true},
+  row('/alerts','M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15zM10 21h4',['Alerts and sound','सूचना और आवाज़']),
+  popupLink,
+  row('/popup','M3 12s3.5-6 9-6 9 6 9 6-3.5 6-9 6-9-6-9-6zM12 14.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z',['See a sample pop-up','पॉप-अप का नमूना देखें']));
+ const fold=make('a',{href:'#',className:'fold'},icon('M4 8h7M17 8h3M4 16h3M13 16h7M14 5.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5zM10 13.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5z'),say(make('span'),['Settings','सेटिंग']),icon('M7 10l5 5 5-5'));
+ const unfold=on=>{sub.hidden=!on;fold.setAttribute('aria-expanded',on)};unfold(false);
+ fold.setAttribute('role','button');
+ fold.addEventListener('click',ev=>{ev.preventDefault();unfold(sub.hidden);if(!sub.hidden)sub.scrollIntoView({block:'nearest'})});
  const line=(w,b)=>{const p=make('p');if(b)p.append(say(make('b'),b),make('br'));p.append(say(make('span'),w));return p};
  const menu=make('div',{id:'menu'},
   make('div',{className:'top'},say(make('span'),['Menu','मेन्यू']),close),
@@ -78,9 +89,8 @@ addEventListener('DOMContentLoaded',()=>{
   mineLink,
   starLink,
   row(document.getElementById('again').getAttribute('href'),'M20 11a8 8 0 1 0-2.3 6.3M20 5v6h-6',['Refresh','ताज़ा करें']),
-  row('/alerts','M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15zM10 21h4',['Alert and sound settings','सूचना और आवाज़ की सेटिंग']),
-  popupLink,
-  row('/popup','M3 12s3.5-6 9-6 9 6 9 6-3.5 6-9 6-9-6-9-6zM12 14.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z',['See a sample pop-up','पॉप-अप का नमूना देखें']),
+  fold,
+  sub,
   row('/check','M12 4v11M7.5 10.5 12 15l4.5-4.5M5 20h14',['Check for an update','नया वर्शन देखें']),
   make('div',{className:'info'},
    line(['8:50 AM, 12 noon, 4 PM, 7 PM, 9 PM and midnight','सुबह 8:50, दोपहर 12, शाम 4, शाम 7, रात 9 और रात 12 बजे'],['We look for news every day at about','हम रोज़ लगभग इन समयों पर खबरें देखते हैं']),
@@ -88,7 +98,7 @@ addEventListener('DOMContentLoaded',()=>{
  menu.setAttribute('role','dialog');menu.setAttribute('aria-label','Menu / मेन्यू');
  const shade=make('div',{id:'shade'});
  document.body.append(shade,menu);
- const set=on=>{if(root.classList.contains('menu')==on)return;root.classList.toggle('menu',on);back();(on?close:open).focus({preventScroll:true})};
+ const set=on=>{if(root.classList.contains('menu')==on)return;root.classList.toggle('menu',on);if(on)unfold(false);back();(on?close:open).focus({preventScroll:true})};
  window.khabriBack=()=>root.classList.contains('menu')?set(false):window.khabriStarred?.(false);
  open.onclick=()=>set(true);close.onclick=shade.onclick=()=>set(false);
  addEventListener('keydown',e=>{if(e.key=='Escape')set(false)});
