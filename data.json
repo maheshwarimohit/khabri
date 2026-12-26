@@ -3029,10 +3029,7 @@
   "quiet": [
    {
     "date": "2026-12-24",
-    "others": [
-     "Valiant Capital Master Fund",
-     "Zeal Global Opportunities Fund"
-    ],
+    "by_funds": 0.011,
     "funds": [
      {
       "fund": "SBI",
