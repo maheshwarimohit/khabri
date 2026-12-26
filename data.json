@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-26T11:50",
+ "checked": "2026-12-26T15:50",
  "prices": {
   "AEROFLEX": {
    "price": 531.1,
@@ -139,6 +139,11 @@
   "OLAELEC": {
    "price": 28.56,
    "prev": 29.8,
+   "at": "2026-12-24T16:00"
+  },
+  "MATANGI": {
+   "price": 147.18,
+   "prev": 148.46,
    "at": "2026-12-24T16:00"
   }
  },
@@ -386,9 +391,92 @@
    "tight": false,
    "suspended": false,
    "watch": []
+  },
+  "MATANGI": {
+   "at": "2026-12-24",
+   "series": "EQ",
+   "limit": "20",
+   "tight": false,
+   "suspended": false,
+   "watch": []
   }
  },
  "lists": [
+  {
+   "date": "2026-12-26",
+   "note": "The market is closed for the weekend. It opens next on Monday, 28 December.",
+   "note_hi": "शनिवार और रविवार को बाज़ार बंद है। अगली बार सोमवार, 28 दिसंबर को खुलेगा।",
+   "stocks": [
+    {
+     "symbol": "MATANGI",
+     "name": "Matangi Rubber",
+     "news": "Profit up 86% in its first results on the stock market",
+     "filed": "2026-12-24T17:13",
+     "link": "https://nsearchives.nseindia.in/corporate/MATANGI_24122026170621_BM_OUTCOME.pdf",
+     "prev_close": 147.18,
+     "listed_price": 147.18,
+     "listed_at": "2026-12-26T15:50",
+     "about": "Makes tubes and flaps for truck and bus tyres, and tyres for two- and three-wheelers.",
+     "happened": "It announced its results for July to September 2026 after the market closed on 24 December. Sales grew 89% to ₹53 crore. Two new product lines that started in December 2025 helped.",
+     "how_big": "Profit was ₹8.5 crore, against ₹4.6 crore in the same months last year. The whole company is worth about ₹425 crore on the stock market.",
+     "catch": "It is a small company that has been on the stock market only since 8 December, so there is little past record to judge it by. Last year's figures used for comparison were not checked by its auditors.",
+     "watch": "Whether sales and profit keep growing in the October to December results.",
+     "amount": "₹8.5 crore profit",
+     "amount_note": "For July to September, against ₹4.6 crore a year ago",
+     "strength": {
+      "profit_cr": 8.51,
+      "profit_before_cr": 4.57,
+      "sales_growth": 88.8,
+      "firm": "done",
+      "money": "now",
+      "label": "strong",
+      "points": [
+       2,
+       2,
+       2
+      ],
+      "missing": []
+     },
+     "strength_why": "Both profit and sales grew by more than 80%, and the money is already earned.",
+     "hi": {
+      "news": "शेयर बाज़ार में आने के बाद पहले नतीजे, मुनाफ़ा 86% बढ़ा",
+      "amount": "₹8.5 करोड़ का मुनाफ़ा",
+      "amount_note": "जुलाई से सितंबर का, एक साल पहले ₹4.6 करोड़ था",
+      "about": "ट्रक और बस के टायरों के ट्यूब और फ्लैप बनाती है, और दोपहिया और तिपहिया गाड़ियों के टायर भी।",
+      "happened": "इसने 24 दिसंबर को बाज़ार बंद होने के बाद जुलाई से सितंबर 2026 के नतीजे बताए। बिक्री 89% बढ़कर ₹53 करोड़ हुई। दिसंबर 2025 में शुरू हुए दो नए कामों से मदद मिली।",
+      "how_big": "मुनाफ़ा ₹8.5 करोड़ रहा, जो पिछले साल इन्हीं महीनों में ₹4.6 करोड़ था। शेयर बाज़ार में पूरी कंपनी की कीमत लगभग ₹425 करोड़ है।",
+      "catch": "यह छोटी कंपनी है और शेयर बाज़ार में 8 दिसंबर से ही है, इसलिए इसे परखने के लिए पुराना रिकॉर्ड कम है। तुलना में लिए गए पिछले साल के आँकड़ों की जाँच इसके ऑडिटर ने नहीं की थी।",
+      "watch": "क्या अक्टूबर से दिसंबर के नतीजों में बिक्री और मुनाफ़ा बढ़ते रहते हैं।",
+      "strength_why": "मुनाफ़ा और बिक्री दोनों 80% से ज़्यादा बढ़े हैं, और यह पैसा कमाया जा चुका है।"
+     },
+     "checks": {
+      "company_cr": 421,
+      "traded_cr": 5.64,
+      "loans_cr": 115,
+      "own_cr": 144,
+      "loans_at": "2026-09-30",
+      "lender": false,
+      "price_times": null,
+      "price_why": "no_year",
+      "few": "ok",
+      "debt": "ok",
+      "cost": "unknown"
+     }
+    }
+   ],
+   "left_out": [
+    {
+     "name": "JK Cement",
+     "why": "It made the best bid for a limestone mine in Assam, but the mine is not handed over yet and it gave no amount.",
+     "why_hi": "असम की एक चूना पत्थर खदान के लिए इसकी बोली सबसे अच्छी रही, पर खदान अभी मिली नहीं है और रकम नहीं बताई गई।"
+    },
+    {
+     "name": "RMC Switchgears",
+     "why": "It won an order worth only about ₹2 crore.",
+     "why_hi": "इसे सिर्फ लगभग ₹2 करोड़ का ऑर्डर मिला।"
+    }
+   ]
+  },
   {
    "date": "2026-12-25",
    "note": "The stock market is closed today for Christmas, so prices are from 24 December.",
