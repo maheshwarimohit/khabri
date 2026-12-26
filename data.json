@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-26T15:50",
+ "checked": "2026-12-26T18:50",
  "prices": {
   "AEROFLEX": {
    "price": 531.1,
@@ -144,6 +144,16 @@
   "MATANGI": {
    "price": 147.18,
    "prev": 148.46,
+   "at": "2026-12-24T16:00"
+  },
+  "OLECTRA": {
+   "price": 969.35,
+   "prev": 1029.4,
+   "at": "2026-12-24T16:00"
+  },
+  "PGEL": {
+   "price": 539.3,
+   "prev": 544.95,
    "at": "2026-12-24T16:00"
   }
  },
@@ -399,13 +409,29 @@
    "tight": false,
    "suspended": false,
    "watch": []
+  },
+  "OLECTRA": {
+   "at": "2026-12-24",
+   "series": "EQ",
+   "limit": "20",
+   "tight": false,
+   "suspended": false,
+   "watch": []
+  },
+  "PGEL": {
+   "at": "2026-12-24",
+   "series": "EQ",
+   "limit": "No Band",
+   "tight": false,
+   "suspended": false,
+   "watch": []
   }
  },
  "lists": [
   {
    "date": "2026-12-26",
-   "note": "The market is closed for the weekend. It opens next on Monday, 28 December.",
-   "note_hi": "शनिवार और रविवार को बाज़ार बंद है। अगली बार सोमवार, 28 दिसंबर को खुलेगा।",
+   "note": "",
+   "note_hi": "",
    "stocks": [
     {
      "symbol": "MATANGI",
@@ -461,6 +487,120 @@
       "few": "ok",
       "debt": "ok",
       "cost": "unknown"
+     }
+    },
+    {
+     "symbol": "OLECTRA",
+     "name": "Olectra Greentech",
+     "news": "Order for 700 electric buses for Bengaluru",
+     "filed": "2026-12-26T16:28",
+     "link": "https://nsearchives.nseindia.in/corporate/OLECTRA_26122026162748_Disclosure26122026.pdf",
+     "prev_close": 969.35,
+     "listed_price": 969.35,
+     "listed_at": "2026-12-26T18:50",
+     "about": "Makes electric buses.",
+     "happened": "Bengaluru's city bus service chose a company called Evey Trans to run 700 electric buses for 12 years. Evey will buy these buses from Olectra, which will also look after them.",
+     "how_big": "The buses are worth about ₹800 crore to Olectra, to be delivered over 20 months. That is about 10% of what the whole company is worth on the stock market. The payment for looking after the buses is extra, but the amount was not given.",
+     "catch": "The order has been awarded, but the final agreement is still to be signed. The money comes only as the buses are delivered.",
+     "watch": "The signed agreement and the date when the first buses will be delivered.",
+     "amount": "₹800 crore order",
+     "amount_note": "About 10% of what the company is worth, over 20 months",
+     "strength": {
+      "amount_cr": 800,
+      "years": 1.7,
+      "firm": "chosen",
+      "money": null,
+      "label": "weak",
+      "points": [
+       1,
+       1,
+       0
+      ],
+      "missing": [
+       "money"
+      ]
+     },
+     "strength_why": "The amount is useful at about 10% of what the company is worth, but the final agreement is not signed and the company did not say when deliveries start.",
+     "hi": {
+      "news": "बेंगलुरु के लिए 700 इलेक्ट्रिक बसों का ऑर्डर",
+      "amount": "₹800 करोड़ का ऑर्डर",
+      "amount_note": "कंपनी की कुल कीमत का लगभग 10%, 20 महीनों में",
+      "about": "इलेक्ट्रिक बसें बनाती है।",
+      "happened": "बेंगलुरु की सिटी बस सेवा ने 12 साल तक 700 इलेक्ट्रिक बसें चलाने के लिए Evey Trans नाम की कंपनी को चुना है। Evey ये बसें Olectra से खरीदेगी, और Olectra इनकी देखभाल भी करेगी।",
+      "how_big": "Olectra के लिए इन बसों की कीमत लगभग ₹800 करोड़ है और इन्हें 20 महीनों में देना है। यह शेयर बाज़ार में पूरी कंपनी की कीमत का लगभग 10% है। बसों की देखभाल का पैसा अलग मिलेगा, पर उसकी रकम नहीं बताई गई।",
+      "catch": "ऑर्डर मिल गया है, पर आखिरी समझौते पर दस्तखत अभी बाकी हैं। पैसा तभी आएगा जब बसें दी जाएँगी।",
+      "watch": "समझौते पर दस्तखत और पहली बसें देने की तारीख।",
+      "strength_why": "रकम कंपनी की कीमत का लगभग 10% है, जो अच्छी है, पर आखिरी समझौता अभी नहीं हुआ और कंपनी ने नहीं बताया कि बसें देना कब शुरू होगा।"
+     },
+     "checks": {
+      "company_cr": 7956,
+      "traded_cr": 30.33,
+      "loans_cr": 275,
+      "own_cr": 1307,
+      "loans_at": "2026-09-30",
+      "lender": false,
+      "price_times": 43.7,
+      "price_why": null,
+      "few": "ok",
+      "debt": "ok",
+      "cost": "ok"
+     }
+    },
+    {
+     "symbol": "PGEL",
+     "name": "PG Electroplast",
+     "news": "Two new factories start making fridges and AC parts",
+     "filed": "2026-12-26T16:37",
+     "link": "https://nsearchives.nseindia.in/corporate/PGEL_26122026163724_DisclosureReg30PGTLNGM26122026.pdf",
+     "prev_close": 539.3,
+     "listed_price": 539.3,
+     "listed_at": "2026-12-26T18:50",
+     "about": "Makes ACs, washing machines and other home appliances for other brands.",
+     "happened": "It started making fridges at Sri City in Andhra Pradesh, and compressors, the main part inside an AC, at Supa in Maharashtra. Its filing says both have begun with trial production.",
+     "how_big": "They can make 12 lakh fridges and 20 lakh compressors a year. The company plans to spend about ₹1,305 crore on the first over 5 to 6 years and ₹400 crore on the second over 2 to 3 years. Together that is about 11% of what the whole company is worth on the stock market.",
+     "catch": "This is money the company will spend, not money it will receive. It has not said how much these factories will sell or earn.",
+     "watch": "When regular sales from the new factories begin, and the first orders for them.",
+     "amount": "₹1,705 crore being invested",
+     "amount_note": "This is what it plans to spend on the two factories, over up to 6 years",
+     "strength": {
+      "amount_cr": 1705,
+      "years": 5.5,
+      "firm": "done",
+      "money": null,
+      "label": "medium",
+      "points": [
+       1,
+       2,
+       0
+      ],
+      "missing": [
+       "money"
+      ]
+     },
+     "strength_why": "Both factories have started and the investment is large for the company, but it has not said when the money will start coming in.",
+     "hi": {
+      "news": "दो नई फैक्ट्रियों में फ्रिज और AC के पुर्ज़े बनने शुरू",
+      "amount": "₹1,705 करोड़ का निवेश",
+      "amount_note": "यह कंपनी का दोनों फैक्ट्रियों पर 6 साल तक में खर्च करने का अनुमान है",
+      "about": "दूसरे ब्रांडों के लिए AC, वॉशिंग मशीन और घर के दूसरे उपकरण बनाती है।",
+      "happened": "इसने आंध्र प्रदेश के श्री सिटी में फ्रिज और महाराष्ट्र के सुपा में कंप्रेसर बनाना शुरू किया है। कंप्रेसर AC के अंदर का मुख्य पुर्ज़ा होता है। कंपनी के मुताबिक दोनों जगह अभी परीक्षण के तौर पर काम शुरू हुआ है।",
+      "how_big": "इनमें साल में 12 लाख फ्रिज और 20 लाख कंप्रेसर बन सकते हैं। कंपनी पहली फैक्ट्री पर 5 से 6 साल में लगभग ₹1,305 करोड़ और दूसरी पर 2 से 3 साल में ₹400 करोड़ खर्च करेगी। दोनों मिलाकर यह शेयर बाज़ार में पूरी कंपनी की कीमत का लगभग 11% है।",
+      "catch": "यह पैसा कंपनी खर्च करेगी, उसे मिलेगा नहीं। उसने नहीं बताया कि इन फैक्ट्रियों से कितनी बिक्री या कमाई होगी।",
+      "watch": "नई फैक्ट्रियों से नियमित बिक्री कब शुरू होती है, और उनके लिए पहले ऑर्डर।",
+      "strength_why": "दोनों फैक्ट्रियाँ शुरू हो गई हैं और निवेश कंपनी के हिसाब से बड़ा है, पर उसने नहीं बताया कि पैसा कब से आना शुरू होगा।"
+     },
+     "checks": {
+      "company_cr": 15465,
+      "traded_cr": 54.25,
+      "loans_cr": 714,
+      "own_cr": 3148,
+      "loans_at": "2026-09-30",
+      "lender": false,
+      "price_times": 71.4,
+      "price_why": null,
+      "few": "ok",
+      "debt": "ok",
+      "cost": "warn"
      }
     }
    ],
@@ -3131,7 +3271,7 @@
   ]
  },
  "market": {
-  "checked": "2026-12-26T15:54",
+  "checked": "2026-12-26T18:53",
   "days": {
    "2026-12-26": {
     "open": false
