@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-26T20:50",
+ "checked": "2026-12-27T00:03",
  "prices": {
   "AEROFLEX": {
    "price": 531.1,
@@ -154,6 +154,11 @@
   "PGEL": {
    "price": 539.3,
    "prev": 544.95,
+   "at": "2026-12-24T16:00"
+  },
+  "TANFACIND": {
+   "price": 3413.8,
+   "prev": 3513.6,
    "at": "2026-12-24T16:00"
   }
  },
@@ -425,6 +430,14 @@
    "tight": false,
    "suspended": false,
    "watch": []
+  },
+  "TANFACIND": {
+   "at": "2026-12-24",
+   "series": "EQ",
+   "limit": "20",
+   "tight": false,
+   "suspended": false,
+   "watch": []
   }
  },
  "lists": [
@@ -602,6 +615,60 @@
       "debt": "ok",
       "cost": "warn"
      }
+    },
+    {
+     "symbol": "TANFACIND",
+     "name": "Tanfac Industries",
+     "news": "First part of its new chemical plant has started",
+     "filed": "2026-12-26T21:00",
+     "link": "https://nsearchives.nseindia.in/corporate/TANFAC_26122026210007_Intimation.pdf",
+     "prev_close": 3413.8,
+     "listed_price": 3413.8,
+     "listed_at": "2026-12-27T00:03",
+     "about": "Makes fluorine chemicals, which other factories use.",
+     "happened": "The first part of its new plant at Cuddalore in Tamil Nadu has started regular production. The rest will start in steps.",
+     "how_big": "The company planned to spend about ₹495 crore on the whole plant, as reported in January. That is about 6.5% of what the whole company is worth on the stock market. News reports also say it has a 7-year deal worth about ₹2,362 crore to supply a Japanese customer from 1 January 2027.",
+     "catch": "₹495 crore is money the company spends, not money it receives. It did not say how big the first part is or when the rest will be ready. It also did not say if the Japanese order will be made in this plant.",
+     "watch": "Whether supply to the Japanese customer starts in January, and when the rest of the plant opens.",
+     "amount": "₹495 crore plant",
+     "amount_note": "This is the cost of the whole plant, about 6.5% of what the company is worth",
+     "strength": {
+      "amount_cr": 495,
+      "firm": "done",
+      "money": "now",
+      "label": "medium",
+      "points": [
+       1,
+       2,
+       2
+      ],
+      "missing": []
+     },
+     "strength_why": "The plant has started, so sales can begin now, but its cost is not very large compared with what the company is worth.",
+     "hi": {
+      "news": "नए केमिकल प्लांट का पहला हिस्सा शुरू",
+      "amount": "₹495 करोड़ का प्लांट",
+      "amount_note": "यह पूरे प्लांट की लागत है, कंपनी की कुल कीमत का लगभग 6.5%",
+      "about": "फ्लोरीन वाले केमिकल बनाती है, जो दूसरी फैक्ट्रियों में काम आते हैं।",
+      "happened": "तमिलनाडु के कुड्डालोर में इसके नए प्लांट के पहले हिस्से में नियमित उत्पादन शुरू हो गया है। बाकी हिस्सा धीरे-धीरे शुरू होगा।",
+      "how_big": "जनवरी की खबरों के मुताबिक कंपनी ने पूरे प्लांट पर लगभग ₹495 करोड़ खर्च करने की योजना बनाई थी। यह शेयर बाज़ार में पूरी कंपनी की कीमत का लगभग 6.5% है। खबरों के मुताबिक इसके पास जापान के एक ग्राहक को 1 जनवरी 2027 से 7 साल तक माल देने का लगभग ₹2,362 करोड़ का सौदा भी है।",
+      "catch": "₹495 करोड़ कंपनी का खर्च है, उसे मिलने वाला पैसा नहीं। उसने नहीं बताया कि पहला हिस्सा कितना बड़ा है और बाकी कब तैयार होगा। यह भी नहीं बताया कि जापान का ऑर्डर इसी प्लांट में बनेगा या नहीं।",
+      "watch": "जापान के ग्राहक को जनवरी में माल जाना शुरू होता है या नहीं, और बाकी प्लांट कब खुलता है।",
+      "strength_why": "प्लांट शुरू हो गया है, इसलिए बिक्री अब शुरू हो सकती है, पर इसकी लागत कंपनी की कीमत के हिसाब से बहुत बड़ी नहीं है।"
+     },
+     "checks": {
+      "company_cr": 7385,
+      "traded_cr": 3.87,
+      "loans_cr": null,
+      "own_cr": null,
+      "loans_at": null,
+      "lender": false,
+      "price_times": null,
+      "price_why": "no_year",
+      "few": "ok",
+      "debt": "unknown",
+      "cost": "unknown"
+     }
     }
    ],
    "left_out": [
@@ -614,6 +681,11 @@
      "name": "RMC Switchgears",
      "why": "It won an order worth only about ₹2 crore.",
      "why_hi": "इसे सिर्फ लगभग ₹2 करोड़ का ऑर्डर मिला।"
+    },
+    {
+     "name": "Shalimar Paints",
+     "why": "A cement material plant in the UAE, 40% owned by its group, should start in April 2027, but it is still being built.",
+     "why_hi": "UAE में सीमेंट का कच्चा माल बनाने वाला प्लांट, जिसमें इसके ग्रुप का 40% हिस्सा है, अप्रैल 2027 में शुरू हो सकता है, पर वह अभी बन रहा है।"
     }
    ]
   },
@@ -3271,11 +3343,8 @@
   ]
  },
  "market": {
-  "checked": "2026-12-26T20:51",
+  "checked": "2026-12-27T00:06",
   "days": {
-   "2026-12-26": {
-    "open": false
-   },
    "2026-12-27": {
     "open": false
    },
@@ -3320,6 +3389,9 @@
    },
    "2027-01-10": {
     "open": false
+   },
+   "2027-01-11": {
+    "open": true
    }
   }
  }
