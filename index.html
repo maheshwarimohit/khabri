@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>Khabri</title>
-<meta name="claude:search" content="Khabri (खबरी), a daily watchlist of Indian (NSE) stocks picked from company filings. Each stock shows a headline and the amount in large type, then in plain words what the company does, what happened, how big it is, what to be careful about, what to look for next and the latest saved price, a news strength label (strong, medium or weak) with its reason, and warnings for few buyers and sellers, high debt or an expensive share, and NSE tags such as BE, ASM, ESM or a tight daily price limit. Step back through earlier lists. A switch at the top changes the whole page between English and Hindi (हिन्दी). Plain white page with black text and blue links. Also: stock news tracker, shortlist dashboard.">
+<meta name="claude:search" content="Khabri (खबरी), a daily watchlist of Indian (NSE) stocks picked from company filings, in English and Hindi. Each stock shows a headline and the amount in large type, then in plain words what happened, how big it is, what to be careful about, the latest saved price, a news strength label, warnings such as high debt, and NSE tags such as BE, ASM or ESM. Step back through earlier lists. A second tab, Mutual fund deals, shows which shares mutual funds bought in big deals over the last 90 days, day by day, with the total worth and each fund's name.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;500;600&family=Space+Grotesk:wght@600&display=swap">
 <style>
@@ -57,28 +57,35 @@ details summary{cursor:pointer;font:600 20px "Space Grotesk",Inter,"Noto Sans De
 summary::before{content:"+";color:var(--blue);width:14px}details[open] summary::before{content:"−"}
 ul{margin:6px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:12px 36px}
 footer{color:var(--soft);font-size:15px}footer p+p{margin-top:8px}
+#tabs{padding-top:16px;padding-bottom:0}#tabs div{display:grid;grid-template-columns:1fr 1fr;gap:4px;max-width:560px;padding:4px;border-radius:10px;background:#e8edfd}#tabs button{min-height:48px;padding:4px 8px;border:0;border-radius:7px;background:none;color:var(--ink);font:500 16px/1.3 Inter,"Noto Sans Devanagari",sans-serif;cursor:pointer}#tabs button[aria-pressed=true]{background:var(--blue);color:#fff;font-weight:600}
+article.fund{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.fund .again{margin-top:10px;font-weight:600;color:var(--care)}#funds .who{display:block;margin:4px 0 0}.who li{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--line)}.who li:last-child{border:0}.who b{flex:none;font-weight:600;font-variant-numeric:tabular-nums}
+#nobuy{margin-bottom:20px;padding:14px 16px;border-radius:8px;background:#f2f4f8}#nobuy:empty{display:none}#funds h2+p{margin-top:4px;color:var(--soft)}#funds h2.then{margin:36px 0 10px}
+#funds details{border-top:1px solid var(--line)}#funds summary{min-height:64px;padding:10px 0;font:inherit;line-height:1.4;gap:14px}#funds summary b{display:block;color:var(--ink);font-weight:600;font-size:17px}#funds summary span{color:var(--soft)}#funds summary::before{flex:none;font-size:24px}#funds details article{margin:4px 0 18px}#older{width:100%;max-width:560px;min-height:52px;margin-top:18px;border:1px solid #8b92a6;border-radius:8px;background:#fff;color:var(--blue);font:600 17px Inter,"Noto Sans Devanagari",sans-serif;cursor:pointer}
 [hidden]{display:none!important}
 @media(max-width:1100px){article{grid-template-columns:minmax(0,1fr) minmax(0,1.3fr)}article dl{grid-column:1/-1;grid-template-columns:1fr 1fr;gap:16px 36px}}
 @media(max-width:600px){h1{font-size:30px}nav{width:100%}nav{gap:6px}nav select{flex:1;padding:0 4px}#again{padding:0 10px}
-article,article dl{grid-template-columns:minmax(0,1fr)}article{padding:18px 16px}article.shut{padding:12px 16px}#old{font-size:14px}}
+article,article.fund,article dl{grid-template-columns:minmax(0,1fr)}article{padding:18px 16px}article.shut{padding:12px 16px}#old{font-size:14px}}
 </style></head><body>
 <header class="band"><h1 data-t="title">Khabri</h1>
 <div class="lang" role="group" aria-label="Language / भाषा"><button id="to-en" lang="en" aria-pressed="true">English</button><button id="to-hi" lang="hi" aria-pressed="false">हिन्दी</button></div>
 <nav aria-label="Choose a day"><button id="prev" aria-label="Earlier list">‹</button><select id="day" aria-label="List date"></select><button id="next" aria-label="Later list">›</button><a id="again" href="https://claude.ai/artifact/QAYcabFzdGCPN5hBJAqJf7" target="_blank" rel="noopener" data-t="refresh">Refresh</a></nav></header>
+<div class="band" id="tabs" hidden><div role="group" aria-label="Khabri"><button type="button" id="tab-news" aria-pressed="true" data-t="tabnews">Company news</button><button type="button" id="tab-funds" aria-pressed="false" data-t="tabfunds">Mutual fund deals</button></div></div>
 <main>
 <div class="band" id="stale" role="status" hidden><p data-t="newer">A newer update should be ready.</p><a id="latest" href="https://claude.ai/artifact/QAYcabFzdGCPN5hBJAqJf7" target="_blank" rel="noopener" data-t="latest">Show the latest</a></div>
 <section class="band" id="top"><button id="back" hidden>Back to the list</button><h2 id="find">Loading the list…</h2><p id="when"></p><p id="meaning" data-t="meaning">"News strength" describes the news itself. It does not say whether the price will rise.</p></section>
 <section class="band" id="mylist" hidden></section>
 <section class="band" id="look" hidden><form><input id="q" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"></form><div id="hits"></div><div id="share" aria-live="polite"></div></section>
 <section class="band" id="stocks" aria-label="Stocks"></section>
+<section class="band" id="funds" hidden></section>
 <section class="band zone" id="asked" hidden><h2 data-t="asked"></h2><p id="askedwhy" data-t="askedwhy"></p><div id="askedlist"></div></section>
 <section class="band zone" id="past"><h2 data-t="earlier">Earlier lists</h2><p id="sum" style="margin-top:8px"></p>
 <table id="old"><thead><tr><th data-t="date">Date</th><th data-t="stock">Stock</th><th data-t="news">News</th></tr></thead><tbody></tbody></table></section>
 <section class="band zone" id="how"><details><summary data-t="how">How we decide news strength and warnings</summary><dl id="rules"></dl></details></section>
+<section class="band zone" id="fundhow" hidden><details><summary data-t="fhow">How this list is made</summary><dl id="fundrules" style="margin-top:8px;max-width:75ch"></dl></details></section>
 <section class="band zone" id="outs"><details><summary data-t="left">News we looked at but did not add</summary><ul></ul></details></section>
 </main>
 <div id="toast" role="status"></div>
-<footer class="band zone"><p data-t="foot1">This is a list of stocks to watch, not advice to buy. When we tested news like this on past prices, buying as soon as the market opened did not make money on average.</p>
+<footer class="band zone"><p id="fundfoot" data-t="ffoot" hidden></p><p data-t="foot1">This is a list of stocks to watch, not advice to buy. When we tested news like this on past prices, buying as soon as the market opened did not make money on average.</p>
 <p data-t="foot2">We look for news every day at about 8:50 AM, 12 noon, 4 PM, 7 PM, 9 PM and midnight, India time. Prices on this page change only at those times. If the page has been open for a while, press Refresh. For the price right now, use "See the live price".</p></footer>
 <script>
 {
@@ -87,7 +94,15 @@ const e=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const url=u=>/^https:\/\//.test(u)?e(u):'#';
 const rs=n=>'₹'+Number(n).toLocaleString('en-IN',{minimumFractionDigits:2,maximumFractionDigits:2});
 const T={
-en:{title:'Khabri',refresh:'Refresh',newer:'A newer update should be ready.',latest:'Show the latest',earlier:'Earlier lists',date:'Date',stock:'Stock',news:'News',left:'News we looked at but did not add',
+en:{tabnews:'Company news',tabfunds:'Mutual fund deals',fhead:'Shares that mutual funds bought',fintro:'These are only the big deals in which NSE names the buyer. A mutual fund buying a share does not mean its price will rise.',
+ fnone:x=>`We found no new mutual fund buying in the big deals of ${x}. The latest deals are below.`,fchecked:x=>`We last checked on ${x}.`,crores:n=>`₹${n} crore`,fday:(a,n)=>`${a} in ${n} ${n==1?'share':'shares'}`,fbought:a=>a+' bought',
+ fline:(n,p,x)=>`By ${n} mutual ${n==1?'fund':'funds'}, at ${p} a share.`+(x==null?'':` That is ${x<1?'less than 1%':'about '+Math.round(x)+'%'} of the company.`),fagain:(d,a)=>`Mutual funds also bought it on ${d}, for ${a}.`,fwho:'Who bought',fearlier:'Earlier days',folder:'Show older deals',
+ fhow:'How this list is made',ffoot:'This is a list of what mutual funds bought, not advice to buy. We have not tested whether buying a share after a fund buys it makes money.',
+ frules:[['What is a mutual fund?','It collects money from many people and invests it for them, often in shares.'],
+  ['Which deals are here','NSE names the buyer only in big deals: when someone buys more than 0.5% of a company in one day, or uses the special trading window for very large deals. Funds also buy in smaller amounts, and those do not show here.'],
+  ['What we leave out','If the same fund bought and sold the same share on the same day, we leave it out. Often that only moves shares between its own schemes.'],
+  ['When it changes','NSE gives out these deals after the market closes on each trading day. By then the price may already have moved. We keep each deal here for 90 days.']],
+ title:'Khabri',refresh:'Refresh',newer:'A newer update should be ready.',latest:'Show the latest',earlier:'Earlier lists',date:'Date',stock:'Stock',news:'News',left:'News we looked at but did not add',
  foot1:"This is a list of stocks to watch, not advice to buy. When we tested news like this on past prices, buying as soon as the market opened did not make money on average.",
  foot2:"We look for news every day at about 8:50 AM, 12 noon, 4 PM, 7 PM, 9 PM and midnight, India time. Prices on this page change only at those times. If the page has been open for a while, press Refresh. For the price right now, use \"See the live price\".",
  loading:'Loading the list…',failed:'The list could not be loaded',retry:'Check your internet connection, then press Refresh.',
@@ -142,7 +157,15 @@ en:{title:'Khabri',refresh:'Refresh',newer:'A newer update should be ready.',lat
  nowhead:'What is going on now',recent:'Recent announcements',norecent:'No big news from the company in the last three months.',money:'Sales and profit',readres:'Read the results',studied:t=>`We last studied this share on ${t}`,
  star:n=>`Star this news: ${n}`,starred:'Starred. To see it later, open ☰ and touch Starred news.',unstarred:'Star removed.',nostar:'Could not save the star. Please try again.',stars:n=>'Starred news: '+n,nostars:'No starred news yet',starhow:'Touch the star beside any news to keep it here.',starkept:'The newest star comes first. Stars are saved only on this phone.',back:'‹ Back to the list',
  copy:n=>`Copy the share's symbol ${n}`,copied:n=>`Copied: ${n}`,nocopy:'Could not copy. Please type the symbol in your share app.',prev:'Earlier list',nxt:'Later list',pick:'List date'},
-hi:{title:'खबरी',refresh:'ताज़ा करें',newer:'नई जानकारी आ चुकी होगी।',latest:'नई सूची देखें',earlier:'पुरानी सूचियाँ',date:'तारीख',stock:'शेयर',news:'खबर',left:'जो खबरें देखीं, पर सूची में नहीं जोड़ीं',
+hi:{tabnews:'कंपनियों की खबरें',tabfunds:'म्यूचुअल फंड के सौदे',fhead:'म्यूचुअल फंड ने ये शेयर खरीदे',fintro:'यहाँ सिर्फ वे बड़े सौदे हैं, जिनमें NSE खरीदने वाले का नाम बताता है। म्यूचुअल फंड के खरीदने का मतलब यह नहीं कि भाव बढ़ेगा।',
+ fnone:x=>`${x} के बड़े सौदों में म्यूचुअल फंड की कोई नई खरीद नहीं मिली। सबसे नए सौदे नीचे हैं।`,fchecked:x=>`हमने पिछली बार ${x} देखा।`,crores:n=>`₹${n} करोड़`,fday:(a,n)=>`${n} ${n==1?'कंपनी':'कंपनियों'} के ${a} के शेयर`,fbought:a=>a+' के शेयर खरीदे',
+ fline:(n,p,x)=>`${n} म्यूचुअल फंड ने खरीदे, एक शेयर ${p} में।`+(x==null?'':` यह कंपनी के ${x<1?'1% से भी कम':'लगभग '+Math.round(x)+'%'} शेयर हैं।`),fagain:(d,a)=>`म्यूचुअल फंड ने ${d} को भी इसके ${a} के शेयर खरीदे थे।`,fwho:'किसने खरीदे',fearlier:'पिछले दिन',folder:'और पुराने सौदे दिखाएँ',
+ fhow:'यह सूची कैसे बनती है',ffoot:'यह सिर्फ बताता है कि म्यूचुअल फंड ने क्या खरीदा, यह खरीदने की सलाह नहीं है। फंड के खरीदने के बाद वही शेयर खरीदने से फ़ायदा होता है या नहीं, यह हमने नहीं जाँचा है।',
+ frules:[['म्यूचुअल फंड क्या है?','यह बहुत से लोगों का पैसा इकट्ठा करके उनके लिए लगाता है, अक्सर शेयरों में।'],
+  ['इसमें कौन से सौदे हैं','NSE खरीदने वाले का नाम सिर्फ बड़े सौदों में बताता है: जब कोई एक दिन में कंपनी के 0.5% से ज़्यादा शेयर खरीदे, या बहुत बड़े सौदों के लिए रखे गए खास समय में खरीदे। फंड कम मात्रा में भी खरीदते हैं, वे सौदे यहाँ नहीं दिखते।'],
+  ['हम क्या छोड़ देते हैं','अगर एक ही फंड ने एक ही दिन वही शेयर खरीदा भी और बेचा भी, तो हम उसे नहीं दिखाते। अक्सर इसमें शेयर सिर्फ उसी फंड की एक योजना से दूसरी में जाते हैं।'],
+  ['यह कब बदलती है','NSE ये सौदे हर कारोबारी दिन बाज़ार बंद होने के बाद बताता है। तब तक भाव बदल चुका हो सकता है। हर सौदा यहाँ 90 दिन तक रहता है।']],
+ title:'खबरी',refresh:'ताज़ा करें',newer:'नई जानकारी आ चुकी होगी।',latest:'नई सूची देखें',earlier:'पुरानी सूचियाँ',date:'तारीख',stock:'शेयर',news:'खबर',left:'जो खबरें देखीं, पर सूची में नहीं जोड़ीं',
  foot1:'यह सिर्फ नज़र रखने के लिए शेयरों की सूची है, खरीदने की सलाह नहीं। हमने पुराने भावों पर ऐसी खबरों को जाँचा, तो बाज़ार खुलते ही खरीदने से औसतन फ़ायदा नहीं हुआ।',
  foot2:'हम रोज़ लगभग सुबह 8:50, दोपहर 12, शाम 4, शाम 7, रात 9 और रात 12 बजे खबरें देखते हैं। इस पेज पर भाव भी इन्हीं समय बदलते हैं। अगर पेज काफी देर से खुला है, तो "ताज़ा करें" दबाएँ। इस समय का भाव जानने के लिए "अभी का भाव देखें" दबाएँ।',
  loading:'सूची खुल रही है…',failed:'सूची नहीं खुल पाई',retry:'अपना इंटरनेट देखें, फिर "ताज़ा करें" दबाएँ।',
@@ -455,8 +478,32 @@ function askedCard(a){
 <dl><div><dt>${t.money}</dt><dd class="bits"><div>${e(tr(a,'results'))}${a.results_link?`<br><a href="${url(a.results_link)}" target="_blank" rel="noopener">${t.readres}</a>`:''}</div></dd></div><div><dt>${t.care}</dt><dd>${e(tr(a,'catch'))}</dd></div><div><dt>${t.next}</dt><dd>${e(tr(a,'watch'))}</dd></div></dl>
 <p class="meta"><span>${t.studied(when(a.checked_at))}</span></p></article>`;
 }
+// The second tab: shares that mutual funds bought in big deals. funds.py makes the list and explains its rules.
+let buying=false,older=false; // the tab is open; deals over 30 days old are showing
+const crs=n=>t.crores(Math.round(n).toLocaleString('en-IN'));
+function fundCard(x){
+ const b=D.funds.deals.find(y=>y.symbol==x.symbol&&y.date<x.date);
+ return `<article class="fund"><div><h3>${e(x.name)}</h3>${code(x.symbol)}<p class="amt">${e(t.fbought(crs(x.cr)))}</p><p>${e(t.fline(x.funds.length,rs(x.price),x.part))}</p>${b?`<p class="again">${e(t.fagain(dt(b.date),crs(b.cr)))}</p>`:''}</div>
+<div><b>${t.fwho}</b><ul class="who">${x.funds.map(([n,v])=>`<li><span>${e(n)}</span><b>${e(crs(v))}</b></li>`).join('')}</ul></div></article>`;
+}
+function drawFunds(){
+ const F=D.funds,by=new Map();for(const x of F.deals)by.set(x.date,[...by.get(x.date)||[],x]);
+ const [first,...rest]=[...by],total=A=>crs(sum(A.map(x=>x.cr))),edge=new Date(Date.parse((D.checked||first[0]).slice(0,10))-30*864e5).toISOString().slice(0,10);
+ const row=([d,A])=>`<details><summary><span><b>${e(dt(d))}: ${e(total(A))}</b>${e(A.map(x=>x.name.replace(/ \(.*/,'')).join(', '))}</span></summary>${A.map(fundCard).join('')}</details>`;
+ const near=rest.filter(x=>x[0]>=edge),far=rest.filter(x=>x[0]<edge);
+ $('find').textContent=t.fhead;$('when').textContent=t.fintro+(D.checked?' '+t.fchecked(when(D.checked,t.at)):'');
+ $('funds').innerHTML=`<p id="nobuy">${F.through>first[0]?e(t.fnone(dt(F.through))):''}</p><h2>${e(dt(first[0],1))}</h2><p>${e(t.fday(total(first[1]),first[1].length))}</p>${first[1].map(fundCard).join('')}
+${rest.length?`<h2 class="then">${t.fearlier}</h2>`:''}${near.map(row).join('')}${far.length?`<div id="far"${older?'':' hidden'}>${far.map(row).join('')}</div>${older?'':`<button type="button" id="older">${t.folder}</button>`}`:''}`;
+}
 function show(){
- for(const i of['past','how','outs','meaning'])$(i).hidden=!!starred;
+ const any=!!D.funds?.deals?.length,F=any&&buying&&!starred&&!looking&&!minding;
+ $('tabs').hidden=!any||!!starred||looking||minding;$('tab-news').setAttribute('aria-pressed',!F);$('tab-funds').setAttribute('aria-pressed',F);
+ for(const i of['funds','fundhow','fundfoot'])$(i).hidden=!F;
+ for(const i of['prev','day','next'])$(i).hidden=F;
+ for(const x of document.querySelectorAll('[data-t^=foot]'))x.hidden=F;
+ $('again').href=$('latest').href=PAGE+'#'+lang+(F?'-funds':'');
+ for(const i of['past','how','outs','meaning'])$(i).hidden=!!starred||F;
+ if(F){for(const i of['stocks','asked','look','mylist','back'])$(i).hidden=true;drawFunds();return}
  if(looking||minding)for(const i of['past','how','outs','meaning','stocks','asked'])$(i).hidden=true;
  $('back').hidden=!starred&&!looking&&!minding;$('back').textContent=back?t.backmine:t.back;$('look').hidden=!looking;$('mylist').hidden=!minding;
  if(minding){drawMine();return}
@@ -484,14 +531,15 @@ function past(){
  $('sum').textContent=t.empty;
  $('old').tBodies[0].innerHTML=R.map(x=>`<tr><td><button class="day" data-i="${x.i}">${dt(x.d)}</button></td><td><b>${e(x.s.name)}</b></td><td>${e(tr(x.s,'news'))}</td></tr>`).join('');
 }
-// The address keeps the language and day: #hi, #en, #2026-12-24 or #hi-2026-12-24.
+// The address keeps the language, day and tab: #hi, #en, #2026-12-24, #hi-2026-12-24 or #hi-funds.
 let failed=false;
-const tag=()=>{const d=D&&at>0?D.lists[at].date:'';return '#'+(lang=='hi'?'hi':'en')+(d?'-'+d:'')};
+const tag=()=>{const d=buying?'funds':D&&at>0?D.lists[at].date:'';return '#'+(lang=='hi'?'hi':'en')+(d?'-'+d:'')};
 function words(){
  t=T[lang];document.documentElement.lang=lang;
  for(const x of document.querySelectorAll('[data-t]'))x.textContent=t[x.dataset.t];
  for(const l of['en','hi'])$('to-'+l).setAttribute('aria-pressed',l==lang);
  $('rules').innerHTML=t.rules.map(([a,b])=>`<div><dt>${e(a)}</dt><dd>${e(b)}</dd></div>`).join('');
+ $('fundrules').innerHTML=t.frules.map(([a,b])=>`<div><dt>${e(a)}</dt><dd>${e(b)}</dd></div>`).join('');
  $('prev').setAttribute('aria-label',t.prev);$('next').setAttribute('aria-label',t.nxt);$('day').setAttribute('aria-label',t.pick);
  $('again').href=$('latest').href=PAGE+'#'+lang;
  if(D){$('day').innerHTML=D.lists.map((l,i)=>`<option value="${i}">${dt(l.date,1)}</option>`).join('');past();show()}
@@ -502,7 +550,7 @@ const go=i=>{if(starred||looking||minding){starred=null;looking=minding=back=fal
 const pick=l=>{lang=l;try{localStorage.setItem('watchlist-lang',l)}catch{}words();keep()};
 function route(){
  const h=location.hash.slice(1),l=/^(en|hi)(-|$)/.exec(h)?.[1],d=/\d{4}-\d\d-\d\d$/.exec(h)?.[0];
- if(l)lang=l;
+ if(l)lang=l;buying=/(^|-)funds$/.test(h);
  if(D){const i=D.lists.findIndex(x=>x.date==d);at=i<0?0:i}
  words();
 }
@@ -511,6 +559,8 @@ route();
 fetch('data.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{D=d;route();const y=new URLSearchParams(location.search).get('share');if(y&&window.khabriSearch)openLook(y)})
  .catch(()=>{failed=true;words();for(const i of['stocks','asked','past','outs'])$(i).hidden=true});
 $('to-en').onclick=()=>pick('en');$('to-hi').onclick=()=>pick('hi');
+const turnTo=on=>{buying=on;keep();show();scrollTo(0,0)};
+$('tab-news').onclick=()=>turnTo(false);$('tab-funds').onclick=()=>turnTo(true);
 $('day').onchange=ev=>go(+ev.target.value);$('prev').onclick=()=>go(at+1);$('next').onclick=()=>go(at-1);
 $('old').onclick=ev=>{const b=ev.target.closest('.day');if(b){go(+b.dataset.i);scrollTo(0,0)}};
 let off;
@@ -522,7 +572,8 @@ $('hits').onclick=ev=>{const b=ev.target.closest('button');if(b)look(b.dataset.y
 $('mylist').onclick=ev=>{const b=ev.target.closest('button');if(!b)return;if(b.dataset.add)openLook();else openLook(b.dataset.y)};
 $('share').addEventListener('click',ev=>{const k=ev.target.closest('[data-mine]');if(k){const y=k.dataset.mine,on=!own()[y];if(on&&Object.keys(own()).length>=30)toast(t.full);else toast(!App.setMine(y,found.name,found.series,on)?t.nokeep:on?t.kept:t.dropped);window.khabriCount?.();drawShare();return}
  const b=ev.target.closest('[data-ask]');if(!b)return;if(!App.ask(b.dataset.ask,found.name))toast(t.askno);drawShare()});
-$('stocks').onclick=$('askedlist').onclick=$('look').onclick=async ev=>{
+$('funds').addEventListener('click',ev=>{if(ev.target.id!='older')return;older=true;$('far').hidden=false;$('far').querySelector('summary').focus({preventScroll:true});ev.target.remove()});
+$('stocks').onclick=$('funds').onclick=$('askedlist').onclick=$('look').onclick=async ev=>{
  const g=ev.target.closest('button.badges');
  if(g){const x=(g.closest('article')||$('share')).querySelector('.tagged');x.scrollIntoView({block:'start'});x.focus({preventScroll:true});return}
  const r=ev.target.closest('.star');

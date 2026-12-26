@@ -2061,5 +2061,970 @@
     "cost": "unknown"
    }
   }
- ]
+ ],
+ "funds": {
+  "through": "2026-12-24",
+  "deals": [
+   {
+    "date": "2026-12-23",
+    "symbol": "RPEL",
+    "name": "Raghav Productivity Enhancers",
+    "cr": 35.0,
+    "price": 1720.0,
+    "part": 0.44,
+    "funds": [
+     [
+      "WhiteOak Capital",
+      35.0
+     ]
+    ]
+   },
+   {
+    "date": "2026-12-22",
+    "symbol": "SYRMA",
+    "name": "Syrma SGS Technology",
+    "cr": 710.6,
+    "price": 1614.0,
+    "part": 2.28,
+    "funds": [
+     [
+      "SBI",
+      710.6
+     ]
+    ]
+   },
+   {
+    "date": "2026-12-18",
+    "symbol": "LENSKART",
+    "name": "Lenskart Solutions",
+    "cr": 415.4,
+    "price": 710.0,
+    "part": null,
+    "funds": [
+     [
+      "Axis",
+      92.3
+     ],
+     [
+      "Kotak Mahindra",
+      67.5
+     ],
+     [
+      "SBI",
+      59.6
+     ],
+     [
+      "Aditya Birla Sun Life",
+      49.7
+     ],
+     [
+      "HDFC",
+      49.7
+     ],
+     [
+      "UTI",
+      49.7
+     ],
+     [
+      "Edelweiss",
+      46.9
+     ]
+    ]
+   },
+   {
+    "date": "2026-12-18",
+    "symbol": "SAMBHV",
+    "name": "Sambhv Steel Tubes",
+    "cr": 27.6,
+    "price": 184.0,
+    "part": 0.51,
+    "funds": [
+     [
+      "Mahindra Manulife",
+      27.6
+     ]
+    ]
+   },
+   {
+    "date": "2026-12-17",
+    "symbol": "HONASA",
+    "name": "Honasa Consumer",
+    "cr": 1210.0,
+    "price": 512.06,
+    "part": 7.24,
+    "funds": [
+     [
+      "Motilal Oswal",
+      724.9
+     ],
+     [
+      "Mirae Asset",
+      110.0
+     ],
+     [
+      "SBI",
+      100.0
+     ],
+     [
+      "Franklin Templeton",
+      100.0
+     ],
+     [
+      "ICICI Prudential",
+      75.0
+     ],
+     [
+      "Baroda BNP Paribas",
+      25.0
+     ],
+     [
+      "WhiteOak Capital",
+      25.0
+     ],
+     [
+      "Aditya Birla Sun Life",
+      25.0
+     ],
+     [
+      "HSBC",
+      25.0
+     ]
+    ]
+   },
+   {
+    "date": "2026-12-17",
+    "symbol": "GRINFRA",
+    "name": "G R Infraprojects",
+    "cr": 60.1,
+    "price": 716.5,
+    "part": 0.87,
+    "funds": [
+     [
+      "ICICI Prudential",
+      60.1
+     ]
+    ]
+   },
+   {
+    "date": "2026-12-16",
+    "symbol": "SANSERA",
+    "name": "Sansera Engineering",
+    "cr": 1620.0,
+    "price": 5400.0,
+    "part": 4.8,
+    "funds": [
+     [
+      "SBI",
+      650.1
+     ],
+     [
+      "Kotak Mahindra",
+      545.0
+     ],
+     [
+      "HDFC",
+      400.0
+     ],
+     [
+      "Nippon India",
+      25.0
+     ]
+    ]
+   },
+   {
+    "date": "2026-12-14",
+    "symbol": "POONAWALLA",
+    "name": "Poonawalla Fincorp",
+    "cr": 51.8,
+    "price": 505.0,
+    "part": 0.11,
+    "funds": [
+     [
+      "Kotak Mahindra",
+      51.8
+     ]
+    ]
+   },
+   {
+    "date": "2026-12-10",
+    "symbol": "MPHASIS",
+    "name": "Mphasis",
+    "cr": 2001.5,
+    "price": 2450.1,
+    "part": 4.27,
+    "funds": [
+     [
+      "ICICI Prudential",
+      654.9
+     ],
+     [
+      "Edelweiss",
+      399.4
+     ],
+     [
+      "Tata",
+      365.1
+     ],
+     [
+      "Sundaram",
+      298.9
+     ],
+     [
+      "Kotak Mahindra",
+      107.8
+     ],
+     [
+      "HDFC",
+      100.0
+     ],
+     [
+      "Quant",
+      49.7
+     ],
+     [
+      "Invesco",
+      25.7
+     ]
+    ]
+   },
+   {
+    "date": "2026-12-10",
+    "symbol": "MEESHO",
+    "name": "Meesho",
+    "cr": 149.8,
+    "price": 266.51,
+    "part": 0.12,
+    "funds": [
+     [
+      "Axis",
+      49.9
+     ],
+     [
+      "HDFC",
+      49.9
+     ],
+     [
+      "Kotak Mahindra",
+      25.0
+     ],
+     [
+      "Motilal Oswal",
+      25.0
+     ]
+    ]
+   },
+   {
+    "date": "2026-12-09",
+    "symbol": "PAYTM",
+    "name": "Paytm (One 97 Communications)",
+    "cr": 305.4,
+    "price": 1709.15,
+    "part": 0.28,
+    "funds": [
+     [
+      "Edelweiss",
+      92.5
+     ],
+     [
+      "Kotak Mahindra",
+      92.5
+     ],
+     [
+      "ICICI Prudential",
+      46.3
+     ],
+     [
+      "UTI",
+      46.3
+     ],
+     [
+      "Aditya Birla Sun Life",
+      27.8
+     ]
+    ]
+   },
+   {
+    "date": "2026-12-09",
+    "symbol": "BLACKBUCK",
+    "name": "BlackBuck",
+    "cr": 136.3,
+    "price": 505.0,
+    "part": 1.45,
+    "funds": [
+     [
+      "SBI",
+      136.3
+     ]
+    ]
+   },
+   {
+    "date": "2026-12-08",
+    "symbol": "SHILPAMED",
+    "name": "Shilpa Medicare",
+    "cr": 150.2,
+    "price": 896.0,
+    "part": 0.86,
+    "funds": [
+     [
+      "HDFC",
+      150.2
+     ]
+    ]
+   },
+   {
+    "date": "2026-12-04",
+    "symbol": "CORONA",
+    "name": "Corona Remedies",
+    "cr": 256.2,
+    "price": 2216.5,
+    "part": 1.89,
+    "funds": [
+     [
+      "HDFC",
+      256.2
+     ]
+    ]
+   },
+   {
+    "date": "2026-12-03",
+    "symbol": "SURAKSHA",
+    "name": "Suraksha Diagnostic",
+    "cr": 22.8,
+    "price": 285.0,
+    "part": 1.54,
+    "funds": [
+     [
+      "Aditya Birla Sun Life",
+      22.8
+     ]
+    ]
+   },
+   {
+    "date": "2026-12-02",
+    "symbol": "MEESHO",
+    "name": "Meesho",
+    "cr": 730.4,
+    "price": 256.0,
+    "part": 0.62,
+    "funds": [
+     [
+      "Motilal Oswal",
+      400.0
+     ],
+     [
+      "Invesco",
+      100.1
+     ],
+     [
+      "HDFC",
+      60.2
+     ],
+     [
+      "Mirae Asset",
+      60.2
+     ],
+     [
+      "Edelweiss",
+      59.9
+     ],
+     [
+      "Baroda BNP Paribas",
+      25.0
+     ],
+     [
+      "Kotak Mahindra",
+      25.0
+     ]
+    ]
+   },
+   {
+    "date": "2026-12-02",
+    "symbol": "PAYTM",
+    "name": "Paytm (One 97 Communications)",
+    "cr": 349.7,
+    "price": 1761.6,
+    "part": 0.31,
+    "funds": [
+     [
+      "Kotak Mahindra",
+      149.9
+     ],
+     [
+      "ICICI Prudential",
+      99.9
+     ],
+     [
+      "Tata",
+      99.9
+     ]
+    ]
+   },
+   {
+    "date": "2026-12-02",
+    "symbol": "CMSINFO",
+    "name": "CMS Info Systems",
+    "cr": 16.7,
+    "price": 207.5,
+    "part": 0.5,
+    "funds": [
+     [
+      "HDFC",
+      16.7
+     ]
+    ]
+   },
+   {
+    "date": "2026-12-01",
+    "symbol": "CORONA",
+    "name": "Corona Remedies",
+    "cr": 450.4,
+    "price": 2216.47,
+    "part": 3.32,
+    "funds": [
+     [
+      "Axis",
+      270.4
+     ],
+     [
+      "Invesco",
+      100.0
+     ],
+     [
+      "Mahindra Manulife",
+      50.0
+     ],
+     [
+      "Union",
+      30.0
+     ]
+    ]
+   },
+   {
+    "date": "2026-11-30",
+    "symbol": "ITCHOTELS",
+    "name": "ITC Hotels",
+    "cr": 1599.2,
+    "price": 181.0,
+    "part": 4.24,
+    "funds": [
+     [
+      "Franklin Templeton",
+      400.0
+     ],
+     [
+      "Motilal Oswal",
+      375.0
+     ],
+     [
+      "SBI",
+      229.2
+     ],
+     [
+      "Edelweiss",
+      125.0
+     ],
+     [
+      "Sundaram",
+      125.0
+     ],
+     [
+      "Tata",
+      70.0
+     ],
+     [
+      "ICICI Prudential",
+      50.0
+     ],
+     [
+      "Mirae Asset",
+      50.0
+     ],
+     [
+      "Aditya Birla Sun Life",
+      25.0
+     ],
+     [
+      "Axis",
+      25.0
+     ],
+     [
+      "Bajaj Finserv",
+      25.0
+     ],
+     [
+      "Bandhan",
+      25.0
+     ],
+     [
+      "Baroda BNP Paribas",
+      25.0
+     ],
+     [
+      "Kotak Mahindra",
+      25.0
+     ],
+     [
+      "Mahindra Manulife",
+      25.0
+     ]
+    ]
+   },
+   {
+    "date": "2026-11-27",
+    "symbol": "IGIL",
+    "name": "International Gemological Institute",
+    "cr": 125.1,
+    "price": 417.0,
+    "part": 0.69,
+    "funds": [
+     [
+      "Old Bridge",
+      100.1
+     ],
+     [
+      "WhiteOak Capital",
+      25.0
+     ]
+    ]
+   },
+   {
+    "date": "2026-11-26",
+    "symbol": "SCHAEFFLER",
+    "name": "Schaeffler India",
+    "cr": 2593.6,
+    "price": 3493.0,
+    "part": 4.75,
+    "funds": [
+     [
+      "ICICI Prudential",
+      599.0
+     ],
+     [
+      "SBI",
+      503.0
+     ],
+     [
+      "Mirae Asset",
+      349.3
+     ],
+     [
+      "DSP",
+      244.5
+     ],
+     [
+      "Sundaram",
+      167.7
+     ],
+     [
+      "WhiteOak Capital",
+      148.5
+     ],
+     [
+      "Nippon India",
+      139.7
+     ],
+     [
+      "UTI",
+      118.8
+     ],
+     [
+      "Aditya Birla Sun Life",
+      118.8
+     ],
+     [
+      "Edelweiss",
+      104.8
+     ],
+     [
+      "Tata",
+      69.9
+     ],
+     [
+      "Baroda BNP Paribas",
+      29.7
+     ]
+    ]
+   },
+   {
+    "date": "2026-11-26",
+    "symbol": "AMAGI",
+    "name": "Amagi Media Labs",
+    "cr": 184.3,
+    "price": 554.0,
+    "part": 1.49,
+    "funds": [
+     [
+      "Aditya Birla Sun Life",
+      184.3
+     ]
+    ]
+   },
+   {
+    "date": "2026-11-26",
+    "symbol": "ALKEM",
+    "name": "Alkem Laboratories",
+    "cr": 144.6,
+    "price": 5075.0,
+    "part": 0.24,
+    "funds": [
+     [
+      "HDFC",
+      48.2
+     ],
+     [
+      "ICICI Prudential",
+      48.2
+     ],
+     [
+      "Nippon India",
+      48.2
+     ]
+    ]
+   },
+   {
+    "date": "2026-11-25",
+    "symbol": "MEDANTA",
+    "name": "Global Health (Medanta hospitals)",
+    "cr": 693.0,
+    "price": 1460.0,
+    "part": 1.77,
+    "funds": [
+     [
+      "HDFC",
+      568.0
+     ],
+     [
+      "WhiteOak Capital",
+      50.0
+     ],
+     [
+      "SBI",
+      50.0
+     ],
+     [
+      "Canara Robeco",
+      25.0
+     ]
+    ]
+   },
+   {
+    "date": "2026-11-18",
+    "symbol": "NEOGEN",
+    "name": "Neogen Chemicals",
+    "cr": 139.0,
+    "price": 2780.0,
+    "part": 1.66,
+    "funds": [
+     [
+      "Invesco",
+      139.0
+     ]
+    ]
+   },
+   {
+    "date": "2026-11-17",
+    "symbol": "GROWW",
+    "name": "Groww (Billionbrains Garage Ventures)",
+    "cr": 474.1,
+    "price": 219.0,
+    "part": 0.35,
+    "funds": [
+     [
+      "Kotak Mahindra",
+      448.9
+     ],
+     [
+      "Tata",
+      25.2
+     ]
+    ]
+   },
+   {
+    "date": "2026-11-17",
+    "symbol": "ALKEM",
+    "name": "Alkem Laboratories",
+    "cr": 301.9,
+    "price": 5050.0,
+    "part": 0.5,
+    "funds": [
+     [
+      "ICICI Prudential",
+      90.0
+     ],
+     [
+      "DSP",
+      80.9
+     ],
+     [
+      "Nippon India",
+      80.9
+     ],
+     [
+      "HDFC",
+      50.0
+     ]
+    ]
+   },
+   {
+    "date": "2026-11-17",
+    "symbol": "HAPPYFORGE",
+    "name": "Happy Forgings",
+    "cr": 71.9,
+    "price": 1845.0,
+    "part": 0.41,
+    "funds": [
+     [
+      "Axis",
+      46.9
+     ],
+     [
+      "Edelweiss",
+      25.0
+     ]
+    ]
+   },
+   {
+    "date": "2026-11-13",
+    "symbol": "MEESHO",
+    "name": "Meesho",
+    "cr": 293.0,
+    "price": 246.75,
+    "part": 0.26,
+    "funds": [
+     [
+      "Motilal Oswal",
+      129.5
+     ],
+     [
+      "Aditya Birla Sun Life",
+      103.6
+     ],
+     [
+      "HDFC",
+      34.8
+     ],
+     [
+      "Edelweiss",
+      25.0
+     ]
+    ]
+   },
+   {
+    "date": "2026-11-11",
+    "symbol": "CPPLUS",
+    "name": "Aditya Infotech (CP Plus)",
+    "cr": 581.7,
+    "price": 4140.0,
+    "part": 1.15,
+    "funds": [
+     [
+      "Motilal Oswal",
+      349.0
+     ],
+     [
+      "Kotak Mahindra",
+      232.7
+     ]
+    ]
+   },
+   {
+    "date": "2026-11-06",
+    "symbol": "ALIVUS",
+    "name": "Alivus Life Sciences",
+    "cr": 147.1,
+    "price": 1370.0,
+    "part": 0.87,
+    "funds": [
+     [
+      "Bandhan",
+      117.3
+     ],
+     [
+      "Helios",
+      29.8
+     ]
+    ]
+   },
+   {
+    "date": "2026-11-03",
+    "symbol": "SFCTECH",
+    "name": "SFC Environmental Technologies",
+    "cr": 25.7,
+    "price": 426.1,
+    "part": 0.62,
+    "funds": [
+     [
+      "Trust",
+      25.7
+     ]
+    ]
+   },
+   {
+    "date": "2026-11-02",
+    "symbol": "EDELALTS",
+    "name": "EAAA India Alternatives",
+    "cr": 135.4,
+    "price": 1679.75,
+    "part": 1.25,
+    "funds": [
+     [
+      "HDFC",
+      135.4
+     ]
+    ]
+   },
+   {
+    "date": "2026-11-02",
+    "symbol": "MOBIKWIK",
+    "name": "One Mobikwik Systems",
+    "cr": 15.5,
+    "price": 225.13,
+    "part": 0.87,
+    "funds": [
+     [
+      "Bank of India",
+      15.5
+     ]
+    ]
+   },
+   {
+    "date": "2026-10-30",
+    "symbol": "SAGILITY",
+    "name": "Sagility",
+    "cr": 150.0,
+    "price": 42.75,
+    "part": 0.75,
+    "funds": [
+     [
+      "ICICI Prudential",
+      150.0
+     ]
+    ]
+   },
+   {
+    "date": "2026-10-30",
+    "symbol": "SWIGGY",
+    "name": "Swiggy",
+    "cr": 76.9,
+    "price": 180.65,
+    "part": 0.15,
+    "funds": [
+     [
+      "Nippon India",
+      50.0
+     ],
+     [
+      "Aditya Birla Sun Life",
+      27.0
+     ]
+    ]
+   },
+   {
+    "date": "2026-10-23",
+    "symbol": "SMT",
+    "name": "Sahajanand Medical Technologies",
+    "cr": 134.3,
+    "price": 372.21,
+    "part": 3.55,
+    "funds": [
+     [
+      "Invesco",
+      134.3
+     ]
+    ]
+   },
+   {
+    "date": "2026-10-23",
+    "symbol": "TONBO",
+    "name": "Tonbo Imaging India",
+    "cr": 117.7,
+    "price": 1177.32,
+    "part": 1.75,
+    "funds": [
+     [
+      "HDFC",
+      117.7
+     ]
+    ]
+   },
+   {
+    "date": "2026-10-08",
+    "symbol": "MOBIKWIK",
+    "name": "One Mobikwik Systems",
+    "cr": 10.8,
+    "price": 240.48,
+    "part": 0.57,
+    "funds": [
+     [
+      "Bank of India",
+      10.8
+     ]
+    ]
+   },
+   {
+    "date": "2026-09-29",
+    "symbol": "BSE",
+    "name": "BSE",
+    "cr": 1677.6,
+    "price": 3200.0,
+    "part": 1.29,
+    "funds": [
+     [
+      "UTI",
+      868.1
+     ],
+     [
+      "Nippon India",
+      809.5
+     ]
+    ]
+   },
+   {
+    "date": "2026-09-29",
+    "symbol": "AXISCADES",
+    "name": "Axiscades Technologies",
+    "cr": 414.3,
+    "price": 1824.0,
+    "part": 5.31,
+    "funds": [
+     [
+      "Kotak Mahindra",
+      380.0
+     ],
+     [
+      "Abakkus",
+      34.3
+     ]
+    ]
+   },
+   {
+    "date": "2026-09-29",
+    "symbol": "HONASA",
+    "name": "Honasa Consumer",
+    "cr": 150.0,
+    "price": 450.0,
+    "part": 1.02,
+    "funds": [
+     [
+      "Franklin Templeton",
+      150.0
+     ]
+    ]
+   },
+   {
+    "date": "2026-09-29",
+    "symbol": "CENTUM",
+    "name": "Centum Electronics",
+    "cr": 51.5,
+    "price": 4928.89,
+    "part": 0.71,
+    "funds": [
+     [
+      "Motilal Oswal",
+      51.5
+     ]
+    ]
+   }
+  ]
+ }
 }
