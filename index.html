@@ -59,7 +59,7 @@ ul{margin:6px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:r
 footer{color:var(--soft);font-size:15px}footer p+p{margin-top:8px}
 #tabs{padding-top:16px;padding-bottom:0}#tabs div{display:grid;grid-template-columns:1fr 1fr;gap:4px;max-width:560px;padding:4px;border-radius:10px;background:#e8edfd}#tabs button{min-height:48px;padding:4px 8px;border:0;border-radius:7px;background:none;color:var(--ink);font:500 16px/1.3 Inter,"Noto Sans Devanagari",sans-serif;cursor:pointer}#tabs button[aria-pressed=true]{background:var(--blue);color:#fff;font-weight:600}
 article.fund{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.fund .again{margin-top:10px;font-weight:600;color:var(--care)}#funds .who{display:block;margin:4px 0 0}.who li{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--line)}.who li:last-child{border:0}.who b{flex:none;font-weight:600;font-variant-numeric:tabular-nums}
-#nobuy{margin-bottom:20px;padding:14px 16px;border-radius:8px;background:#f2f4f8}#nobuy:empty{display:none}#funds h2+p{margin-top:4px;color:var(--soft)}#funds h2.then{margin:36px 0 10px}
+#quiet{padding-top:16px;padding-bottom:0}#quiet div{max-width:760px;padding:14px 16px;border-radius:10px;background:#e8edfd}#quiet div+div{margin-top:10px}#quiet b{font-size:18px;font-weight:600}#quiet p{margin-top:6px}#quiet+#top{padding-top:22px}#funds h2+p{margin-top:4px;color:var(--soft)}#funds h2.then{margin:36px 0 10px}
 #funds details{border-top:1px solid var(--line)}#funds summary{min-height:64px;padding:10px 0;font:inherit;line-height:1.4;gap:14px}#funds summary b{display:block;color:var(--ink);font-weight:600;font-size:17px}#funds summary span{color:var(--soft)}#funds summary::before{flex:none;font-size:24px}#funds details article{margin:4px 0 18px}#older{width:100%;max-width:560px;min-height:52px;margin-top:18px;border:1px solid #8b92a6;border-radius:8px;background:#fff;color:var(--blue);font:600 17px Inter,"Noto Sans Devanagari",sans-serif;cursor:pointer}
 [hidden]{display:none!important}
 @media(max-width:1100px){article{grid-template-columns:minmax(0,1fr) minmax(0,1.3fr)}article dl{grid-column:1/-1;grid-template-columns:1fr 1fr;gap:16px 36px}}
@@ -72,6 +72,7 @@ article,article.fund,article dl{grid-template-columns:minmax(0,1fr)}article{padd
 <div class="band" id="tabs" hidden><div role="group" aria-label="Khabri"><button type="button" id="tab-news" aria-pressed="true" data-t="tabnews">Company news</button><button type="button" id="tab-funds" aria-pressed="false" data-t="tabfunds">Mutual fund deals</button></div></div>
 <main>
 <div class="band" id="stale" role="status" hidden><p data-t="newer">A newer update should be ready.</p><a id="latest" href="https://claude.ai/artifact/QAYcabFzdGCPN5hBJAqJf7" target="_blank" rel="noopener" data-t="latest">Show the latest</a></div>
+<section class="band" id="quiet" hidden></section>
 <section class="band" id="top"><button id="back" hidden>Back to the list</button><h2 id="find">Loading the list…</h2><p id="when"></p><p id="meaning" data-t="meaning">"News strength" describes the news itself. It does not say whether the price will rise.</p></section>
 <section class="band" id="mylist" hidden></section>
 <section class="band" id="look" hidden><form><input id="q" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"></form><div id="hits"></div><div id="share" aria-live="polite"></div></section>
@@ -95,7 +96,9 @@ const url=u=>/^https:\/\//.test(u)?e(u):'#';
 const rs=n=>'₹'+Number(n).toLocaleString('en-IN',{minimumFractionDigits:2,maximumFractionDigits:2});
 const T={
 en:{tabnews:'Company news',tabfunds:'Mutual fund deals',fhead:'Shares that mutual funds bought',fintro:'These are only the big deals in which NSE names the buyer. A mutual fund buying a share does not mean its price will rise.',
- fnone:x=>`We found no new mutual fund buying in the big deals of ${x}. The latest deals are below.`,fchecked:x=>`We last checked on ${x}.`,crores:n=>`₹${n} crore`,fday:(a,n)=>`${a} in ${n} ${n==1?'share':'shares'}`,fbought:a=>a+' bought',
+ qhead:(d,n)=>n?`${d}: no mutual fund purchase so far`:`${d}: checked, no mutual fund purchases`,qwhy:'NSE does list big deals for this day, but none of them is a new purchase by a mutual fund.',qsofar:'NSE may still add more deals this evening.',
+ qother:a=>a.length>1?`${a.join(' and ')} have "Fund" in their names, but they are not Indian mutual funds.`:`${a[0]} has "Fund" in its name, but it is not an Indian mutual fund.`,
+ qboth:(f,s,a,b)=>`${f} Mutual Fund bought ${s} shares worth ${a} and also sold shares worth ${b} the same day, so we do not count it as a purchase.`,qsold:(f,s,b)=>`${f} Mutual Fund only sold: ${s} shares worth ${b}.`,qlast:d=>`The latest purchases, from ${d}, are below.`,fchecked:x=>`We last checked on ${x}.`,crores:n=>`₹${n} crore`,fday:(a,n)=>`${a} in ${n} ${n==1?'share':'shares'}`,fbought:a=>a+' bought',
  fline:(n,p,x)=>`By ${n} mutual ${n==1?'fund':'funds'}, at ${p} a share.`+(x==null?'':` That is ${x<1?'less than 1%':'about '+Math.round(x)+'%'} of the company.`),fagain:(d,a)=>`Mutual funds also bought it on ${d}, for ${a}.`,fwho:'Who bought',fearlier:'Earlier days',folder:'Show older deals',
  fhow:'How this list is made',ffoot:'This is a list of what mutual funds bought, not advice to buy. We have not tested whether buying a share after a fund buys it makes money.',
  frules:[['What is a mutual fund?','It collects money from many people and invests it for them, often in shares.'],
@@ -158,7 +161,9 @@ en:{tabnews:'Company news',tabfunds:'Mutual fund deals',fhead:'Shares that mutua
  star:n=>`Star this news: ${n}`,starred:'Starred. To see it later, open ☰ and touch Starred news.',unstarred:'Star removed.',nostar:'Could not save the star. Please try again.',stars:n=>'Starred news: '+n,nostars:'No starred news yet',starhow:'Touch the star beside any news to keep it here.',starkept:'The newest star comes first. Stars are saved only on this phone.',back:'‹ Back to the list',
  copy:n=>`Copy the share's symbol ${n}`,copied:n=>`Copied: ${n}`,nocopy:'Could not copy. Please type the symbol in your share app.',prev:'Earlier list',nxt:'Later list',pick:'List date'},
 hi:{tabnews:'कंपनियों की खबरें',tabfunds:'म्यूचुअल फंड के सौदे',fhead:'म्यूचुअल फंड ने ये शेयर खरीदे',fintro:'यहाँ सिर्फ वे बड़े सौदे हैं, जिनमें NSE खरीदने वाले का नाम बताता है। म्यूचुअल फंड के खरीदने का मतलब यह नहीं कि भाव बढ़ेगा।',
- fnone:x=>`${x} के बड़े सौदों में म्यूचुअल फंड की कोई नई खरीद नहीं मिली। सबसे नए सौदे नीचे हैं।`,fchecked:x=>`हमने पिछली बार ${x} देखा।`,crores:n=>`₹${n} करोड़`,fday:(a,n)=>`${n} ${n==1?'कंपनी':'कंपनियों'} के ${a} के शेयर`,fbought:a=>a+' के शेयर खरीदे',
+ qhead:(d,n)=>n?`${d}: अभी तक म्यूचुअल फंड की कोई खरीद नहीं`:`${d}: हमने देखा, म्यूचुअल फंड की कोई खरीद नहीं है`,qwhy:'NSE पर इस दिन के बड़े सौदे हैं, पर उनमें म्यूचुअल फंड की कोई नई खरीद नहीं है।',qsofar:'NSE आज शाम और सौदे जोड़ सकता है।',
+ qother:a=>a.length>1?`${a.join(' और ')} के नाम में "Fund" है, पर ये भारत के म्यूचुअल फंड नहीं हैं।`:`${a[0]} के नाम में "Fund" है, पर यह भारत का म्यूचुअल फंड नहीं है।`,
+ qboth:(f,s,a,b)=>`${f} म्यूचुअल फंड ने ${s} के ${a} के शेयर खरीदे और उसी दिन ${b} के शेयर बेच भी दिए, इसलिए हम इसे खरीद नहीं गिनते।`,qsold:(f,s,b)=>`${f} म्यूचुअल फंड ने सिर्फ बेचे: ${s} के ${b} के शेयर।`,qlast:d=>`सबसे नई खरीद ${d} की है, जो नीचे है।`,fchecked:x=>`हमने पिछली बार ${x} देखा।`,crores:n=>`₹${n} करोड़`,fday:(a,n)=>`${n} ${n==1?'कंपनी':'कंपनियों'} के ${a} के शेयर`,fbought:a=>a+' के शेयर खरीदे',
  fline:(n,p,x)=>`${n} म्यूचुअल फंड ने खरीदे, एक शेयर ${p} में।`+(x==null?'':` यह कंपनी के ${x<1?'1% से भी कम':'लगभग '+Math.round(x)+'%'} शेयर हैं।`),fagain:(d,a)=>`म्यूचुअल फंड ने ${d} को भी इसके ${a} के शेयर खरीदे थे।`,fwho:'किसने खरीदे',fearlier:'पिछले दिन',folder:'और पुराने सौदे दिखाएँ',
  fhow:'यह सूची कैसे बनती है',ffoot:'यह सिर्फ बताता है कि म्यूचुअल फंड ने क्या खरीदा, यह खरीदने की सलाह नहीं है। फंड के खरीदने के बाद वही शेयर खरीदने से फ़ायदा होता है या नहीं, यह हमने नहीं जाँचा है।',
  frules:[['म्यूचुअल फंड क्या है?','यह बहुत से लोगों का पैसा इकट्ठा करके उनके लिए लगाता है, अक्सर शेयरों में।'],
@@ -490,15 +495,18 @@ function drawFunds(){
  const F=D.funds,by=new Map();for(const x of F.deals)by.set(x.date,[...by.get(x.date)||[],x]);
  const [first,...rest]=[...by],total=A=>crs(sum(A.map(x=>x.cr))),edge=new Date(Date.parse((D.checked||first[0]).slice(0,10))-30*864e5).toISOString().slice(0,10);
  const row=([d,A])=>`<details><summary><span><b>${e(dt(d))}: ${e(total(A))}</b>${e(A.map(x=>x.name.replace(/ \(.*/,'')).join(', '))}</span></summary>${A.map(fundCard).join('')}</details>`;
+ // Days NSE listed big deals but no mutual fund bought: say why, above everything else.
+ const Q=(F.quiet||[]).filter(q=>q.date>first[0]).slice(0,3);$('quiet').hidden=!Q.length;
+ $('quiet').innerHTML=Q.map((q,i)=>`<div><b>${e(t.qhead(dt(q.date),q.so_far))}</b>${[t.qwhy,q.others.length?t.qother(q.others):'',...q.funds.slice(0,3).map(f=>f.bought?t.qboth(f.fund,f.name,crs(f.bought),crs(f.sold)):t.qsold(f.fund,f.name,crs(f.sold))),q.so_far?t.qsofar:'',i==Q.length-1?t.qlast(dt(first[0])):''].filter(Boolean).map(x=>`<p>${e(x)}</p>`).join('')}</div>`).join('');
  const near=rest.filter(x=>x[0]>=edge),far=rest.filter(x=>x[0]<edge);
  $('find').textContent=t.fhead;$('when').textContent=t.fintro+(D.checked?' '+t.fchecked(when(D.checked,t.at)):'');
- $('funds').innerHTML=`<p id="nobuy">${F.through>first[0]?e(t.fnone(dt(F.through))):''}</p><h2>${e(dt(first[0],1))}</h2><p>${e(t.fday(total(first[1]),first[1].length))}</p>${first[1].map(fundCard).join('')}
+ $('funds').innerHTML=`<h2>${e(dt(first[0],1))}</h2><p>${e(t.fday(total(first[1]),first[1].length))}</p>${first[1].map(fundCard).join('')}
 ${rest.length?`<h2 class="then">${t.fearlier}</h2>`:''}${near.map(row).join('')}${far.length?`<div id="far"${older?'':' hidden'}>${far.map(row).join('')}</div>${older?'':`<button type="button" id="older">${t.folder}</button>`}`:''}`;
 }
 function show(){
  const any=!!D.funds?.deals?.length,F=any&&buying&&!starred&&!looking&&!minding;
  $('tabs').hidden=!any||!!starred||looking||minding;$('tab-news').setAttribute('aria-pressed',!F);$('tab-funds').setAttribute('aria-pressed',F);
- for(const i of['funds','fundhow','fundfoot'])$(i).hidden=!F;
+ for(const i of['quiet','funds','fundhow','fundfoot'])$(i).hidden=!F;
  for(const i of['prev','day','next'])$(i).hidden=F;
  for(const x of document.querySelectorAll('[data-t^=foot]'))x.hidden=F;
  $('again').href=$('latest').href=PAGE+'#'+lang+(F?'-funds':'');

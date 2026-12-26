@@ -3025,6 +3025,24 @@
      ]
     ]
    }
+  ],
+  "quiet": [
+   {
+    "date": "2026-12-24",
+    "others": [
+     "Valiant Capital Master Fund",
+     "Zeal Global Opportunities Fund"
+    ],
+    "funds": [
+     {
+      "fund": "SBI",
+      "name": "Westlife Foodworld",
+      "bought": 393.7,
+      "sold": 393.7
+     }
+    ],
+    "so_far": false
+   }
   ]
  }
 }
