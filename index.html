@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>Khabri</title>
-<meta name="claude:search" content="Khabri (खबरी), a daily watchlist of Indian (NSE) stocks picked from company filings, in English and Hindi. Each stock shows a headline and the amount in large type, then in plain words what happened, how big it is, what to be careful about, the latest saved price, a news strength label, warnings such as high debt, and NSE tags such as BE, ASM or ESM. Step back through earlier lists. A second tab, Mutual fund deals, shows which shares mutual funds bought in big deals over the last 90 days, day by day, with the total worth and each fund's name.">
+<meta name="claude:search" content="Khabri (खबरी), a daily watchlist of Indian (NSE) stocks picked from company filings, in English and Hindi. Each stock shows a headline and the amount in large type, then in plain words what happened, how big it is, what to be careful about, the latest saved price, a news strength label, warnings such as high debt, and NSE tags such as BE, ASM or ESM. Step back through earlier lists. A tab, Editor's choice, shows the biggest confirmed orders of the last 30 days. Another tab, Mutual fund deals, shows which shares mutual funds bought in big deals over the last 90 days, day by day, with the total worth and each fund's name.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;500;600&family=Space+Grotesk:wght@600&display=swap">
 <style>
@@ -57,7 +57,8 @@ details summary{cursor:pointer;font:600 20px "Space Grotesk",Inter,"Noto Sans De
 summary::before{content:"+";color:var(--blue);width:14px}details[open] summary::before{content:"−"}
 ul{margin:6px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:12px 36px}
 footer{color:var(--soft);font-size:15px}footer p+p{margin-top:8px}
-#tabs{padding-top:16px;padding-bottom:0}#tabs div{display:grid;grid-template-columns:1fr 1fr;gap:4px;max-width:560px;padding:4px;border-radius:10px;background:#e8edfd}#tabs button{min-height:48px;padding:4px 8px;border:0;border-radius:7px;background:none;color:var(--ink);font:500 16px/1.3 Inter,"Noto Sans Devanagari",sans-serif;cursor:pointer}#tabs button[aria-pressed=true]{background:var(--blue);color:#fff;font-weight:600}
+#tabs{padding-top:16px;padding-bottom:0}#tabs div{display:grid;grid-template-columns:1fr 1fr 1fr;gap:4px;max-width:640px;padding:4px;border-radius:10px;background:#e8edfd}#tabs button{min-height:48px;padding:4px 8px;border:0;border-radius:7px;background:none;color:var(--ink);font:500 16px/1.3 Inter,"Noto Sans Devanagari",sans-serif;cursor:pointer}#tabs button[aria-pressed=true]{background:var(--blue);color:#fff;font-weight:600}
+article.pick{display:block;max-width:760px}.pick .copy{margin-bottom:14px}.pick .amt{font-size:32px}.proof{margin-top:14px;padding:12px 14px;border-radius:8px;background:#e4f4ea}.proof b{color:var(--up)}.proof.order{background:#e8edfd}.proof.order b{color:var(--blue)}.proof.wait{background:#fdeee2}.proof.wait b{color:var(--care)}.pick .part{margin-top:14px}.pick .risk{margin-top:14px;font-weight:600;color:var(--care)}#choice article details{margin-top:10px}#choice article summary{color:var(--blue);font:600 16px Inter,"Noto Sans Devanagari",sans-serif}#choice article dl{margin:8px 0 4px}#choice .then{margin-top:36px}#choice .then+p{margin-top:6px;color:var(--soft)}#choice .later{border-top:1px solid var(--line);max-width:760px}#choice .then+p{margin-bottom:12px}#choice .later>summary{min-height:64px;padding:10px 0;font:inherit;line-height:1.4;gap:14px}.later>summary b{display:block;font-weight:600;font-size:17px}.later>summary span{color:var(--soft)}.later>summary b{color:var(--ink)}#choice .later>summary::before{flex:none;font-size:24px}.later article{margin:4px 0 18px}#choice>details:last-child{margin-top:32px;padding-top:12px;border-top:1px solid var(--line);max-width:760px}
 article.fund{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.fund .again{margin-top:10px;font-weight:600;color:var(--care)}#funds .who{display:block;margin:4px 0 0}.who li{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--line)}.who li:last-child{border:0}.who b{flex:none;font-weight:600;font-variant-numeric:tabular-nums}
 #market{padding-top:16px;padding-bottom:0}#market>div{max-width:760px}.tomorrow{padding:16px;border-radius:12px;background:#f2f4f8}.tomorrow.open{background:#e4f4ea}.tomorrow.shut{background:#fdeee2}.tomorrow h2{font-size:24px;line-height:1.2}.tomorrow.open h2{color:var(--up)}.tomorrow.shut h2{color:var(--care)}.tomorrow p{margin-top:6px}.tip{margin-top:12px;padding:14px 16px 6px;border-radius:12px;background:#e8edfd}.tip b{font-weight:600}.tip p{margin-top:4px}.tip button{min-height:44px;padding:0;border:0;background:none;color:var(--blue);font:600 16px Inter,"Noto Sans Devanagari",sans-serif;cursor:pointer}#market+#quiet+#top{padding-top:24px}
 #quiet{padding-top:16px;padding-bottom:0}#quiet div{max-width:760px;padding:14px 16px;border-radius:10px;background:#e8edfd}#quiet div+div{margin-top:10px}#quiet b{font-size:18px;font-weight:600}#quiet p{margin-top:6px}#quiet+#top{padding-top:22px}#funds h2+p{margin-top:4px;color:var(--soft)}#funds h2.then{margin:36px 0 10px}
@@ -70,7 +71,7 @@ article,article.fund,article dl{grid-template-columns:minmax(0,1fr)}article{padd
 <header class="band"><h1 data-t="title">Khabri</h1>
 <div class="lang" role="group" aria-label="Language / भाषा"><button id="to-en" lang="en" aria-pressed="true">English</button><button id="to-hi" lang="hi" aria-pressed="false">हिन्दी</button></div>
 <nav aria-label="Choose a day"><button id="prev" aria-label="Earlier list">‹</button><select id="day" aria-label="List date"></select><button id="next" aria-label="Later list">›</button><a id="again" href="https://claude.ai/artifact/QAYcabFzdGCPN5hBJAqJf7" target="_blank" rel="noopener" data-t="refresh">Refresh</a></nav></header>
-<div class="band" id="tabs" hidden><div role="group" aria-label="Khabri"><button type="button" id="tab-news" aria-pressed="true" data-t="tabnews">Company news</button><button type="button" id="tab-funds" aria-pressed="false" data-t="tabfunds">Mutual fund deals</button></div></div>
+<div class="band" id="tabs" hidden><div role="group" aria-label="Khabri"><button type="button" id="tab-news" aria-pressed="true" data-t="tabnews">Company news</button><button type="button" id="tab-choice" aria-pressed="false" data-t="tabchoice">Editor's choice</button><button type="button" id="tab-funds" aria-pressed="false" data-t="tabfunds">Mutual fund deals</button></div></div>
 <main>
 <div class="band" id="stale" role="status" hidden><p data-t="newer">A newer update should be ready.</p><a id="latest" href="https://claude.ai/artifact/QAYcabFzdGCPN5hBJAqJf7" target="_blank" rel="noopener" data-t="latest">Show the latest</a></div>
 <section class="band" id="market" hidden><div id="tomorrow"></div><div class="tip"><b data-t="tiphead">Did you know?</b><p id="tip" aria-live="polite"></p><button type="button" id="nexttip" data-t="tipnext">Show another</button></div></section>
@@ -79,6 +80,7 @@ article,article.fund,article dl{grid-template-columns:minmax(0,1fr)}article{padd
 <section class="band" id="mylist" hidden></section>
 <section class="band" id="look" hidden><form><input id="q" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"></form><div id="hits"></div><div id="share" aria-live="polite"></div></section>
 <section class="band" id="stocks" aria-label="Stocks"></section>
+<section class="band" id="choice" hidden></section>
 <section class="band" id="funds" hidden></section>
 <section class="band zone" id="asked" hidden><h2 data-t="asked"></h2><p id="askedwhy" data-t="askedwhy"></p><div id="askedlist"></div></section>
 <section class="band zone" id="past"><h2 data-t="earlier">Earlier lists</h2><p id="sum" style="margin-top:8px"></p>
@@ -121,6 +123,10 @@ en:{tiphead:'Did you know?',tipnext:'Show another',
   'If a company splits one share into two, you have twice as many shares, but each is worth about half. The total stays about the same.',
   'Never share your account password or OTP with anyone, even if they say they are from your broker or bank.',
   'Nobody can promise a sure profit from shares. If someone does, be careful: it may be a fraud.'],
+tabchoice:"Editor's choice",chead:"Editor's choice",cintro:'The biggest confirmed orders from the last 30 days, largest first. A big order does not mean the share price will rise.',
+ cnone:'No confirmed order in the last 30 days.',proof:{signed:['Agreement signed','The company told NSE that it has signed this agreement.'],order:['Order confirmed','The company told NSE that it has won this order. It did not say if the final agreement is signed.'],letter:['Not final yet','The company has a letter saying it was chosen. It has not said that a final agreement is signed.'],change:['Not final yet','The company has received these orders, but the terms allow changes or cancellation.']},
+ cwarn:a=>'Warnings: '+a.join(', '),cfull:'Read the full story',cwait:'Big orders that are not final yet',cwaitwhy:'These are left out of the list above, even when the amount is bigger.',chow:'How we choose',
+ crules:[['Only orders','We count money a customer will pay the company. Money the company spends on a factory or a project, land sales and company results are not here.'],['Only confirmed ones','The company itself must have told NSE that the agreement is signed or the order is won. Early letters, orders that can still be cancelled and amounts known only from news reports are left out.'],['Largest first','We show up to five, by the amount in crores. If the company gave a range, we use the lower number. An amount spread over many years counts in full, so look at the years too.']],
 tabnews:'Company news',tabfunds:'Mutual fund deals',fhead:'Shares that mutual funds bought',fintro:'These are only the big deals in which NSE names the buyer. A mutual fund buying a share does not mean its price will rise.',
  qhead:(d,n)=>`${d}: No new mutual fund purchases${n?' so far':''}`,qwhy:p=>`NSE's list for this day has big deals, but ${!p?'all':p<=.1?'almost all':'many'} are by other investors, not mutual funds.`,qsofar:'NSE may add more deals this evening.',
  qboth:(f,s,same)=>`${f} Mutual Fund bought ${s} shares but ${same?'sold about as many the same day':'also sold some the same day'}, so we have not counted it.`,qsold:(f,s)=>`${f} Mutual Fund sold ${s} shares that day and did not buy any.`,fchecked:x=>`We last checked on ${x}.`,crores:n=>`₹${n} crore`,fday:(a,n)=>`${a} in ${n} ${n==1?'share':'shares'}`,fbought:a=>a+' bought',
@@ -209,6 +215,10 @@ hi:{tiphead:'क्या आप जानते हैं?',tipnext:'एक औ
   'कंपनी एक शेयर को दो में बाँट दे, तो शेयर दोगुने हो जाते हैं, पर हर एक की कीमत लगभग आधी रह जाती है। कुल कीमत लगभग उतनी ही रहती है।',
   'अपने खाते का पासवर्ड या OTP किसी को न बताएँ, चाहे वह खुद को ब्रोकर या बैंक का आदमी बताए।',
   'शेयरों में पक्के मुनाफ़े का वादा कोई नहीं कर सकता। कोई ऐसा वादा करे, तो सावधान रहें: यह धोखा हो सकता है।'],
+tabchoice:'संपादक की पसंद',chead:'संपादक की पसंद',cintro:'पिछले 30 दिनों के सबसे बड़े पक्के ऑर्डर, सबसे बड़ा ऊपर। बड़े ऑर्डर का मतलब यह नहीं कि शेयर का भाव बढ़ेगा।',
+ cnone:'पिछले 30 दिनों में कोई पक्का ऑर्डर नहीं।',proof:{signed:['समझौते पर दस्तखत हो गए','कंपनी ने NSE को बताया है कि इस समझौते पर दस्तखत हो चुके हैं।'],order:['ऑर्डर पक्का','कंपनी ने NSE को बताया है कि उसे यह ऑर्डर मिल गया है। आखिरी समझौते पर दस्तखत हुए या नहीं, यह नहीं बताया।'],letter:['अभी पक्का नहीं','कंपनी को चुने जाने की चिट्ठी मिली है। आखिरी समझौते पर दस्तखत होने की बात उसने नहीं बताई है।'],change:['अभी पक्का नहीं','कंपनी को ये ऑर्डर मिल गए हैं, पर शर्तों के हिसाब से ये बदले या रद्द किए जा सकते हैं।']},
+ cwarn:a=>'चेतावनी: '+a.join(', '),cfull:'पूरी खबर पढ़ें',cwait:'बड़े ऑर्डर, जो अभी पक्के नहीं हैं',cwaitwhy:'रकम ज़्यादा हो, तब भी इन्हें ऊपर की सूची में नहीं रखा है।',chow:'हम कैसे चुनते हैं',
+ crules:[['सिर्फ ऑर्डर','हम वह पैसा गिनते हैं जो ग्राहक कंपनी को देगा। फैक्टरी या प्रोजेक्ट पर कंपनी का अपना खर्च, ज़मीन की बिक्री और कंपनी के नतीजे यहाँ नहीं हैं।'],['सिर्फ पक्के','कंपनी ने खुद NSE को बताया हो कि समझौते पर दस्तखत हो गए हैं या ऑर्डर मिल गया है। शुरुआती चिट्ठी, रद्द हो सकने वाले ऑर्डर और सिर्फ समाचारों से पता चली रकम छोड़ दी जाती है।'],['सबसे बड़ा ऊपर','करोड़ में रकम के हिसाब से ज़्यादा से ज़्यादा पाँच दिखाते हैं। कंपनी ने दो रकमों के बीच का अंदाज़ा दिया हो, तो छोटी रकम लेते हैं। कई सालों में मिलने वाली रकम पूरी गिनी जाती है, इसलिए साल भी देखें।']],
 tabnews:'कंपनियों की खबरें',tabfunds:'म्यूचुअल फंड के सौदे',fhead:'म्यूचुअल फंड ने ये शेयर खरीदे',fintro:'यहाँ सिर्फ वे बड़े सौदे हैं, जिनमें NSE खरीदने वाले का नाम बताता है। म्यूचुअल फंड के खरीदने का मतलब यह नहीं कि भाव बढ़ेगा।',
  qhead:(d,n)=>`${d}: ${n?'अभी तक ':''}म्यूचुअल फंड की कोई नई खरीद नहीं`,qwhy:p=>`NSE की सूची में इस दिन के बड़े सौदे हैं, लेकिन ${!p?'सभी':p<=.1?'लगभग सभी':'बहुत से'} दूसरे निवेशकों के हैं, म्यूचुअल फंड के नहीं।`,qsofar:'NSE आज शाम और सौदे जोड़ सकता है।',
  qboth:(f,s,same)=>`${f} म्यूचुअल फंड ने ${s} के शेयर खरीदे, पर उसी दिन ${same?'लगभग उतने ही':'कुछ'} बेच भी दिए, इसलिए इसे नहीं गिना।`,qsold:(f,s)=>`${f} म्यूचुअल फंड ने उस दिन ${s} के शेयर सिर्फ बेचे, खरीदे नहीं।`,fchecked:x=>`हमने पिछली बार ${x} देखा।`,crores:n=>`₹${n} करोड़`,fday:(a,n)=>`${n} ${n==1?'कंपनी':'कंपनियों'} के ${a} के शेयर`,fbought:a=>a+' के शेयर खरीदे',
@@ -568,16 +578,39 @@ function drawFunds(){
  $('funds').innerHTML=`<h2>${e(dt(first[0],1))}</h2><p>${e(t.fday(total(first[1]),first[1].length))}</p>${first[1].map(fundCard).join('')}
 ${rest.length?`<h2 class="then">${t.fearlier}</h2>`:''}${near.map(row).join('')}${far.length?`<div id="far"${older?'':' hidden'}>${far.map(row).join('')}</div>${older?'':`<button type="button" id="older">${t.folder}</button>`}`:''}`;
 }
+// Editor's choice: the biggest confirmed orders of the last 30 days. `order` in the data says how solid each one is.
+let choosing=false;
+function picks(){
+ const edge=new Date(Date.parse((D.checked||india(0)).slice(0,10))-30*864e5).toISOString().slice(0,10);
+ const A=[...stories().values()].filter(s=>s.order&&s.strength?.amount_cr!=null&&s.filed.slice(0,10)>=edge).sort((a,b)=>b.strength.amount_cr-a.strength.amount_cr);
+ const sure=s=>s.order=='signed'||s.order=='order';
+ return [A.filter(sure).slice(0,5),A.filter(s=>!sure(s)).slice(0,5)];
+}
+function pickCard(s){
+ const c=s.checks||{},m=known(s),risk=['few','debt','cost'].filter(k=>c[k]=='warn').map(k=>t.names[k]).concat(m?tagsOf(m).map(a=>a[0]).filter(b=>b!='EQ'):[]),sure=s.order=='signed'||s.order=='order';
+ return `<article class="pick"><div class="name"><h3>${e(s.name)}</h3><time datetime="${e(s.filed)}+05:30" aria-label="${e(t.filed(when(s.filed)))}">${dt(s.filed)}<br>${tm(s.filed)}</time></div>${code(s.symbol)}
+<div class="story"><p class="head">${e(tr(s,'news'))}</p>${starOf(s)}</div><p class="amt">${e(tr(s,'amount'))}</p><p>${e(tr(s,'amount_note'))}</p>
+<div class="proof ${sure?s.order:'wait'}"><b>${e(t.proof[s.order][0])}</b><p>${e(t.proof[s.order][1])}</p></div>
+<p class="part"><b>${t.care}:</b> ${e(tr(s,'catch'))}</p>${risk.length?`<p class="risk">${e(t.cwarn(risk))}</p>`:''}
+<details><summary>${t.cfull}</summary><dl><div><dt>${t.happened}</dt><dd>${e(tr(s,'happened'))}</dd></div><div><dt>${t.big}</dt><dd>${e(tr(s,'how_big'))}</dd></div><div><dt>${t.next}</dt><dd>${e(tr(s,'watch'))}</dd></div></dl>${warns(s)}${marks(s)}</details>
+<a class="go" href="${url(s.link)}" target="_blank" rel="noopener">${t.read}</a></article>`;
+}
+function drawChoice(){
+ const [A,B]=picks();
+ $('find').textContent=t.chead;$('when').textContent=A.length?t.cintro:t.cnone;
+ $('choice').innerHTML=A.map(pickCard).join('')+(B.length?`<h2 class="then">${t.cwait}</h2><p>${t.cwaitwhy}</p>${B.map(s=>`<details class="later"><summary><span><b>${e(s.name)}: ${e(tr(s,'amount'))}</b>${e(tr(s,'news'))}</span></summary>${pickCard(s)}</details>`).join('')}`:'')+`<details><summary>${t.chow}</summary><dl>${t.crules.map(([a,b])=>`<div><dt>${e(a)}</dt><dd>${e(b)}</dd></div>`).join('')}</dl></details>`;
+}
 function show(){
- const any=!!D.funds?.deals?.length,F=any&&buying&&!starred&&!looking&&!minding;
- $('tabs').hidden=!any||!!starred||looking||minding;$('tab-news').setAttribute('aria-pressed',!F);$('tab-funds').setAttribute('aria-pressed',F);
+ const any=!!D.funds?.deals?.length,F=any&&buying&&!starred&&!looking&&!minding,C=choosing&&!F&&!starred&&!looking&&!minding;
+ $('tabs').hidden=!!starred||looking||minding;$('tab-funds').hidden=!any;$('tab-news').setAttribute('aria-pressed',!F&&!C);$('tab-choice').setAttribute('aria-pressed',C);$('choice').hidden=!C;$('tab-funds').setAttribute('aria-pressed',F);
  for(const i of['quiet','funds','fundhow','fundfoot'])$(i).hidden=!F;
- for(const i of['prev','day','next'])$(i).hidden=F;
+ for(const i of['prev','day','next'])$(i).hidden=F||C;
  for(const x of document.querySelectorAll('[data-t^=foot]'))x.hidden=F;
- $('again').href=$('latest').href=PAGE+'#'+lang+(F?'-funds':'');
- for(const i of['past','how','outs','meaning'])$(i).hidden=!!starred||F;
- $('market').hidden=F||!!starred||looking||minding||at>0;if(!$('market').hidden)drawMarket();
+ $('again').href=$('latest').href=PAGE+'#'+lang+(F?'-funds':C?'-choice':'');
+ for(const i of['past','how','outs','meaning'])$(i).hidden=!!starred||F||C;
+ $('market').hidden=F||C||!!starred||looking||minding||at>0;if(!$('market').hidden)drawMarket();
  if(F){for(const i of['stocks','asked','look','mylist','back'])$(i).hidden=true;drawFunds();return}
+ if(C){for(const i of['stocks','asked','look','mylist','back'])$(i).hidden=true;drawChoice();return}
  if(looking||minding)for(const i of['past','how','outs','meaning','stocks','asked'])$(i).hidden=true;
  $('back').hidden=!starred&&!looking&&!minding;$('back').textContent=back?t.backmine:t.back;$('look').hidden=!looking;$('mylist').hidden=!minding;
  if(minding){drawMine();return}
@@ -607,7 +640,7 @@ function past(){
 }
 // The address keeps the language, day and tab: #hi, #en, #2026-12-24, #hi-2026-12-24 or #hi-funds.
 let failed=false;
-const tag=()=>{const d=buying?'funds':D&&at>0?D.lists[at].date:'';return '#'+(lang=='hi'?'hi':'en')+(d?'-'+d:'')};
+const tag=()=>{const d=buying?'funds':choosing?'choice':D&&at>0?D.lists[at].date:'';return '#'+(lang=='hi'?'hi':'en')+(d?'-'+d:'')};
 function words(){
  t=T[lang];document.documentElement.lang=lang;
  for(const x of document.querySelectorAll('[data-t]'))x.textContent=t[x.dataset.t];
@@ -624,7 +657,7 @@ const go=i=>{if(starred||looking||minding){starred=null;looking=minding=back=fal
 const pick=l=>{lang=l;try{localStorage.setItem('watchlist-lang',l)}catch{}words();keep()};
 function route(){
  const h=location.hash.slice(1),l=/^(en|hi)(-|$)/.exec(h)?.[1],d=/\d{4}-\d\d-\d\d$/.exec(h)?.[0];
- if(l)lang=l;buying=/(^|-)funds$/.test(h);
+ if(l)lang=l;buying=/(^|-)funds$/.test(h);choosing=/(^|-)choice$/.test(h);
  if(D){const i=D.lists.findIndex(x=>x.date==d);at=i<0?0:i}
  words();
 }
@@ -633,8 +666,8 @@ route();
 fetch('data.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{D=d;route();const y=new URLSearchParams(location.search).get('share');if(y&&window.khabriSearch)openLook(y)})
  .catch(()=>{failed=true;words();for(const i of['stocks','asked','past','outs'])$(i).hidden=true});
 $('to-en').onclick=()=>pick('en');$('to-hi').onclick=()=>pick('hi');
-const turnTo=on=>{buying=on;keep();show();scrollTo(0,0)};
-$('tab-news').onclick=()=>turnTo(false);$('tab-funds').onclick=()=>turnTo(true);
+const turnTo=x=>{buying=x=='funds';choosing=x=='choice';keep();show();scrollTo(0,0)};
+for(const x of['news','choice','funds'])$('tab-'+x).onclick=()=>turnTo(x);
 $('day').onchange=ev=>go(+ev.target.value);$('prev').onclick=()=>go(at+1);$('next').onclick=()=>go(at-1);
 $('old').onclick=ev=>{const b=ev.target.closest('.day');if(b){go(+b.dataset.i);scrollTo(0,0)}};
 let off;
@@ -647,7 +680,7 @@ $('mylist').onclick=ev=>{const b=ev.target.closest('button');if(!b)return;if(b.d
 $('share').addEventListener('click',ev=>{const k=ev.target.closest('[data-mine]');if(k){const y=k.dataset.mine,on=!own()[y];if(on&&Object.keys(own()).length>=30)toast(t.full);else toast(!App.setMine(y,found.name,found.series,on)?t.nokeep:on?t.kept:t.dropped);window.khabriCount?.();drawShare();return}
  const b=ev.target.closest('[data-ask]');if(!b)return;if(!App.ask(b.dataset.ask,found.name))toast(t.askno);drawShare()});
 $('funds').addEventListener('click',ev=>{if(ev.target.id!='older')return;older=true;$('far').hidden=false;$('far').querySelector('summary').focus({preventScroll:true});ev.target.remove()});
-$('stocks').onclick=$('funds').onclick=$('askedlist').onclick=$('look').onclick=async ev=>{
+$('stocks').onclick=$('choice').onclick=$('funds').onclick=$('askedlist').onclick=$('look').onclick=async ev=>{
  const g=ev.target.closest('button.badges');
  if(g){const x=(g.closest('article')||$('share')).querySelector('.tagged');x.scrollIntoView({block:'start'});x.focus({preventScroll:true});return}
  const r=ev.target.closest('.star');

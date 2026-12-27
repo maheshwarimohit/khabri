@@ -500,7 +500,8 @@
       "few": "ok",
       "debt": "ok",
       "cost": "unknown"
-     }
+     },
+     "order": null
     },
     {
      "symbol": "OLECTRA",
@@ -557,7 +558,8 @@
       "few": "ok",
       "debt": "ok",
       "cost": "ok"
-     }
+     },
+     "order": "letter"
     },
     {
      "symbol": "PGEL",
@@ -614,7 +616,8 @@
       "few": "ok",
       "debt": "ok",
       "cost": "warn"
-     }
+     },
+     "order": null
     },
     {
      "symbol": "TANFACIND",
@@ -668,7 +671,8 @@
       "few": "ok",
       "debt": "unknown",
       "cost": "unknown"
-     }
+     },
+     "order": null
     }
    ],
    "left_out": [
@@ -745,7 +749,8 @@
       "few": "ok",
       "debt": "ok",
       "cost": "ok"
-     }
+     },
+     "order": "order"
     },
     {
      "symbol": "BHARATFORG",
@@ -803,7 +808,8 @@
       "few": "ok",
       "debt": "ok",
       "cost": "warn"
-     }
+     },
+     "order": "letter"
     },
     {
      "symbol": "WEWORK",
@@ -858,7 +864,8 @@
       "few": "ok",
       "debt": "warn",
       "cost": "warn"
-     }
+     },
+     "order": "signed"
     },
     {
      "symbol": "BEML",
@@ -916,7 +923,8 @@
       "few": "ok",
       "debt": "ok",
       "cost": "warn"
-     }
+     },
+     "order": "letter"
     },
     {
      "symbol": "DATAPATTNS",
@@ -974,7 +982,8 @@
       "few": "ok",
       "debt": "ok",
       "cost": "warn"
-     }
+     },
+     "order": "letter"
     }
    ],
    "left_out": [
@@ -1086,7 +1095,8 @@
       "few": "ok",
       "debt": "ok",
       "cost": "unknown"
-     }
+     },
+     "order": "letter"
     },
     {
      "symbol": "JUBLINGREA",
@@ -1143,7 +1153,8 @@
       "few": "ok",
       "debt": "ok",
       "cost": "ok"
-     }
+     },
+     "order": "signed"
     },
     {
      "symbol": "MUKANDLTD",
@@ -1197,7 +1208,8 @@
       "few": "warn",
       "debt": "warn",
       "cost": "unknown"
-     }
+     },
+     "order": null
     },
     {
      "symbol": "AEROFLEX",
@@ -1253,7 +1265,8 @@
       "few": "ok",
       "debt": "ok",
       "cost": "warn"
-     }
+     },
+     "order": null
     },
     {
      "symbol": "VINATIORGA",
@@ -1307,7 +1320,8 @@
       "few": "ok",
       "debt": "ok",
       "cost": "ok"
-     }
+     },
+     "order": null
     },
     {
      "symbol": "INTEGRIS",
@@ -1363,7 +1377,8 @@
       "few": "ok",
       "debt": "ok",
       "cost": "unknown"
-     }
+     },
+     "order": null
     },
     {
      "symbol": "PANACEABIO",
@@ -1418,7 +1433,8 @@
       "few": "ok",
       "debt": "ok",
       "cost": "warn"
-     }
+     },
+     "order": "letter"
     },
     {
      "symbol": "PACEDIGITK",
@@ -1472,7 +1488,8 @@
       "few": "ok",
       "debt": "ok",
       "cost": "ok"
-     }
+     },
+     "order": "letter"
     },
     {
      "symbol": "SWANDEF",
@@ -1526,7 +1543,8 @@
       "few": "warn",
       "debt": "ok",
       "cost": "warn"
-     }
+     },
+     "order": "order"
     },
     {
      "symbol": "PANACHE",
@@ -1583,7 +1601,8 @@
       "few": "warn",
       "debt": "ok",
       "cost": "warn"
-     }
+     },
+     "order": "signed"
     },
     {
      "symbol": "STLTECH",
@@ -1637,7 +1656,8 @@
       "few": "ok",
       "debt": "ok",
       "cost": "ok"
-     }
+     },
+     "order": "change"
     },
     {
      "symbol": "KAYNES",
@@ -1691,7 +1711,8 @@
       "few": "ok",
       "debt": "ok",
       "cost": "warn"
-     }
+     },
+     "order": null
     },
     {
      "symbol": "RAMKY",
@@ -1748,7 +1769,8 @@
       "few": "warn",
       "debt": "ok",
       "cost": "ok"
-     }
+     },
+     "order": null
     }
    ],
    "left_out": [
