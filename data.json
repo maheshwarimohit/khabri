@@ -1,170 +1,175 @@
 {
- "checked": "2026-12-28T11:50",
+ "checked": "2026-12-28T15:50",
  "prices": {
   "AEROFLEX": {
-   "price": 513.2,
+   "price": 512.65,
    "prev": 531.1,
-   "at": "2026-12-28T11:52"
+   "at": "2026-12-28T15:50"
   },
   "BONDADA": {
-   "price": 260.25,
+   "price": 257.45,
    "prev": 253.85,
-   "at": "2026-12-28T11:52"
+   "at": "2026-12-28T15:52"
   },
   "INTEGRIS": {
-   "price": 565.8,
+   "price": 579.5,
    "prev": 558.85,
-   "at": "2026-12-28T11:52"
+   "at": "2026-12-28T15:52"
   },
   "JUBLINGREA": {
-   "price": 648.85,
+   "price": 641.65,
    "prev": 662.4,
-   "at": "2026-12-28T11:51"
+   "at": "2026-12-28T15:51"
   },
   "MUKANDLTD": {
-   "price": 131.18,
+   "price": 131.06,
    "prev": 134.93,
-   "at": "2026-12-28T11:52"
+   "at": "2026-12-28T15:52"
   },
   "VINATIORGA": {
-   "price": 1227.1,
+   "price": 1233.8,
    "prev": 1171.1,
-   "at": "2026-12-28T11:52"
+   "at": "2026-12-28T15:52"
   },
   "PACEDIGITK": {
-   "price": 166.85,
+   "price": 168.49,
    "prev": 168.48,
-   "at": "2026-12-28T11:52"
+   "at": "2026-12-28T15:52"
   },
   "PANACEABIO": {
-   "price": 359.45,
+   "price": 366.3,
    "prev": 370.45,
-   "at": "2026-12-28T11:52"
+   "at": "2026-12-28T15:52"
   },
   "SWANDEF": {
-   "price": 2525,
+   "price": 2467.1,
    "prev": 2566.4,
-   "at": "2026-12-28T11:52"
+   "at": "2026-12-28T15:52"
   },
   "PANACHE": {
-   "price": 925,
+   "price": 925.75,
    "prev": 899,
-   "at": "2026-12-28T11:52"
+   "at": "2026-12-28T15:52"
   },
   "KAYNES": {
-   "price": 2697,
+   "price": 2724,
    "prev": 2709,
-   "at": "2026-12-28T11:52"
+   "at": "2026-12-28T15:52"
   },
   "STLTECH": {
-   "price": 578,
+   "price": 590.05,
    "prev": 577.2,
-   "at": "2026-12-28T11:52"
+   "at": "2026-12-28T15:52"
   },
   "RAMKY": {
-   "price": 369,
+   "price": 344.15,
    "prev": 326.6,
-   "at": "2026-12-28T11:52"
+   "at": "2026-12-28T15:52"
   },
   "ATOMBERG": {
-   "price": 171.3,
+   "price": 179.9,
    "prev": 172.54,
-   "at": "2026-12-28T11:52"
+   "at": "2026-12-28T15:51"
   },
   "PWL": {
-   "price": 140.7,
+   "price": 140.44,
    "prev": 143.14,
-   "at": "2026-12-28T11:52"
+   "at": "2026-12-28T15:51"
   },
   "HCC": {
-   "price": 14.35,
+   "price": 14.27,
    "prev": 14.48,
-   "at": "2026-12-28T11:52"
+   "at": "2026-12-28T15:52"
   },
   "MOSCHIP": {
-   "price": 154.86,
+   "price": 154.07,
    "prev": 156.86,
-   "at": "2026-12-28T11:52"
+   "at": "2026-12-28T15:52"
   },
   "PINELABS": {
-   "price": 155.09,
+   "price": 154.53,
    "prev": 157.84,
-   "at": "2026-12-28T11:52"
+   "at": "2026-12-28T15:52"
   },
   "APOLLO": {
-   "price": 406,
+   "price": 410.1,
    "prev": 413.65,
-   "at": "2026-12-28T11:52"
+   "at": "2026-12-28T15:51"
   },
   "BHARATFORG": {
-   "price": 1862,
+   "price": 1863.2,
    "prev": 1840.9,
-   "at": "2026-12-28T11:51"
+   "at": "2026-12-28T15:51"
   },
   "PRISMOYO": {
-   "price": 17.86,
+   "price": 16.84,
    "prev": 17.23,
-   "at": "2026-12-28T11:51"
+   "at": "2026-12-28T15:52"
   },
   "BEML": {
-   "price": 2361.4,
+   "price": 2411.7,
    "prev": 2383.5,
-   "at": "2026-12-28T11:52"
+   "at": "2026-12-28T15:51"
   },
   "HMAAGRO": {
-   "price": 38.35,
+   "price": 38.39,
    "prev": 38.34,
-   "at": "2026-12-28T11:52"
+   "at": "2026-12-28T15:52"
   },
   "SWIGGY": {
-   "price": 208.35,
+   "price": 211,
    "prev": 205.93,
-   "at": "2026-12-28T11:51"
+   "at": "2026-12-28T15:52"
   },
   "WEWORK": {
-   "price": 652.45,
+   "price": 651.6,
    "prev": 648.15,
-   "at": "2026-12-28T11:52"
+   "at": "2026-12-28T15:52"
   },
   "DATAPATTNS": {
-   "price": 5204.9,
+   "price": 5192,
    "prev": 5225.6,
-   "at": "2026-12-28T11:52"
+   "at": "2026-12-28T15:52"
   },
   "MKJEWELS": {
-   "price": 203.54,
+   "price": 197.74,
    "prev": 180.06,
-   "at": "2026-12-28T11:52"
+   "at": "2026-12-28T15:51"
   },
   "OLAELEC": {
-   "price": 28.19,
+   "price": 28.11,
    "prev": 28.56,
-   "at": "2026-12-28T11:52"
+   "at": "2026-12-28T15:52"
   },
   "MATANGI": {
-   "price": 146.65,
+   "price": 145.9,
    "prev": 147.18,
-   "at": "2026-12-28T11:52"
+   "at": "2026-12-28T15:51"
   },
   "OLECTRA": {
-   "price": 1011.45,
+   "price": 1015.3,
    "prev": 969.35,
-   "at": "2026-12-28T11:51"
+   "at": "2026-12-28T15:51"
   },
   "PGEL": {
-   "price": 538.85,
+   "price": 549.45,
    "prev": 539.3,
-   "at": "2026-12-28T11:51"
+   "at": "2026-12-28T15:52"
   },
   "TANFACIND": {
-   "price": 3444.7,
+   "price": 3447.6,
    "prev": 3413.8,
-   "at": "2026-12-28T11:52"
+   "at": "2026-12-28T15:51"
   },
   "MANAKCOAT": {
-   "price": 134.54,
+   "price": 132.05,
    "prev": 143.03,
-   "at": "2026-12-28T11:52"
+   "at": "2026-12-28T15:52"
+  },
+  "SUDEEPPHRM": {
+   "price": 1601,
+   "prev": 1490.6,
+   "at": "2026-12-28T15:51"
   }
  },
  "tags": {
@@ -453,6 +458,19 @@
    "watch": [
     {
      "tag": "asm_short",
+     "stage": 1
+    }
+   ]
+  },
+  "SUDEEPPHRM": {
+   "at": "2026-12-24",
+   "series": "EQ",
+   "limit": "10",
+   "tight": true,
+   "suspended": false,
+   "watch": [
+    {
+     "tag": "asm_long",
      "stage": 1
     }
    ]
@@ -866,6 +884,63 @@
       "debt": "ok",
       "cost": "ok"
      }
+    },
+    {
+     "symbol": "SUDEEPPHRM",
+     "name": "Sudeep Pharma",
+     "news": "3-year deal to supply battery material to a Korean company",
+     "filed": "2026-12-28T14:00",
+     "link": "https://nsearchives.nseindia.in/corporate/SUDEEPPHARMALIMITED_28122026135827_SPL__Intimation_for_Signing_of_Long_Term_Agreement_reg_30_signed.pdf",
+     "prev_close": 1490.6,
+     "listed_price": 1601,
+     "listed_at": "2026-12-28T15:50",
+     "about": "Makes ingredients for medicines and food, and is starting to make battery materials.",
+     "happened": "Its subsidiary signed a binding agreement with a large South Korean battery materials company. It will supply iron phosphate, used to make batteries for electric vehicles, from 2028 to 2030.",
+     "how_big": "The company estimates the deal at 300 to 400 million US dollars over the three years, which is about ₹2,800 to ₹3,700 crore. That is about 17% to 22% of what the whole company is worth on the stock market.",
+     "catch": "The factory that will make this material is still being built, and supplies start only in 2028. The amount is an estimate, and the Korean company is not named.",
+     "watch": "When the factory is ready, and whether a final contract with fixed amounts follows.",
+     "amount": "₹2,800 to ₹3,700 crore deal",
+     "amount_note": "About 17% to 22% of what the company is worth, over 3 years from 2028",
+     "strength": {
+      "amount_cr": 2800,
+      "years": 3,
+      "firm": "done",
+      "money": "2028-01",
+      "label": "medium",
+      "points": [
+       1,
+       2,
+       1
+      ],
+      "missing": []
+     },
+     "order": "signed",
+     "project": false,
+     "strength_why": "The agreement is signed and large for the company, but supplies start only in 2028, so the money is more than a year away.",
+     "hi": {
+      "news": "कोरिया की कंपनी को 3 साल तक बैटरी का सामान देने का सौदा",
+      "amount": "₹2,800 से ₹3,700 करोड़ का सौदा",
+      "amount_note": "कंपनी की कुल कीमत का लगभग 17% से 22%, 2028 से 3 साल में",
+      "about": "दवाओं और खाने की चीज़ों में लगने वाला सामान बनाती है, और अब बैटरी का सामान बनाना शुरू कर रही है।",
+      "happened": "इसकी सहायक कंपनी ने दक्षिण कोरिया की एक बड़ी बैटरी सामान कंपनी के साथ पक्का समझौता किया है। यह 2028 से 2030 तक आयरन फॉस्फेट देगी, जो इलेक्ट्रिक गाड़ियों की बैटरी बनाने में लगता है।",
+      "how_big": "कंपनी के अनुमान से तीन साल में यह सौदा 30 से 40 करोड़ अमेरिकी डॉलर, यानी लगभग ₹2,800 से ₹3,700 करोड़ का है। यह शेयर बाज़ार में पूरी कंपनी की कीमत का लगभग 17% से 22% है।",
+      "catch": "यह सामान बनाने वाली फैक्ट्री अभी बन रही है, और सप्लाई 2028 से ही शुरू होगी। रकम सिर्फ अनुमान है, और कोरिया की कंपनी का नाम नहीं बताया गया।",
+      "watch": "फैक्ट्री कब तैयार होती है, और क्या तय रकम वाला आखिरी सौदा होता है।",
+      "strength_why": "समझौते पर दस्तखत हो चुके हैं और यह कंपनी के हिसाब से बड़ा है, पर सप्लाई 2028 से शुरू होगी, इसलिए पैसा आने में एक साल से ज़्यादा लगेगा।"
+     },
+     "checks": {
+      "company_cr": 16836,
+      "traded_cr": 34.39,
+      "loans_cr": 188,
+      "own_cr": 973,
+      "loans_at": "2026-09-30",
+      "lender": false,
+      "price_times": 120.9,
+      "price_why": null,
+      "few": "ok",
+      "debt": "ok",
+      "cost": "warn"
+     }
     }
    ],
    "left_out": [
@@ -898,6 +973,21 @@
      "name": "Beta Drugs",
      "why": "Mexico approved its factory for cancer medicine ingredients, but it gave no sales figure.",
      "why_hi": "मेक्सिको ने कैंसर की दवाओं का कच्चा माल बनाने वाली इसकी फैक्ट्री को मंज़ूरी दी, पर बिक्री का कोई आँकड़ा नहीं दिया।"
+    },
+    {
+     "name": "Tejas Networks",
+     "why": "It was chosen to supply over 20,000 routers for the government's village internet project, but gave no amount.",
+     "why_hi": "इसे सरकार की गाँवों में इंटरनेट पहुँचाने की योजना के लिए 20,000 से ज़्यादा राउटर देने के लिए चुना गया, पर रकम नहीं बताई।"
+    },
+    {
+     "name": "Sharda Motor",
+     "why": "Its new factory at Haridwar has started, but it was planned to cost only about ₹20 crore.",
+     "why_hi": "हरिद्वार में इसकी नई फैक्ट्री शुरू हो गई है, पर उस पर सिर्फ लगभग ₹20 करोड़ खर्च होने थे।"
+    },
+    {
+     "name": "Yes Bank",
+     "why": "A news report says Japan's SMBC may buy it. The bank did not confirm this. Its board meets on 30 December to discuss raising money.",
+     "why_hi": "एक खबर के मुताबिक जापान की SMBC इसे खरीद सकती है। बैंक ने इसकी पुष्टि नहीं की। पैसा जुटाने पर इसके बोर्ड की बैठक 30 दिसंबर को है।"
     }
    ]
   },
@@ -2350,7 +2440,7 @@
    },
    "checked_at": "2026-12-26T11:52",
    "checks": {
-    "company_cr": 1146,
+    "company_cr": 1113,
     "traded_cr": 10.2,
     "loans_cr": 74,
     "own_cr": 199,
@@ -2404,7 +2494,7 @@
    },
    "checked_at": "2026-12-26T11:52",
    "checks": {
-    "company_cr": 13047,
+    "company_cr": 13010,
     "traded_cr": 265.49,
     "loans_cr": 1819,
     "own_cr": 3428,
@@ -2452,7 +2542,7 @@
    },
    "checked_at": "2026-12-25T18:53",
    "checks": {
-    "company_cr": 57511,
+    "company_cr": 58243,
     "traded_cr": 790.7,
     "loans_cr": 0,
     "own_cr": 16970,
@@ -2506,7 +2596,7 @@
    },
    "checked_at": "2026-12-25T18:53",
    "checks": {
-    "company_cr": 1920,
+    "company_cr": 1922,
     "traded_cr": 18.12,
     "loans_cr": 1083,
     "own_cr": 1119,
@@ -2560,13 +2650,13 @@
    },
    "checked_at": "2026-12-25T15:53",
    "checks": {
-    "company_cr": 3759,
+    "company_cr": 3738,
     "traded_cr": 24.88,
     "loans_cr": 957,
     "own_cr": 2168,
     "loans_at": "2026-09-30",
     "lender": false,
-    "price_times": 26.7,
+    "price_times": 26.6,
     "price_why": null,
     "few": "ok",
     "debt": "ok",
@@ -2607,7 +2697,7 @@
    },
    "checked_at": "2026-12-25T15:53",
    "checks": {
-    "company_cr": 31539,
+    "company_cr": 29738,
     "traded_cr": 1112.39,
     "loans_cr": null,
     "own_cr": null,
@@ -2661,13 +2751,13 @@
    },
    "checked_at": "2026-12-25T15:53",
    "checks": {
-    "company_cr": 15087,
+    "company_cr": 15239,
     "traded_cr": 212.58,
     "loans_cr": 654,
     "own_cr": 1510,
     "loans_at": "2026-09-30",
     "lender": false,
-    "price_times": 108.6,
+    "price_times": 109.7,
     "price_why": null,
     "few": "ok",
     "debt": "ok",
@@ -2709,13 +2799,13 @@
     "watch": "टैक्स की अपील में क्या होता है, और क्या अक्टूबर से दिसंबर के नतीजों में मुनाफ़ा बढ़ता रहता है।"
    },
    "checks": {
-    "company_cr": 17922,
+    "company_cr": 17857,
     "traded_cr": 78.23,
     "loans_cr": 183,
     "own_cr": 6019,
     "loans_at": "2026-09-30",
     "lender": false,
-    "price_times": 112.1,
+    "price_times": 111.7,
     "price_why": null,
     "few": "ok",
     "debt": "ok",
@@ -2757,7 +2847,7 @@
     "watch": "क्या ग्राहक बढ़े हुए खर्च का कुछ हिस्सा देता है, और क्या अक्टूबर से दिसंबर के नतीजों में फिर मुनाफ़ा होता है।"
    },
    "checks": {
-    "company_cr": 3032,
+    "company_cr": 3017,
     "traded_cr": 8.91,
     "loans_cr": 46,
     "own_cr": 404,
@@ -2811,13 +2901,13 @@
     "watch": "अक्टूबर से दिसंबर के नतीजे, और क्या TeamLease Edtech की खरीद पूरी होती है।"
    },
    "checks": {
-    "company_cr": 40948,
+    "company_cr": 40873,
     "traded_cr": 66.82,
     "loans_cr": 12,
     "own_cr": 4709,
     "loans_at": "2026-09-30",
     "lender": false,
-    "price_times": 437.4,
+    "price_times": 436.6,
     "price_why": null,
     "few": "ok",
     "debt": "ok",
@@ -2852,7 +2942,7 @@
     "watch": "शेयर बाज़ार में आने के बाद इसके पहले तिमाही नतीजे, और क्या एक बार की कमाई के बिना भी मुनाफ़ा होता है।"
    },
    "checks": {
-    "company_cr": 9400,
+    "company_cr": 9872,
     "traded_cr": 739.8,
     "loans_cr": null,
     "own_cr": null,
@@ -3847,7 +3937,7 @@
   ]
  },
  "market": {
-  "checked": "2026-12-28T11:53",
+  "checked": "2026-12-28T15:53",
   "days": {
    "2026-12-28": {
     "open": true
