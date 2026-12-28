@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-28T20:50",
+ "checked": "2026-12-29T00:03",
  "prices": {
   "AEROFLEX": {
    "price": 512.65,
@@ -3996,70 +3996,6 @@
       10.8
      ]
     ]
-   },
-   {
-    "date": "2026-09-29",
-    "symbol": "BSE",
-    "name": "BSE",
-    "cr": 1677.6,
-    "price": 3200.0,
-    "part": 1.29,
-    "funds": [
-     [
-      "UTI",
-      868.1
-     ],
-     [
-      "Nippon India",
-      809.5
-     ]
-    ]
-   },
-   {
-    "date": "2026-09-29",
-    "symbol": "AXISCADES",
-    "name": "Axiscades Technologies",
-    "cr": 414.3,
-    "price": 1824.0,
-    "part": 5.31,
-    "funds": [
-     [
-      "Kotak Mahindra",
-      380.0
-     ],
-     [
-      "Abakkus",
-      34.3
-     ]
-    ]
-   },
-   {
-    "date": "2026-09-29",
-    "symbol": "HONASA",
-    "name": "Honasa Consumer",
-    "cr": 150.0,
-    "price": 450.0,
-    "part": 1.02,
-    "funds": [
-     [
-      "Franklin Templeton",
-      150.0
-     ]
-    ]
-   },
-   {
-    "date": "2026-09-29",
-    "symbol": "CENTUM",
-    "name": "Centum Electronics",
-    "cr": 51.5,
-    "price": 4928.89,
-    "part": 0.71,
-    "funds": [
-     [
-      "Motilal Oswal",
-      51.5
-     ]
-    ]
    }
   ],
   "quiet": [
@@ -4085,11 +4021,8 @@
   ]
  },
  "market": {
-  "checked": "2026-12-28T20:52",
+  "checked": "2026-12-29T00:06",
   "days": {
-   "2026-12-28": {
-    "open": true
-   },
    "2026-12-29": {
     "open": true
    },
@@ -4133,6 +4066,9 @@
     "open": true
    },
    "2027-01-12": {
+    "open": true
+   },
+   "2027-01-13": {
     "open": true
    }
   }
