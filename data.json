@@ -1,180 +1,185 @@
 {
- "checked": "2026-12-28T15:50",
+ "checked": "2026-12-28T18:50",
  "prices": {
   "AEROFLEX": {
    "price": 512.65,
    "prev": 531.1,
-   "at": "2026-12-28T15:50"
+   "at": "2026-12-28T16:00"
   },
   "BONDADA": {
    "price": 257.45,
    "prev": 253.85,
-   "at": "2026-12-28T15:52"
+   "at": "2026-12-28T16:00"
   },
   "INTEGRIS": {
    "price": 579.5,
    "prev": 558.85,
-   "at": "2026-12-28T15:52"
+   "at": "2026-12-28T16:00"
   },
   "JUBLINGREA": {
    "price": 641.65,
    "prev": 662.4,
-   "at": "2026-12-28T15:51"
+   "at": "2026-12-28T16:00"
   },
   "MUKANDLTD": {
    "price": 131.06,
    "prev": 134.93,
-   "at": "2026-12-28T15:52"
+   "at": "2026-12-28T16:00"
   },
   "VINATIORGA": {
    "price": 1233.8,
    "prev": 1171.1,
-   "at": "2026-12-28T15:52"
+   "at": "2026-12-28T16:00"
   },
   "PACEDIGITK": {
    "price": 168.49,
    "prev": 168.48,
-   "at": "2026-12-28T15:52"
+   "at": "2026-12-28T16:00"
   },
   "PANACEABIO": {
    "price": 366.3,
    "prev": 370.45,
-   "at": "2026-12-28T15:52"
+   "at": "2026-12-28T16:00"
   },
   "SWANDEF": {
    "price": 2467.1,
    "prev": 2566.4,
-   "at": "2026-12-28T15:52"
+   "at": "2026-12-28T16:00"
   },
   "PANACHE": {
    "price": 925.75,
    "prev": 899,
-   "at": "2026-12-28T15:52"
+   "at": "2026-12-28T16:00"
   },
   "KAYNES": {
    "price": 2724,
    "prev": 2709,
-   "at": "2026-12-28T15:52"
+   "at": "2026-12-28T16:00"
   },
   "STLTECH": {
    "price": 590.05,
    "prev": 577.2,
-   "at": "2026-12-28T15:52"
+   "at": "2026-12-28T16:00"
   },
   "RAMKY": {
    "price": 344.15,
    "prev": 326.6,
-   "at": "2026-12-28T15:52"
+   "at": "2026-12-28T16:00"
   },
   "ATOMBERG": {
    "price": 179.9,
    "prev": 172.54,
-   "at": "2026-12-28T15:51"
+   "at": "2026-12-28T16:00"
   },
   "PWL": {
    "price": 140.44,
    "prev": 143.14,
-   "at": "2026-12-28T15:51"
+   "at": "2026-12-28T16:00"
   },
   "HCC": {
    "price": 14.27,
    "prev": 14.48,
-   "at": "2026-12-28T15:52"
+   "at": "2026-12-28T16:00"
   },
   "MOSCHIP": {
    "price": 154.07,
    "prev": 156.86,
-   "at": "2026-12-28T15:52"
+   "at": "2026-12-28T16:00"
   },
   "PINELABS": {
    "price": 154.53,
    "prev": 157.84,
-   "at": "2026-12-28T15:52"
+   "at": "2026-12-28T16:00"
   },
   "APOLLO": {
    "price": 410.1,
    "prev": 413.65,
-   "at": "2026-12-28T15:51"
+   "at": "2026-12-28T16:00"
   },
   "BHARATFORG": {
    "price": 1863.2,
    "prev": 1840.9,
-   "at": "2026-12-28T15:51"
+   "at": "2026-12-28T16:00"
   },
   "PRISMOYO": {
    "price": 16.84,
    "prev": 17.23,
-   "at": "2026-12-28T15:52"
+   "at": "2026-12-28T16:00"
   },
   "BEML": {
    "price": 2411.7,
    "prev": 2383.5,
-   "at": "2026-12-28T15:51"
+   "at": "2026-12-28T16:00"
   },
   "HMAAGRO": {
    "price": 38.39,
    "prev": 38.34,
-   "at": "2026-12-28T15:52"
+   "at": "2026-12-28T16:00"
   },
   "SWIGGY": {
    "price": 211,
    "prev": 205.93,
-   "at": "2026-12-28T15:52"
+   "at": "2026-12-28T16:00"
   },
   "WEWORK": {
    "price": 651.6,
    "prev": 648.15,
-   "at": "2026-12-28T15:52"
+   "at": "2026-12-28T16:00"
   },
   "DATAPATTNS": {
    "price": 5192,
    "prev": 5225.6,
-   "at": "2026-12-28T15:52"
+   "at": "2026-12-28T16:00"
   },
   "MKJEWELS": {
    "price": 197.74,
    "prev": 180.06,
-   "at": "2026-12-28T15:51"
+   "at": "2026-12-28T16:00"
   },
   "OLAELEC": {
    "price": 28.11,
    "prev": 28.56,
-   "at": "2026-12-28T15:52"
+   "at": "2026-12-28T16:00"
   },
   "MATANGI": {
    "price": 145.9,
    "prev": 147.18,
-   "at": "2026-12-28T15:51"
+   "at": "2026-12-28T16:00"
   },
   "OLECTRA": {
    "price": 1015.3,
    "prev": 969.35,
-   "at": "2026-12-28T15:51"
+   "at": "2026-12-28T16:00"
   },
   "PGEL": {
    "price": 549.45,
    "prev": 539.3,
-   "at": "2026-12-28T15:52"
+   "at": "2026-12-28T16:00"
   },
   "TANFACIND": {
    "price": 3447.6,
    "prev": 3413.8,
-   "at": "2026-12-28T15:51"
+   "at": "2026-12-28T16:00"
   },
   "MANAKCOAT": {
    "price": 132.05,
    "prev": 143.03,
-   "at": "2026-12-28T15:52"
+   "at": "2026-12-28T16:00"
   },
   "SUDEEPPHRM": {
    "price": 1601,
    "prev": 1490.6,
-   "at": "2026-12-28T15:51"
+   "at": "2026-12-28T16:00"
+  },
+  "PREMEXPLN": {
+   "price": 538.35,
+   "prev": 554.1,
+   "at": "2026-12-28T16:00"
   }
  },
  "tags": {
   "AEROFLEX": {
-   "at": "2026-12-24",
+   "at": "2026-12-28",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -182,7 +187,7 @@
    "watch": []
   },
   "BONDADA": {
-   "at": "2026-12-24",
+   "at": "2026-12-28",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -190,7 +195,7 @@
    "watch": []
   },
   "INTEGRIS": {
-   "at": "2026-12-24",
+   "at": "2026-12-28",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -198,7 +203,7 @@
    "watch": []
   },
   "JUBLINGREA": {
-   "at": "2026-12-24",
+   "at": "2026-12-28",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -206,7 +211,7 @@
    "watch": []
   },
   "KAYNES": {
-   "at": "2026-12-24",
+   "at": "2026-12-28",
    "series": "EQ",
    "limit": "No Band",
    "tight": false,
@@ -214,7 +219,7 @@
    "watch": []
   },
   "MUKANDLTD": {
-   "at": "2026-12-24",
+   "at": "2026-12-28",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -222,7 +227,7 @@
    "watch": []
   },
   "PACEDIGITK": {
-   "at": "2026-12-24",
+   "at": "2026-12-28",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -230,7 +235,7 @@
    "watch": []
   },
   "PANACEABIO": {
-   "at": "2026-12-24",
+   "at": "2026-12-28",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -238,7 +243,7 @@
    "watch": []
   },
   "PANACHE": {
-   "at": "2026-12-24",
+   "at": "2026-12-28",
    "series": "BE",
    "limit": "5",
    "tight": true,
@@ -251,7 +256,7 @@
    ]
   },
   "STLTECH": {
-   "at": "2026-12-24",
+   "at": "2026-12-28",
    "series": "BE",
    "limit": "5",
    "tight": true,
@@ -264,7 +269,7 @@
    ]
   },
   "SWANDEF": {
-   "at": "2026-12-24",
+   "at": "2026-12-28",
    "series": "BE",
    "limit": "5",
    "tight": true,
@@ -277,7 +282,7 @@
    ]
   },
   "VINATIORGA": {
-   "at": "2026-12-24",
+   "at": "2026-12-28",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -285,7 +290,7 @@
    "watch": []
   },
   "RAMKY": {
-   "at": "2026-12-24",
+   "at": "2026-12-28",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -293,7 +298,7 @@
    "watch": []
   },
   "ATOMBERG": {
-   "at": "2026-12-24",
+   "at": "2026-12-28",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -301,7 +306,7 @@
    "watch": []
   },
   "PWL": {
-   "at": "2026-12-24",
+   "at": "2026-12-28",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -309,7 +314,7 @@
    "watch": []
   },
   "HCC": {
-   "at": "2026-12-24",
+   "at": "2026-12-28",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -317,7 +322,7 @@
    "watch": []
   },
   "MOSCHIP": {
-   "at": "2026-12-24",
+   "at": "2026-12-28",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -325,7 +330,7 @@
    "watch": []
   },
   "PINELABS": {
-   "at": "2026-12-24",
+   "at": "2026-12-28",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -333,7 +338,7 @@
    "watch": []
   },
   "APOLLO": {
-   "at": "2026-12-24",
+   "at": "2026-12-28",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -341,7 +346,7 @@
    "watch": []
   },
   "BHARATFORG": {
-   "at": "2026-12-24",
+   "at": "2026-12-28",
    "series": "EQ",
    "limit": "No Band",
    "tight": false,
@@ -349,7 +354,7 @@
    "watch": []
   },
   "PRISMOYO": {
-   "at": "2026-12-24",
+   "at": "2026-12-28",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -357,7 +362,7 @@
    "watch": []
   },
   "BEML": {
-   "at": "2026-12-24",
+   "at": "2026-12-28",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -365,7 +370,7 @@
    "watch": []
   },
   "HMAAGRO": {
-   "at": "2026-12-24",
+   "at": "2026-12-28",
    "series": "EQ",
    "limit": "10",
    "tight": true,
@@ -378,7 +383,7 @@
    ]
   },
   "SWIGGY": {
-   "at": "2026-12-24",
+   "at": "2026-12-28",
    "series": "EQ",
    "limit": "No Band",
    "tight": false,
@@ -386,7 +391,7 @@
    "watch": []
   },
   "WEWORK": {
-   "at": "2026-12-24",
+   "at": "2026-12-28",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -394,7 +399,7 @@
    "watch": []
   },
   "DATAPATTNS": {
-   "at": "2026-12-24",
+   "at": "2026-12-28",
    "series": "EQ",
    "limit": "No Band",
    "tight": false,
@@ -402,7 +407,7 @@
    "watch": []
   },
   "MKJEWELS": {
-   "at": "2026-12-24",
+   "at": "2026-12-28",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -410,7 +415,7 @@
    "watch": []
   },
   "OLAELEC": {
-   "at": "2026-12-24",
+   "at": "2026-12-28",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -418,7 +423,7 @@
    "watch": []
   },
   "MATANGI": {
-   "at": "2026-12-24",
+   "at": "2026-12-28",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -426,7 +431,7 @@
    "watch": []
   },
   "OLECTRA": {
-   "at": "2026-12-24",
+   "at": "2026-12-28",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -434,7 +439,7 @@
    "watch": []
   },
   "PGEL": {
-   "at": "2026-12-24",
+   "at": "2026-12-28",
    "series": "EQ",
    "limit": "No Band",
    "tight": false,
@@ -442,7 +447,7 @@
    "watch": []
   },
   "TANFACIND": {
-   "at": "2026-12-24",
+   "at": "2026-12-28",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -450,7 +455,7 @@
    "watch": []
   },
   "MANAKCOAT": {
-   "at": "2026-12-24",
+   "at": "2026-12-28",
    "series": "EQ",
    "limit": "10",
    "tight": true,
@@ -463,7 +468,7 @@
    ]
   },
   "SUDEEPPHRM": {
-   "at": "2026-12-24",
+   "at": "2026-12-28",
    "series": "EQ",
    "limit": "10",
    "tight": true,
@@ -474,6 +479,14 @@
      "stage": 1
     }
    ]
+  },
+  "PREMEXPLN": {
+   "at": "2026-12-28",
+   "series": "EQ",
+   "limit": "20",
+   "tight": false,
+   "suspended": false,
+   "watch": []
   }
  },
  "lists": [
@@ -941,6 +954,120 @@
       "debt": "ok",
       "cost": "warn"
      }
+    },
+    {
+     "symbol": "PREMEXPLN",
+     "name": "Premier Explosives",
+     "news": "New order from the Ministry of Defence",
+     "filed": "2026-12-28T17:44",
+     "link": "https://nsearchives.nseindia.in/corporate/PREMEXPLN_28122026174412_BSENSEReceiptofOrdersMOD28122026.pdf",
+     "prev_close": 538.35,
+     "listed_price": 538.35,
+     "listed_at": "2026-12-28T18:50",
+     "about": "Makes explosives and rocket fuel for the armed forces, space work and mining.",
+     "happened": "The Ministry of Defence ordered counter measures from it. These protect aircraft and other equipment from enemy missiles. They must be delivered within 12 months.",
+     "how_big": "The orders are worth ₹374.84 crore including tax. That is about 13% of what the whole company is worth on the stock market.",
+     "catch": "The amount includes tax, so the company keeps less than this. It has not said how much profit it expects. It must deliver everything within a year.",
+     "watch": "Whether it delivers on time, and how much sales grow in the coming results.",
+     "amount": "₹374.84 crore order",
+     "amount_note": "About 13% of what the company is worth, within 12 months",
+     "strength": {
+      "amount_cr": 374.84,
+      "firm": "done",
+      "money": "2027-12",
+      "label": "medium",
+      "points": [
+       1,
+       2,
+       2
+      ],
+      "missing": []
+     },
+     "order": "order",
+     "project": false,
+     "strength_why": "The order is confirmed, a useful size for the company, and is to be delivered within a year.",
+     "hi": {
+      "news": "रक्षा मंत्रालय से नया ऑर्डर",
+      "amount": "₹374.84 करोड़ का ऑर्डर",
+      "amount_note": "कंपनी की कुल कीमत का लगभग 13%, 12 महीनों में",
+      "about": "सेना, अंतरिक्ष के काम और खदानों के लिए विस्फोटक और रॉकेट का ईंधन बनाती है।",
+      "happened": "रक्षा मंत्रालय ने इससे काउंटर मेज़र मँगवाए हैं। ये विमानों और दूसरे सामान को दुश्मन की मिसाइलों से बचाते हैं। इन्हें 12 महीनों में देना है।",
+      "how_big": "ऑर्डर टैक्स मिलाकर ₹374.84 करोड़ के हैं। यह शेयर बाज़ार में पूरी कंपनी की कीमत का लगभग 13% है।",
+      "catch": "इस रकम में टैक्स भी शामिल है, इसलिए कंपनी के पास इससे कम आएगा। उसने नहीं बताया कि कितना मुनाफ़ा होगा। सारा सामान एक साल में देना है।",
+      "watch": "सामान समय पर दिया जाता है या नहीं, और आने वाले नतीजों में बिक्री कितनी बढ़ती है।",
+      "strength_why": "ऑर्डर पक्का है, कंपनी के हिसाब से अच्छा है, और एक साल में पूरा करना है।"
+     },
+     "checks": {
+      "company_cr": 2894,
+      "traded_cr": 3.42,
+      "loans_cr": 49,
+      "own_cr": 302,
+      "loans_at": "2026-09-30",
+      "lender": false,
+      "price_times": 104.4,
+      "price_why": null,
+      "few": "ok",
+      "debt": "ok",
+      "cost": "warn"
+     }
+    },
+    {
+     "symbol": "HCC",
+     "name": "Hindustan Construction Company (HCC)",
+     "news": "New order to build a cement plant for the Adani Group",
+     "filed": "2026-12-28T17:30",
+     "link": "https://nsearchives.nseindia.in/corporate/HCC_28122026173041_Exchange.pdf",
+     "prev_close": 14.27,
+     "listed_price": 14.27,
+     "listed_at": "2026-12-28T18:50",
+     "about": "Builds dams, tunnels, bridges, railways and factories.",
+     "happened": "Ambuja Cements, part of the Adani Group, gave it a contract through a subsidiary to build a cement grinding plant at Kalyan in Maharashtra. This is separate from the railway contract it announced on 25 December.",
+     "how_big": "The contract is worth about ₹375 crore. That is about 10% of what the whole company is worth on the stock market.",
+     "catch": "The company did not say when the work must be finished or how much profit it expects.",
+     "watch": "When the work starts, and how long it will take.",
+     "amount": "₹375 crore contract",
+     "amount_note": "About 10% of what the company is worth",
+     "strength": {
+      "amount_cr": 375,
+      "firm": "done",
+      "money": null,
+      "label": "medium",
+      "points": [
+       1,
+       2,
+       0
+      ],
+      "missing": [
+       "money"
+      ]
+     },
+     "order": "order",
+     "project": false,
+     "strength_why": "The contract is won and a useful size for the company, but it did not say how long the work will take.",
+     "hi": {
+      "news": "अदाणी ग्रुप का सीमेंट प्लांट बनाने का नया ऑर्डर",
+      "amount": "₹375 करोड़ का ठेका",
+      "amount_note": "कंपनी की कुल कीमत का लगभग 10%",
+      "about": "बाँध, सुरंगें, पुल, रेलवे और फैक्ट्रियाँ बनाती है।",
+      "happened": "अदाणी ग्रुप की अंबुजा सीमेंट्स ने अपनी सहायक कंपनी के ज़रिए इसे महाराष्ट्र के कल्याण में सीमेंट पीसने का प्लांट बनाने का ठेका दिया है। यह 25 दिसंबर को बताए गए रेलवे के ठेके से अलग है।",
+      "how_big": "ठेका लगभग ₹375 करोड़ का है। यह शेयर बाज़ार में पूरी कंपनी की कीमत का लगभग 10% है।",
+      "catch": "कंपनी ने नहीं बताया कि काम कब तक पूरा करना है या कितना मुनाफ़ा होगा।",
+      "watch": "काम कब शुरू होता है और कितना समय लगता है।",
+      "strength_why": "ठेका मिल चुका है और कंपनी के हिसाब से अच्छा है, पर यह नहीं बताया गया कि काम में कितना समय लगेगा।"
+     },
+     "checks": {
+      "company_cr": 3738,
+      "traded_cr": 24.82,
+      "loans_cr": 957,
+      "own_cr": 2168,
+      "loans_at": "2026-09-30",
+      "lender": false,
+      "price_times": 26.6,
+      "price_why": null,
+      "few": "ok",
+      "debt": "ok",
+      "cost": "ok"
+     }
     }
    ],
    "left_out": [
@@ -988,6 +1115,21 @@
      "name": "Yes Bank",
      "why": "A news report says Japan's SMBC may buy it. The bank did not confirm this. Its board meets on 30 December to discuss raising money.",
      "why_hi": "एक खबर के मुताबिक जापान की SMBC इसे खरीद सकती है। बैंक ने इसकी पुष्टि नहीं की। पैसा जुटाने पर इसके बोर्ड की बैठक 30 दिसंबर को है।"
+    },
+    {
+     "name": "Highway Infrastructure",
+     "why": "It signed a one-year contract worth ₹108 crore to collect tolls in Ahmedabad. It had already announced winning this on 10 December.",
+     "why_hi": "इसने अहमदाबाद में एक साल तक टोल वसूलने का ₹108 करोड़ का समझौता किया। इसके मिलने की खबर यह 10 दिसंबर को ही दे चुकी थी।"
+    },
+    {
+     "name": "Power and Instrumentation (Gujarat)",
+     "why": "With a partner, it won a ₹225 crore solar order, which is very big for its size. But very few of its shares are bought and sold in a day.",
+     "why_hi": "इसे एक साझेदार के साथ ₹225 करोड़ का सोलर ऑर्डर मिला, जो इसके आकार के हिसाब से बहुत बड़ा है। पर इसके बहुत कम शेयर रोज़ खरीदे-बेचे जाते हैं।"
+    },
+    {
+     "name": "Rail Vikas Nigam",
+     "why": "It made the lowest bid for a railway power line job, but the order is not placed yet.",
+     "why_hi": "रेलवे की बिजली लाइन के एक काम के लिए इसकी बोली सबसे कम रही, पर ऑर्डर अभी नहीं मिला है।"
     }
    ]
   },
@@ -2441,7 +2583,7 @@
    "checked_at": "2026-12-26T11:52",
    "checks": {
     "company_cr": 1113,
-    "traded_cr": 10.2,
+    "traded_cr": 10.83,
     "loans_cr": 74,
     "own_cr": 199,
     "loans_at": "2026-09-30",
@@ -2543,7 +2685,7 @@
    "checked_at": "2026-12-25T18:53",
    "checks": {
     "company_cr": 58243,
-    "traded_cr": 790.7,
+    "traded_cr": 800.53,
     "loans_cr": 0,
     "own_cr": 16970,
     "loans_at": "2026-09-30",
@@ -2597,7 +2739,7 @@
    "checked_at": "2026-12-25T18:53",
    "checks": {
     "company_cr": 1922,
-    "traded_cr": 18.12,
+    "traded_cr": 16.34,
     "loans_cr": 1083,
     "own_cr": 1119,
     "loans_at": "2026-09-30",
@@ -2617,6 +2759,11 @@
    "now": "It is winning new work and has a new chief executive since November. But its profit fell in its latest results.",
    "news": [
     {
+     "filed": "2026-12-28T17:30",
+     "link": "https://nsearchives.nseindia.in/corporate/HCC_28122026173041_Exchange.pdf",
+     "text": "It won a contract of about ₹375 crore from the Adani Group's Ambuja Cements to build a cement grinding plant at Kalyan in Maharashtra. That is about 10% of what the company is worth."
+    },
+    {
      "filed": "2026-12-25T10:26",
      "link": "https://nsearchives.nseindia.in/corporate/HCC_25122026102648_Exchange.pdf",
      "text": "It won a ₹234 crore contract on the new railway line to Sikkim, to finish in 12 months. That is about 6% of what the company is worth."
@@ -2625,11 +2772,6 @@
      "filed": "2026-12-18T19:26",
      "link": "https://nsearchives.nseindia.in/corporate/HCC_18122026192621_Exchange.pdf",
      "text": "The rating agency ICRA raised its score for the company's loans by one step. The score is still in the range seen as risky."
-    },
-    {
-     "filed": "2026-12-04T14:54",
-     "link": "https://nsearchives.nseindia.in/corporate/HCC_04122026145408_Exchange.pdf",
-     "text": "It won a second contract of about ₹204 crore from Hindalco, for an aluminium plant in Odisha."
     }
    ],
    "results": "From July to September 2026, profit fell to ₹23 crore from ₹48 crore a year earlier. Its total income fell 6% to ₹925 crore.",
@@ -2640,18 +2782,18 @@
     "about": "बाँध, सुरंगें, पुल, सड़कें और बिजली घर बनाती है।",
     "now": "इसे नए काम मिल रहे हैं और नवंबर से इसके नए मुख्य अधिकारी हैं। पर पिछले नतीजों में इसका मुनाफ़ा घटा है।",
     "news": [
+     "इसे अदाणी ग्रुप की अंबुजा सीमेंट्स से महाराष्ट्र के कल्याण में सीमेंट पीसने का प्लांट बनाने का लगभग ₹375 करोड़ का ठेका मिला। यह कंपनी की कुल कीमत का लगभग 10% है।",
      "इसे सिक्किम जाने वाली नई रेल लाइन पर ₹234 करोड़ का ठेका मिला, जिसे 12 महीने में पूरा करना है। यह कंपनी की कुल कीमत का लगभग 6% है।",
-     "रेटिंग एजेंसी ICRA ने कंपनी के कर्ज़ की रेटिंग एक कदम बढ़ाई। यह रेटिंग अभी भी जोखिम वाली श्रेणी में है।",
-     "इसे Hindalco से लगभग ₹204 करोड़ का दूसरा ठेका मिला, ओडिशा के एक एल्युमिनियम प्लांट के लिए।"
+     "रेटिंग एजेंसी ICRA ने कंपनी के कर्ज़ की रेटिंग एक कदम बढ़ाई। यह रेटिंग अभी भी जोखिम वाली श्रेणी में है।"
     ],
     "results": "जुलाई से सितंबर 2026 में मुनाफ़ा घटकर ₹23 करोड़ रह गया, जो एक साल पहले ₹48 करोड़ था। कुल कमाई 6% घटकर ₹925 करोड़ रही।",
     "catch": "इसका मुनाफ़ा हर तिमाही में बहुत ऊपर-नीचे होता है। बड़े निर्माण के काम में देरी और बढ़े हुए खर्च का जोखिम भी रहता है।",
     "watch": "क्या अक्टूबर से दिसंबर के नतीजों में मुनाफ़ा सुधरता है, और क्या नए ऑर्डर मिलते रहते हैं।"
    },
-   "checked_at": "2026-12-25T15:53",
+   "checked_at": "2026-12-28T18:50",
    "checks": {
     "company_cr": 3738,
-    "traded_cr": 24.88,
+    "traded_cr": 24.82,
     "loans_cr": 957,
     "own_cr": 2168,
     "loans_at": "2026-09-30",
@@ -2698,7 +2840,7 @@
    "checked_at": "2026-12-25T15:53",
    "checks": {
     "company_cr": 29738,
-    "traded_cr": 1112.39,
+    "traded_cr": 1454.32,
     "loans_cr": null,
     "own_cr": null,
     "loans_at": null,
@@ -2752,7 +2894,7 @@
    "checked_at": "2026-12-25T15:53",
    "checks": {
     "company_cr": 15239,
-    "traded_cr": 212.58,
+    "traded_cr": 196.63,
     "loans_cr": 654,
     "own_cr": 1510,
     "loans_at": "2026-09-30",
@@ -2902,7 +3044,7 @@
    },
    "checks": {
     "company_cr": 40873,
-    "traded_cr": 66.82,
+    "traded_cr": 61.82,
     "loans_cr": 12,
     "own_cr": 4709,
     "loans_at": "2026-09-30",
@@ -2943,7 +3085,7 @@
    },
    "checks": {
     "company_cr": 9872,
-    "traded_cr": 739.8,
+    "traded_cr": 622.44,
     "loans_cr": null,
     "own_cr": null,
     "loans_at": null,
@@ -3922,6 +4064,12 @@
   ],
   "quiet": [
    {
+    "date": "2026-12-28",
+    "by_funds": 0.0,
+    "funds": [],
+    "so_far": true
+   },
+   {
     "date": "2026-12-24",
     "by_funds": 0.011,
     "funds": [
@@ -3937,7 +4085,7 @@
   ]
  },
  "market": {
-  "checked": "2026-12-28T15:53",
+  "checked": "2026-12-28T18:54",
   "days": {
    "2026-12-28": {
     "open": true
