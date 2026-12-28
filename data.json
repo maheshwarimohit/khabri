@@ -501,7 +501,8 @@
       "debt": "ok",
       "cost": "unknown"
      },
-     "order": null
+     "order": null,
+     "project": false
     },
     {
      "symbol": "RAMKY",
@@ -559,7 +560,8 @@
       "debt": "ok",
       "cost": "ok"
      },
-     "order": null
+     "order": null,
+     "project": true
     },
     {
      "symbol": "PGEL",
@@ -617,7 +619,8 @@
       "debt": "ok",
       "cost": "warn"
      },
-     "order": null
+     "order": null,
+     "project": true
     },
     {
      "symbol": "OLECTRA",
@@ -675,7 +678,8 @@
       "debt": "ok",
       "cost": "ok"
      },
-     "order": "letter"
+     "order": "letter",
+     "project": false
     },
     {
      "symbol": "TANFACIND",
@@ -730,7 +734,8 @@
       "debt": "unknown",
       "cost": "unknown"
      },
-     "order": null
+     "order": null,
+     "project": true
     },
     {
      "symbol": "HCC",
@@ -785,7 +790,8 @@
       "debt": "ok",
       "cost": "ok"
      },
-     "order": "order"
+     "order": "order",
+     "project": false
     }
    ],
    "left_out": [
@@ -861,7 +867,8 @@
       "debt": "ok",
       "cost": "unknown"
      },
-     "order": null
+     "order": null,
+     "project": false
     },
     {
      "symbol": "OLECTRA",
@@ -919,7 +926,8 @@
       "debt": "ok",
       "cost": "ok"
      },
-     "order": "letter"
+     "order": "letter",
+     "project": false
     },
     {
      "symbol": "PGEL",
@@ -977,7 +985,8 @@
       "debt": "ok",
       "cost": "warn"
      },
-     "order": null
+     "order": null,
+     "project": true
     },
     {
      "symbol": "TANFACIND",
@@ -1032,7 +1041,8 @@
       "debt": "unknown",
       "cost": "unknown"
      },
-     "order": null
+     "order": null,
+     "project": true
     }
    ],
    "left_out": [
@@ -1110,7 +1120,8 @@
       "debt": "ok",
       "cost": "ok"
      },
-     "order": "order"
+     "order": "order",
+     "project": false
     },
     {
      "symbol": "BHARATFORG",
@@ -1169,7 +1180,8 @@
       "debt": "ok",
       "cost": "warn"
      },
-     "order": "letter"
+     "order": "letter",
+     "project": false
     },
     {
      "symbol": "WEWORK",
@@ -1225,7 +1237,8 @@
       "debt": "warn",
       "cost": "warn"
      },
-     "order": "signed"
+     "order": "signed",
+     "project": false
     },
     {
      "symbol": "BEML",
@@ -1284,7 +1297,8 @@
       "debt": "ok",
       "cost": "warn"
      },
-     "order": "letter"
+     "order": "letter",
+     "project": false
     },
     {
      "symbol": "DATAPATTNS",
@@ -1343,7 +1357,8 @@
       "debt": "ok",
       "cost": "warn"
      },
-     "order": "letter"
+     "order": "letter",
+     "project": false
     }
    ],
    "left_out": [
@@ -1456,7 +1471,8 @@
       "debt": "ok",
       "cost": "unknown"
      },
-     "order": "letter"
+     "order": "letter",
+     "project": false
     },
     {
      "symbol": "JUBLINGREA",
@@ -1514,7 +1530,8 @@
       "debt": "ok",
       "cost": "ok"
      },
-     "order": "signed"
+     "order": "signed",
+     "project": false
     },
     {
      "symbol": "MUKANDLTD",
@@ -1569,7 +1586,8 @@
       "debt": "warn",
       "cost": "unknown"
      },
-     "order": null
+     "order": null,
+     "project": false
     },
     {
      "symbol": "AEROFLEX",
@@ -1626,7 +1644,8 @@
       "debt": "ok",
       "cost": "warn"
      },
-     "order": null
+     "order": null,
+     "project": false
     },
     {
      "symbol": "VINATIORGA",
@@ -1681,7 +1700,8 @@
       "debt": "ok",
       "cost": "ok"
      },
-     "order": null
+     "order": null,
+     "project": false
     },
     {
      "symbol": "INTEGRIS",
@@ -1738,7 +1758,8 @@
       "debt": "ok",
       "cost": "unknown"
      },
-     "order": null
+     "order": null,
+     "project": false
     },
     {
      "symbol": "PANACEABIO",
@@ -1794,7 +1815,8 @@
       "debt": "ok",
       "cost": "warn"
      },
-     "order": "letter"
+     "order": "letter",
+     "project": false
     },
     {
      "symbol": "PACEDIGITK",
@@ -1849,7 +1871,8 @@
       "debt": "ok",
       "cost": "ok"
      },
-     "order": "letter"
+     "order": "letter",
+     "project": false
     },
     {
      "symbol": "SWANDEF",
@@ -1904,7 +1927,8 @@
       "debt": "ok",
       "cost": "warn"
      },
-     "order": "order"
+     "order": "order",
+     "project": false
     },
     {
      "symbol": "PANACHE",
@@ -1962,7 +1986,8 @@
       "debt": "ok",
       "cost": "warn"
      },
-     "order": "signed"
+     "order": "signed",
+     "project": false
     },
     {
      "symbol": "STLTECH",
@@ -2017,7 +2042,8 @@
       "debt": "ok",
       "cost": "ok"
      },
-     "order": "change"
+     "order": "change",
+     "project": false
     },
     {
      "symbol": "KAYNES",
@@ -2072,7 +2098,8 @@
       "debt": "ok",
       "cost": "warn"
      },
-     "order": null
+     "order": null,
+     "project": true
     },
     {
      "symbol": "RAMKY",
@@ -2130,7 +2157,8 @@
       "debt": "ok",
       "cost": "ok"
      },
-     "order": null
+     "order": null,
+     "project": true
     }
    ],
    "left_out": [
