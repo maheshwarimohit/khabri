@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29T18:50",
+ "checked": "2026-12-29T20:50",
  "prices": {
   "AEROFLEX": {
    "price": 507.65,
@@ -865,6 +865,11 @@
      "name": "Tara Chand InfraLogistic",
      "why": "It got a ₹96 crore contract from Ambuja Cements, spread over 8 years. But very few of its shares are bought and sold in a day.",
      "why_hi": "इसे अंबुजा सीमेंट्स से ₹96 करोड़ का ठेका मिला, जो 8 सालों में पूरा होगा। पर इसके बहुत कम शेयर रोज़ खरीदे-बेचे जाते हैं।"
+    },
+    {
+     "name": "Juniper Green Energy",
+     "why": "It signed a 25-year deal to sell electricity to SJVN, worth about ₹265 crore a year. Each year's amount is only about 2% of what the company is worth, and it must first build the power project, which may take 2 years.",
+     "why_hi": "इसने SJVN को 25 साल तक बिजली बेचने का समझौता किया है, जो साल में लगभग ₹265 करोड़ का है। हर साल की रकम कंपनी की कुल कीमत का सिर्फ लगभग 2% है, और पहले बिजली प्रोजेक्ट बनाना होगा, जिसमें 2 साल लग सकते हैं।"
     }
    ]
   },
@@ -3383,41 +3388,41 @@
    "symbol": "PWL",
    "name": "PhysicsWallah",
    "asked_at": "2026-12-25T10:37",
-   "checked_at": "2026-12-25T10:40",
+   "checked_at": "2026-12-29T20:50",
    "about": "Teaches students online and at coaching centres, mainly for school, engineering and medical entrance exams.",
-   "now": "It is moving into online college degrees, by buying into two companies in that business and setting up its own digital university. The amounts paid so far are small for a company worth about ₹41,700 crore.",
+   "now": "It is growing beyond exam coaching, by buying into online college degree companies and now a company that sells digital classrooms to schools. It is also building a large new centre in Noida. The amounts paid so far are small for a company worth about ₹40,900 crore.",
    "news": [
+    {
+     "filed": "2026-12-29T19:38",
+     "link": "https://nsearchives.nseindia.in/corporate/NEAPSPW_29122026193744_IntimationPressReleaseUPInvest.pdf",
+     "text": "The Uttar Pradesh government gave it about 19 acres in Noida on a 90-year lease, for studios, a warehouse and technology teams. It pays about ₹273 crore for the land and has received ₹330 crore of government support."
+    },
+    {
+     "filed": "2026-12-29T19:18",
+     "link": "https://nsearchives.nseindia.in/corporate/NEAPSPW_29122026191811_IntimationAcquisitionsFinalSigned.pdf",
+     "text": "Its board approved buying up to 25.85% of SmartSchool, which sells digital classrooms to schools, for up to ₹43.72 crore. It plans to buy up to 40% more by March 2032. It will also guarantee up to ₹100 crore of SmartSchool's bank loans."
+    },
     {
      "filed": "2026-12-19T17:21",
      "link": "https://nsearchives.nseindia.in/corporate/NEAPSPW_19122026171450_AcqusitionCVSigned.pdf",
      "text": "It paid ₹60 crore for 30% of College Vidya, which helps students choose and join online degrees. It plans to buy another 40% by March 2032."
-    },
-    {
-     "filed": "2026-12-01T20:28",
-     "link": "https://nsearchives.nseindia.in/corporate/NEAPSPW_01122026202834_IntimationAcquisitionsSigned.pdf",
-     "text": "Its board approved paying ₹74 crore for 51% of TeamLease Edtech, which runs online degree courses for universities. The rest is to be bought by March 2032."
-    },
-    {
-     "filed": "2026-11-23T16:09",
-     "link": "https://nsearchives.nseindia.in/corporate/NEAPSPW_23112026160912_PressreleaseIntimation.pdf",
-     "text": "The Punjab government cleared its digital university in Patiala. Classes are planned to start in July 2027."
     }
    ],
    "results": "From July to September 2026, sales grew 18% to ₹1,242 crore and profit doubled to ₹142 crore, from ₹70 crore a year earlier. In the three months before that, it lost ₹88 crore.",
    "results_link": "https://nsearchives.nseindia.in/corporate/NEAPSPW_04112026171920_Pressreleasesd.pdf",
    "catch": "Its profit goes up and down a lot during the year, because it depends on exam and admission seasons. Its coaching centres are still losing money.",
-   "watch": "The October to December results, and whether the TeamLease Edtech purchase is completed.",
+   "watch": "The October to December results, and whether the SmartSchool and TeamLease Edtech purchases are completed.",
    "hi": {
     "about": "बच्चों को ऑनलाइन और कोचिंग सेंटर में पढ़ाती है, ज़्यादातर स्कूल, इंजीनियरिंग और मेडिकल की प्रवेश परीक्षाओं के लिए।",
-    "now": "यह ऑनलाइन कॉलेज डिग्री के कारोबार में उतर रही है। इसके लिए यह इसी काम की दो कंपनियों में हिस्सा खरीद रही है और अपनी डिजिटल यूनिवर्सिटी बना रही है। लगभग ₹41,700 करोड़ की कंपनी के लिए अब तक की रकम छोटी है।",
+    "now": "यह परीक्षा की कोचिंग से आगे बढ़ रही है। यह ऑनलाइन कॉलेज डिग्री की कंपनियों में हिस्सा खरीद रही है, और अब स्कूलों को डिजिटल क्लासरूम बेचने वाली एक कंपनी में भी। यह नोएडा में एक बड़ा नया केंद्र भी बना रही है। लगभग ₹40,900 करोड़ की कंपनी के लिए अब तक की रकम छोटी है।",
     "news": [
-     "इसने ₹60 करोड़ में College Vidya का 30% हिस्सा खरीदा। यह कंपनी छात्रों को ऑनलाइन डिग्री चुनने और दाखिला लेने में मदद करती है। मार्च 2032 तक 40% हिस्सा और खरीदने की योजना है।",
-     "इसके बोर्ड ने ₹74 करोड़ में TeamLease Edtech का 51% हिस्सा खरीदने की मंज़ूरी दी। यह कंपनी यूनिवर्सिटियों के लिए ऑनलाइन डिग्री कोर्स चलाती है। बाकी हिस्सा मार्च 2032 तक खरीदना है।",
-     "पंजाब सरकार ने पटियाला में इसकी डिजिटल यूनिवर्सिटी को मंज़ूरी दी। पढ़ाई जुलाई 2027 से शुरू करने की योजना है।"
+     "उत्तर प्रदेश सरकार ने इसे नोएडा में लगभग 19 एकड़ ज़मीन 90 साल की लीज़ पर दी है। यहाँ स्टूडियो, गोदाम और टेक्नोलॉजी की टीमें होंगी। ज़मीन के लिए यह लगभग ₹273 करोड़ देगी, और इसे ₹330 करोड़ की सरकारी मदद मिल चुकी है।",
+     "इसके बोर्ड ने SmartSchool का 25.85% तक हिस्सा ₹43.72 करोड़ तक में खरीदने की मंज़ूरी दी। यह कंपनी स्कूलों को डिजिटल क्लासरूम बेचती है। मार्च 2032 तक 40% तक हिस्सा और खरीदने की योजना है। यह SmartSchool के ₹100 करोड़ तक के बैंक कर्ज़ की गारंटी भी देगी।",
+     "इसने ₹60 करोड़ में College Vidya का 30% हिस्सा खरीदा। यह कंपनी छात्रों को ऑनलाइन डिग्री चुनने और दाखिला लेने में मदद करती है। मार्च 2032 तक 40% हिस्सा और खरीदने की योजना है।"
     ],
     "results": "जुलाई से सितंबर 2026 में बिक्री 18% बढ़कर ₹1,242 करोड़ हुई और मुनाफ़ा दोगुना होकर ₹142 करोड़ हो गया। एक साल पहले मुनाफ़ा ₹70 करोड़ था। पर उससे पिछले तीन महीनों में ₹88 करोड़ का घाटा हुआ था।",
     "catch": "इसका मुनाफ़ा साल भर में बहुत ऊपर-नीचे होता है, क्योंकि वह परीक्षा और दाखिले के समय पर निर्भर है। इसके कोचिंग सेंटर अभी भी घाटे में हैं।",
-    "watch": "अक्टूबर से दिसंबर के नतीजे, और क्या TeamLease Edtech की खरीद पूरी होती है।"
+    "watch": "अक्टूबर से दिसंबर के नतीजे, और क्या SmartSchool और TeamLease Edtech की खरीद पूरी होती है।"
    },
    "checks": {
     "company_cr": 41251,
@@ -3476,7 +3481,7 @@
   }
  ],
  "funds": {
-  "through": "2026-12-28",
+  "through": "2026-12-29",
   "deals": [
    {
     "date": "2026-12-23",
@@ -4377,6 +4382,19 @@
   ],
   "quiet": [
    {
+    "date": "2026-12-29",
+    "by_funds": 0.01,
+    "funds": [
+     {
+      "fund": "SBI",
+      "name": "Dalmia Bharat",
+      "bought": 263.9,
+      "sold": 263.9
+     }
+    ],
+    "so_far": false
+   },
+   {
     "date": "2026-12-28",
     "by_funds": 0.0,
     "funds": [],
@@ -4398,7 +4416,7 @@
   ]
  },
  "market": {
-  "checked": "2026-12-29T18:54",
+  "checked": "2026-12-29T20:52",
   "days": {
    "2026-12-29": {
     "open": true
