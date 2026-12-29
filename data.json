@@ -1,190 +1,200 @@
 {
- "checked": "2026-12-29T15:50",
+ "checked": "2026-12-29T18:50",
  "prices": {
   "AEROFLEX": {
    "price": 507.65,
    "prev": 512.65,
-   "at": "2026-12-29T15:53"
+   "at": "2026-12-29T16:00"
   },
   "BONDADA": {
    "price": 264.75,
    "prev": 257.45,
-   "at": "2026-12-29T15:53"
+   "at": "2026-12-29T16:00"
   },
   "INTEGRIS": {
    "price": 584.95,
    "prev": 579.5,
-   "at": "2026-12-29T15:52"
+   "at": "2026-12-29T16:00"
   },
   "JUBLINGREA": {
    "price": 643.3,
    "prev": 641.65,
-   "at": "2026-12-29T15:53"
+   "at": "2026-12-29T16:00"
   },
   "MUKANDLTD": {
    "price": 131.79,
    "prev": 131.06,
-   "at": "2026-12-29T15:53"
+   "at": "2026-12-29T16:00"
   },
   "VINATIORGA": {
    "price": 1192.2,
    "prev": 1233.8,
-   "at": "2026-12-29T15:53"
+   "at": "2026-12-29T16:00"
   },
   "PACEDIGITK": {
    "price": 164.94,
    "prev": 168.49,
-   "at": "2026-12-29T15:53"
+   "at": "2026-12-29T16:00"
   },
   "PANACEABIO": {
    "price": 369.05,
    "prev": 366.3,
-   "at": "2026-12-29T15:53"
+   "at": "2026-12-29T16:00"
   },
   "SWANDEF": {
    "price": 2409.9,
    "prev": 2467.1,
-   "at": "2026-12-29T15:53"
+   "at": "2026-12-29T16:00"
   },
   "PANACHE": {
    "price": 912.95,
    "prev": 925.75,
-   "at": "2026-12-29T15:53"
+   "at": "2026-12-29T16:00"
   },
   "KAYNES": {
    "price": 2584.9,
    "prev": 2724,
-   "at": "2026-12-29T15:53"
+   "at": "2026-12-29T16:00"
   },
   "STLTECH": {
    "price": 587.6,
    "prev": 590.05,
-   "at": "2026-12-29T15:53"
+   "at": "2026-12-29T16:00"
   },
   "RAMKY": {
    "price": 313.45,
    "prev": 344.15,
-   "at": "2026-12-29T15:53"
+   "at": "2026-12-29T16:00"
   },
   "ATOMBERG": {
    "price": 172.22,
    "prev": 179.9,
-   "at": "2026-12-29T15:52"
+   "at": "2026-12-29T16:00"
   },
   "PWL": {
    "price": 141.74,
    "prev": 140.44,
-   "at": "2026-12-29T15:53"
+   "at": "2026-12-29T16:00"
   },
   "HCC": {
    "price": 14.27,
    "prev": 14.27,
-   "at": "2026-12-29T15:52"
+   "at": "2026-12-29T16:00"
   },
   "MOSCHIP": {
    "price": 151.6,
    "prev": 154.07,
-   "at": "2026-12-29T15:53"
+   "at": "2026-12-29T16:00"
   },
   "PINELABS": {
    "price": 155.84,
    "prev": 154.53,
-   "at": "2026-12-29T15:52"
+   "at": "2026-12-29T16:00"
   },
   "APOLLO": {
    "price": 410.85,
    "prev": 410.1,
-   "at": "2026-12-29T15:52"
+   "at": "2026-12-29T16:00"
   },
   "BHARATFORG": {
    "price": 1842.5,
    "prev": 1863.2,
-   "at": "2026-12-29T15:52"
+   "at": "2026-12-29T16:00"
   },
   "PRISMOYO": {
    "price": 16.11,
    "prev": 16.84,
-   "at": "2026-12-29T15:53"
+   "at": "2026-12-29T16:00"
   },
   "BEML": {
    "price": 2422.2,
    "prev": 2411.7,
-   "at": "2026-12-29T15:53"
+   "at": "2026-12-29T16:00"
   },
   "HMAAGRO": {
    "price": 38.02,
    "prev": 38.39,
-   "at": "2026-12-29T15:53"
+   "at": "2026-12-29T16:00"
   },
   "SWIGGY": {
    "price": 207.6,
    "prev": 211,
-   "at": "2026-12-29T15:53"
+   "at": "2026-12-29T16:00"
   },
   "WEWORK": {
    "price": 650.55,
    "prev": 651.6,
-   "at": "2026-12-29T15:53"
+   "at": "2026-12-29T16:00"
   },
   "DATAPATTNS": {
    "price": 5074.4,
    "prev": 5192,
-   "at": "2026-12-29T15:53"
+   "at": "2026-12-29T16:00"
   },
   "MKJEWELS": {
    "price": 201.48,
    "prev": 197.74,
-   "at": "2026-12-29T15:53"
+   "at": "2026-12-29T16:00"
   },
   "OLAELEC": {
    "price": 28.92,
    "prev": 28.11,
-   "at": "2026-12-29T15:52"
+   "at": "2026-12-29T16:00"
   },
   "MATANGI": {
    "price": 140.13,
    "prev": 145.9,
-   "at": "2026-12-29T15:53"
+   "at": "2026-12-29T16:00"
   },
   "OLECTRA": {
    "price": 999.35,
    "prev": 1015.3,
-   "at": "2026-12-29T15:53"
+   "at": "2026-12-29T16:00"
   },
   "PGEL": {
    "price": 545,
    "prev": 549.45,
-   "at": "2026-12-29T15:53"
+   "at": "2026-12-29T16:00"
   },
   "TANFACIND": {
    "price": 3392.3,
    "prev": 3447.6,
-   "at": "2026-12-29T15:53"
+   "at": "2026-12-29T16:00"
   },
   "MANAKCOAT": {
    "price": 131.1,
    "prev": 132.05,
-   "at": "2026-12-29T15:53"
+   "at": "2026-12-29T16:00"
   },
   "SUDEEPPHRM": {
    "price": 1522.8,
    "prev": 1601,
-   "at": "2026-12-29T15:53"
+   "at": "2026-12-29T16:00"
   },
   "PREMEXPLN": {
    "price": 574.55,
    "prev": 538.35,
-   "at": "2026-12-29T15:53"
+   "at": "2026-12-29T16:00"
   },
   "SPMLINFRA": {
    "price": 138.28,
    "prev": 136.69,
-   "at": "2026-12-29T15:53"
+   "at": "2026-12-29T16:00"
+  },
+  "ASHOKA": {
+   "price": 101.76,
+   "prev": 101.74,
+   "at": "2026-12-29T16:00"
+  },
+  "SAATVIKGL": {
+   "price": 392.85,
+   "prev": 396.15,
+   "at": "2026-12-29T16:00"
   }
  },
  "tags": {
   "AEROFLEX": {
-   "at": "2026-12-28",
+   "at": "2026-12-29",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -192,7 +202,7 @@
    "watch": []
   },
   "BONDADA": {
-   "at": "2026-12-28",
+   "at": "2026-12-29",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -200,7 +210,7 @@
    "watch": []
   },
   "INTEGRIS": {
-   "at": "2026-12-28",
+   "at": "2026-12-29",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -208,7 +218,7 @@
    "watch": []
   },
   "JUBLINGREA": {
-   "at": "2026-12-28",
+   "at": "2026-12-29",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -216,7 +226,7 @@
    "watch": []
   },
   "KAYNES": {
-   "at": "2026-12-28",
+   "at": "2026-12-29",
    "series": "EQ",
    "limit": "No Band",
    "tight": false,
@@ -224,7 +234,7 @@
    "watch": []
   },
   "MUKANDLTD": {
-   "at": "2026-12-28",
+   "at": "2026-12-29",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -232,7 +242,7 @@
    "watch": []
   },
   "PACEDIGITK": {
-   "at": "2026-12-28",
+   "at": "2026-12-29",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -240,7 +250,7 @@
    "watch": []
   },
   "PANACEABIO": {
-   "at": "2026-12-28",
+   "at": "2026-12-29",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -248,7 +258,7 @@
    "watch": []
   },
   "PANACHE": {
-   "at": "2026-12-28",
+   "at": "2026-12-29",
    "series": "BE",
    "limit": "5",
    "tight": true,
@@ -261,7 +271,7 @@
    ]
   },
   "STLTECH": {
-   "at": "2026-12-28",
+   "at": "2026-12-29",
    "series": "BE",
    "limit": "5",
    "tight": true,
@@ -274,7 +284,7 @@
    ]
   },
   "SWANDEF": {
-   "at": "2026-12-28",
+   "at": "2026-12-29",
    "series": "BE",
    "limit": "5",
    "tight": true,
@@ -287,7 +297,7 @@
    ]
   },
   "VINATIORGA": {
-   "at": "2026-12-28",
+   "at": "2026-12-29",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -295,7 +305,7 @@
    "watch": []
   },
   "RAMKY": {
-   "at": "2026-12-28",
+   "at": "2026-12-29",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -303,7 +313,7 @@
    "watch": []
   },
   "ATOMBERG": {
-   "at": "2026-12-28",
+   "at": "2026-12-29",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -311,7 +321,7 @@
    "watch": []
   },
   "PWL": {
-   "at": "2026-12-28",
+   "at": "2026-12-29",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -319,7 +329,7 @@
    "watch": []
   },
   "HCC": {
-   "at": "2026-12-28",
+   "at": "2026-12-29",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -327,7 +337,7 @@
    "watch": []
   },
   "MOSCHIP": {
-   "at": "2026-12-28",
+   "at": "2026-12-29",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -335,7 +345,7 @@
    "watch": []
   },
   "PINELABS": {
-   "at": "2026-12-28",
+   "at": "2026-12-29",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -343,7 +353,7 @@
    "watch": []
   },
   "APOLLO": {
-   "at": "2026-12-28",
+   "at": "2026-12-29",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -351,7 +361,7 @@
    "watch": []
   },
   "BHARATFORG": {
-   "at": "2026-12-28",
+   "at": "2026-12-29",
    "series": "EQ",
    "limit": "No Band",
    "tight": false,
@@ -359,7 +369,7 @@
    "watch": []
   },
   "PRISMOYO": {
-   "at": "2026-12-28",
+   "at": "2026-12-29",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -367,7 +377,7 @@
    "watch": []
   },
   "BEML": {
-   "at": "2026-12-28",
+   "at": "2026-12-29",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -375,7 +385,7 @@
    "watch": []
   },
   "HMAAGRO": {
-   "at": "2026-12-28",
+   "at": "2026-12-29",
    "series": "EQ",
    "limit": "10",
    "tight": true,
@@ -388,7 +398,7 @@
    ]
   },
   "SWIGGY": {
-   "at": "2026-12-28",
+   "at": "2026-12-29",
    "series": "EQ",
    "limit": "No Band",
    "tight": false,
@@ -396,7 +406,7 @@
    "watch": []
   },
   "WEWORK": {
-   "at": "2026-12-28",
+   "at": "2026-12-29",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -404,7 +414,7 @@
    "watch": []
   },
   "DATAPATTNS": {
-   "at": "2026-12-28",
+   "at": "2026-12-29",
    "series": "EQ",
    "limit": "No Band",
    "tight": false,
@@ -412,7 +422,7 @@
    "watch": []
   },
   "MKJEWELS": {
-   "at": "2026-12-28",
+   "at": "2026-12-29",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -420,7 +430,7 @@
    "watch": []
   },
   "OLAELEC": {
-   "at": "2026-12-28",
+   "at": "2026-12-29",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -428,7 +438,7 @@
    "watch": []
   },
   "MATANGI": {
-   "at": "2026-12-28",
+   "at": "2026-12-29",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -436,7 +446,7 @@
    "watch": []
   },
   "OLECTRA": {
-   "at": "2026-12-28",
+   "at": "2026-12-29",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -444,7 +454,7 @@
    "watch": []
   },
   "PGEL": {
-   "at": "2026-12-28",
+   "at": "2026-12-29",
    "series": "EQ",
    "limit": "No Band",
    "tight": false,
@@ -452,7 +462,7 @@
    "watch": []
   },
   "TANFACIND": {
-   "at": "2026-12-28",
+   "at": "2026-12-29",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -460,7 +470,7 @@
    "watch": []
   },
   "MANAKCOAT": {
-   "at": "2026-12-28",
+   "at": "2026-12-29",
    "series": "EQ",
    "limit": "10",
    "tight": true,
@@ -473,7 +483,7 @@
    ]
   },
   "SUDEEPPHRM": {
-   "at": "2026-12-28",
+   "at": "2026-12-29",
    "series": "EQ",
    "limit": "10",
    "tight": true,
@@ -486,7 +496,7 @@
    ]
   },
   "PREMEXPLN": {
-   "at": "2026-12-28",
+   "at": "2026-12-29",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -494,10 +504,26 @@
    "watch": []
   },
   "SPMLINFRA": {
-   "at": "2026-12-28",
+   "at": "2026-12-29",
    "series": "EQ",
    "limit": "20",
    "tight": false,
+   "suspended": false,
+   "watch": []
+  },
+  "ASHOKA": {
+   "at": "2026-12-29",
+   "series": "EQ",
+   "limit": "20",
+   "tight": false,
+   "suspended": false,
+   "watch": []
+  },
+  "SAATVIKGL": {
+   "at": "2026-12-29",
+   "series": "EQ",
+   "limit": "10",
+   "tight": true,
    "suspended": false,
    "watch": []
   }
@@ -526,15 +552,18 @@
      "amount_note": "About 45% of what the company is worth, over 33 months",
      "strength": {
       "amount_cr": 532,
+      "years": 2.75,
       "firm": "done",
-      "money": "2029-09",
+      "money": null,
       "label": "medium",
       "points": [
        2,
        2,
        0
       ],
-      "missing": []
+      "missing": [
+       "money"
+      ]
      },
      "order": "order",
      "project": false,
@@ -677,6 +706,123 @@
       "debt": "ok",
       "cost": "ok"
      }
+    },
+    {
+     "symbol": "SAATVIKGL",
+     "name": "Saatvik Green Energy",
+     "news": "Its first solar cell factory has started",
+     "filed": "2026-12-29T18:34",
+     "link": "https://nsearchives.nseindia.in/corporate/SAATVIK_29122026182659_Reg_30_intimation_commencement_cell_signed.pdf",
+     "prev_close": 392.85,
+     "listed_price": 392.85,
+     "listed_at": "2026-12-29T18:50",
+     "about": "Makes solar panels.",
+     "happened": "It has started regular production of solar cells at a new factory in Odisha. Solar cells are the main part of a solar panel. Until now it had no cell factory of its own.",
+     "how_big": "The factory cost about ₹1,225 crore. That is about 24% of what the whole company is worth on the stock market. It can make enough cells each year for 2.4 gigawatts of solar panels. Its panel factories can make 6.1 gigawatts a year.",
+     "catch": "₹1,225 crore is money the company spends, not money it receives, and part of it is borrowed. The start was expected, as the company had said it would come by December. It has not said how much extra profit it expects.",
+     "watch": "Whether profit grows in the coming results, now that it can use its own cells.",
+     "amount": "₹1,225 crore factory",
+     "amount_note": "About 24% of what the company is worth",
+     "strength": {
+      "amount_cr": 1225,
+      "firm": "done",
+      "money": "now",
+      "label": "strong",
+      "points": [
+       2,
+       2,
+       2
+      ],
+      "missing": []
+     },
+     "order": null,
+     "project": true,
+     "strength_why": "The factory is running and is a very large investment for the company, so it can start to help profits now.",
+     "hi": {
+      "news": "इसकी पहली सोलर सेल फैक्ट्री शुरू हुई",
+      "amount": "₹1,225 करोड़ की फैक्ट्री",
+      "amount_note": "कंपनी की कुल कीमत का लगभग 24%",
+      "about": "सोलर पैनल बनाती है।",
+      "happened": "इसने ओडिशा की नई फैक्ट्री में सोलर सेल का नियमित उत्पादन शुरू कर दिया है। सोलर सेल सोलर पैनल का सबसे ज़रूरी हिस्सा है। अब तक इसकी अपनी कोई सेल फैक्ट्री नहीं थी।",
+      "how_big": "फैक्ट्री पर लगभग ₹1,225 करोड़ का खर्च आया है। यह शेयर बाज़ार में पूरी कंपनी की कीमत का लगभग 24% है। इसमें हर साल 2.4 गीगावॉट के सोलर पैनल के लिए सेल बन सकते हैं। इसकी पैनल फैक्ट्रियाँ साल में 6.1 गीगावॉट के पैनल बना सकती हैं।",
+      "catch": "₹1,225 करोड़ कंपनी का खर्च है, कमाई नहीं, और इसका एक हिस्सा कर्ज़ से आया है। फैक्ट्री का शुरू होना पहले से अनुमानित था, क्योंकि कंपनी ने दिसंबर तक का समय बताया था। उसने नहीं बताया कि इससे कितना ज़्यादा मुनाफ़ा होगा।",
+      "watch": "अपने सेल इस्तेमाल करने से आने वाले नतीजों में मुनाफ़ा बढ़ता है या नहीं।",
+      "strength_why": "फैक्ट्री चल रही है और कंपनी के हिसाब से बहुत बड़ा निवेश है, इसलिए अब से मुनाफ़े में मदद मिल सकती है।"
+     },
+     "checks": {
+      "company_cr": 4993,
+      "traded_cr": 1.95,
+      "loans_cr": 1963,
+      "own_cr": 1391,
+      "loans_at": "2026-09-30",
+      "lender": false,
+      "price_times": 26.8,
+      "price_why": null,
+      "few": "warn",
+      "debt": "warn",
+      "cost": "ok"
+     }
+    },
+    {
+     "symbol": "ASHOKA",
+     "name": "Ashoka Buildcon",
+     "news": "Wins two Jaipur Metro projects with a partner",
+     "filed": "2026-12-29T16:47",
+     "link": "https://nsearchives.nseindia.in/corporate/ASHOKA_29122026164606_524_ABL_BSE_NSE_Announcement_LoA_Raj_Metro_291226.pdf",
+     "prev_close": 101.76,
+     "listed_price": 101.76,
+     "listed_at": "2026-12-29T18:50",
+     "about": "Builds roads, bridges, railways and power lines.",
+     "happened": "The Rajasthan metro company accepted the bid of Ashoka and its partner SAM India. They will build raised metro tracks and 23 stations in Jaipur, in two projects. Each must be finished in 36 months.",
+     "how_big": "The two projects are worth ₹2,758 crore together, including tax. That is about 97% of what the whole company is worth on the stock market. But a part of this belongs to the partner.",
+     "catch": "The company has not said how much of the work is its own. This was also expected, because it said on 20 November that its bid was the lowest. The amount includes tax.",
+     "watch": "An announcement of Ashoka's own part, the signed contract, and when the work starts.",
+     "amount": "₹2,758 crore order",
+     "amount_note": "About 97% of what the company is worth, but shared with a partner",
+     "strength": {
+      "amount_cr": 2758.31,
+      "years": 3,
+      "share_unknown": true,
+      "firm": "chosen",
+      "money": null,
+      "label": "weak",
+      "points": [
+       1,
+       1,
+       0
+      ],
+      "missing": [
+       "share",
+       "money"
+      ]
+     },
+     "order": "letter",
+     "project": false,
+     "strength_why": "The projects are very large, but Ashoka's own part is not known, the contract is still to be signed, and the start date was not given.",
+     "hi": {
+      "news": "साझेदार के साथ जयपुर मेट्रो के दो प्रोजेक्ट मिले",
+      "amount": "₹2,758 करोड़ का ऑर्डर",
+      "amount_note": "कंपनी की कुल कीमत का लगभग 97%, पर इसमें एक साझेदार का भी हिस्सा है",
+      "about": "सड़कें, पुल, रेलवे और बिजली की लाइनें बनाती है।",
+      "happened": "राजस्थान की मेट्रो कंपनी ने Ashoka और उसके साझेदार SAM India की बोली मंज़ूर कर ली है। वे जयपुर में दो प्रोजेक्ट में ऊँची मेट्रो लाइन और 23 स्टेशन बनाएँगे। दोनों का काम 36 महीनों में पूरा करना है।",
+      "how_big": "दोनों प्रोजेक्ट टैक्स मिलाकर ₹2,758 करोड़ के हैं। यह शेयर बाज़ार में पूरी कंपनी की कीमत का लगभग 97% है। पर इसका एक हिस्सा साझेदार का है।",
+      "catch": "कंपनी ने नहीं बताया कि इसमें उसका अपना काम कितना है। यह खबर पहले से अनुमानित थी, क्योंकि उसने 20 नवंबर को बताया था कि उसकी बोली सबसे कम है। रकम में टैक्स भी शामिल है।",
+      "watch": "Ashoka के अपने हिस्से की घोषणा, पक्का समझौता, और काम कब शुरू होता है।",
+      "strength_why": "प्रोजेक्ट बहुत बड़े हैं, पर Ashoka का अपना हिस्सा पता नहीं है, पक्का समझौता बाकी है, और शुरू होने की तारीख नहीं दी गई है।"
+     },
+     "checks": {
+      "company_cr": 2857,
+      "traded_cr": 5.39,
+      "loans_cr": 1552,
+      "own_cr": 6592,
+      "loans_at": "2026-09-30",
+      "lender": false,
+      "price_times": null,
+      "price_why": "one_time",
+      "few": "ok",
+      "debt": "ok",
+      "cost": "unknown"
+     }
     }
    ],
    "left_out": [
@@ -704,6 +850,21 @@
      "name": "Solar Industries",
      "why": "It got export orders worth ₹3,400 crore for defence products, over 5 years. That is a big amount, but only about 2% of what the whole company is worth.",
      "why_hi": "इसे रक्षा के सामान के ₹3,400 करोड़ के विदेशी ऑर्डर मिले हैं, जो 5 साल में पूरे होंगे। रकम बड़ी है, पर यह पूरी कंपनी की कीमत का सिर्फ लगभग 2% है।"
+    },
+    {
+     "name": "Fujiyama Power Systems",
+     "why": "It started a large new battery factory in Madhya Pradesh. But it did not say what the factory cost or how much it will earn, and the start was expected.",
+     "why_hi": "इसने मध्य प्रदेश में बैटरी की बड़ी नई फैक्ट्री शुरू की है। पर इसने फैक्ट्री का खर्च या उससे होने वाली कमाई नहीं बताई, और इसका शुरू होना पहले से अनुमानित था।"
+    },
+    {
+     "name": "Interarch Building Solutions",
+     "why": "It got a ₹116 crore order to build a factory building in Karnataka. That is about 4% of what the whole company is worth, a little too small for this list.",
+     "why_hi": "इसे कर्नाटक में एक फैक्ट्री की इमारत बनाने का ₹116 करोड़ का ऑर्डर मिला। यह पूरी कंपनी की कीमत का लगभग 4% है, जो इस सूची के लिए थोड़ा कम है।"
+    },
+    {
+     "name": "Tara Chand InfraLogistic",
+     "why": "It got a ₹96 crore contract from Ambuja Cements, spread over 8 years. But very few of its shares are bought and sold in a day.",
+     "why_hi": "इसे अंबुजा सीमेंट्स से ₹96 करोड़ का ठेका मिला, जो 8 सालों में पूरा होगा। पर इसके बहुत कम शेयर रोज़ खरीदे-बेचे जाते हैं।"
     }
    ]
   },
@@ -1986,15 +2147,18 @@
      },
      "strength": {
       "amount_cr": 5601,
+      "years": 10,
       "firm": "chosen",
-      "money": "2036-12",
+      "money": null,
       "label": "medium",
       "points": [
        2,
        1,
        0
       ],
-      "missing": []
+      "missing": [
+       "money"
+      ]
      },
      "strength_why": "The order is very large for the company, but it is an early order letter and the money is spread over 10 years.",
      "checks": {
@@ -2796,7 +2960,7 @@
    "checked_at": "2026-12-26T11:52",
    "checks": {
     "company_cr": 1134,
-    "traded_cr": 10.83,
+    "traded_cr": 13.95,
     "loans_cr": 74,
     "own_cr": 199,
     "loans_at": "2026-09-30",
@@ -2850,7 +3014,7 @@
    "checked_at": "2026-12-26T11:52",
    "checks": {
     "company_cr": 13385,
-    "traded_cr": 265.49,
+    "traded_cr": 272.59,
     "loans_cr": 1819,
     "own_cr": 3428,
     "loans_at": "2026-09-30",
@@ -2952,7 +3116,7 @@
    "checked_at": "2026-12-25T18:53",
    "checks": {
     "company_cr": 1904,
-    "traded_cr": 16.34,
+    "traded_cr": 14.22,
     "loans_cr": 1083,
     "own_cr": 1119,
     "loans_at": "2026-09-30",
@@ -3053,7 +3217,7 @@
    "checked_at": "2026-12-25T15:53",
    "checks": {
     "company_cr": 28449,
-    "traded_cr": 1454.32,
+    "traded_cr": 1112.39,
     "loans_cr": null,
     "own_cr": null,
     "loans_at": null,
@@ -3107,7 +3271,7 @@
    "checked_at": "2026-12-25T15:53",
    "checks": {
     "company_cr": 15267,
-    "traded_cr": 196.63,
+    "traded_cr": 193.22,
     "loans_cr": 654,
     "own_cr": 1510,
     "loans_at": "2026-09-30",
@@ -3155,7 +3319,7 @@
    },
    "checks": {
     "company_cr": 18008,
-    "traded_cr": 78.23,
+    "traded_cr": 69.26,
     "loans_cr": 183,
     "own_cr": 6019,
     "loans_at": "2026-09-30",
@@ -3257,7 +3421,7 @@
    },
    "checks": {
     "company_cr": 41251,
-    "traded_cr": 61.82,
+    "traded_cr": 59.4,
     "loans_cr": 12,
     "own_cr": 4709,
     "loans_at": "2026-09-30",
@@ -3298,7 +3462,7 @@
    },
    "checks": {
     "company_cr": 9450,
-    "traded_cr": 622.44,
+    "traded_cr": 505.07,
     "loans_cr": null,
     "own_cr": null,
     "loans_at": null,
@@ -4234,7 +4398,7 @@
   ]
  },
  "market": {
-  "checked": "2026-12-29T15:54",
+  "checked": "2026-12-29T18:54",
   "days": {
    "2026-12-29": {
     "open": true
