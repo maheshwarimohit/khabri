@@ -1,185 +1,185 @@
 {
- "checked": "2026-12-29T11:50",
+ "checked": "2026-12-29T15:50",
  "prices": {
   "AEROFLEX": {
-   "price": 506.9,
+   "price": 507.65,
    "prev": 512.65,
-   "at": "2026-12-29T11:51"
+   "at": "2026-12-29T15:53"
   },
   "BONDADA": {
-   "price": 246.25,
+   "price": 264.75,
    "prev": 257.45,
-   "at": "2026-12-29T11:51"
+   "at": "2026-12-29T15:53"
   },
   "INTEGRIS": {
-   "price": 581.15,
+   "price": 584.95,
    "prev": 579.5,
-   "at": "2026-12-29T11:51"
+   "at": "2026-12-29T15:52"
   },
   "JUBLINGREA": {
-   "price": 645.5,
+   "price": 643.3,
    "prev": 641.65,
-   "at": "2026-12-29T11:50"
+   "at": "2026-12-29T15:53"
   },
   "MUKANDLTD": {
-   "price": 131.2,
+   "price": 131.79,
    "prev": 131.06,
-   "at": "2026-12-29T11:51"
+   "at": "2026-12-29T15:53"
   },
   "VINATIORGA": {
-   "price": 1208,
+   "price": 1192.2,
    "prev": 1233.8,
-   "at": "2026-12-29T11:51"
+   "at": "2026-12-29T15:53"
   },
   "PACEDIGITK": {
-   "price": 166.53,
+   "price": 164.94,
    "prev": 168.49,
-   "at": "2026-12-29T11:51"
+   "at": "2026-12-29T15:53"
   },
   "PANACEABIO": {
-   "price": 370.05,
+   "price": 369.05,
    "prev": 366.3,
-   "at": "2026-12-29T11:51"
+   "at": "2026-12-29T15:53"
   },
   "SWANDEF": {
-   "price": 2448.5,
+   "price": 2409.9,
    "prev": 2467.1,
-   "at": "2026-12-29T11:51"
+   "at": "2026-12-29T15:53"
   },
   "PANACHE": {
-   "price": 917,
+   "price": 912.95,
    "prev": 925.75,
-   "at": "2026-12-29T11:51"
+   "at": "2026-12-29T15:53"
   },
   "KAYNES": {
-   "price": 2657,
+   "price": 2584.9,
    "prev": 2724,
-   "at": "2026-12-29T11:50"
+   "at": "2026-12-29T15:53"
   },
   "STLTECH": {
-   "price": 592.95,
+   "price": 587.6,
    "prev": 590.05,
-   "at": "2026-12-29T11:50"
+   "at": "2026-12-29T15:53"
   },
   "RAMKY": {
-   "price": 331.3,
+   "price": 313.45,
    "prev": 344.15,
-   "at": "2026-12-29T11:51"
+   "at": "2026-12-29T15:53"
   },
   "ATOMBERG": {
-   "price": 180.85,
+   "price": 172.22,
    "prev": 179.9,
-   "at": "2026-12-29T11:50"
+   "at": "2026-12-29T15:52"
   },
   "PWL": {
-   "price": 141.08,
+   "price": 141.74,
    "prev": 140.44,
-   "at": "2026-12-29T11:51"
+   "at": "2026-12-29T15:53"
   },
   "HCC": {
-   "price": 14.52,
+   "price": 14.27,
    "prev": 14.27,
-   "at": "2026-12-29T11:51"
+   "at": "2026-12-29T15:52"
   },
   "MOSCHIP": {
-   "price": 152.46,
+   "price": 151.6,
    "prev": 154.07,
-   "at": "2026-12-29T11:51"
+   "at": "2026-12-29T15:53"
   },
   "PINELABS": {
-   "price": 157.49,
+   "price": 155.84,
    "prev": 154.53,
-   "at": "2026-12-29T11:51"
+   "at": "2026-12-29T15:52"
   },
   "APOLLO": {
-   "price": 413.45,
+   "price": 410.85,
    "prev": 410.1,
-   "at": "2026-12-29T11:51"
+   "at": "2026-12-29T15:52"
   },
   "BHARATFORG": {
-   "price": 1855.6,
+   "price": 1842.5,
    "prev": 1863.2,
-   "at": "2026-12-29T11:51"
+   "at": "2026-12-29T15:52"
   },
   "PRISMOYO": {
-   "price": 16.48,
+   "price": 16.11,
    "prev": 16.84,
-   "at": "2026-12-29T11:51"
+   "at": "2026-12-29T15:53"
   },
   "BEML": {
-   "price": 2419.2,
+   "price": 2422.2,
    "prev": 2411.7,
-   "at": "2026-12-29T11:51"
+   "at": "2026-12-29T15:53"
   },
   "HMAAGRO": {
    "price": 38.02,
    "prev": 38.39,
-   "at": "2026-12-29T11:51"
+   "at": "2026-12-29T15:53"
   },
   "SWIGGY": {
-   "price": 210.2,
+   "price": 207.6,
    "prev": 211,
-   "at": "2026-12-29T11:51"
+   "at": "2026-12-29T15:53"
   },
   "WEWORK": {
-   "price": 655,
+   "price": 650.55,
    "prev": 651.6,
-   "at": "2026-12-29T11:51"
+   "at": "2026-12-29T15:53"
   },
   "DATAPATTNS": {
-   "price": 5158.4,
+   "price": 5074.4,
    "prev": 5192,
-   "at": "2026-12-29T11:50"
+   "at": "2026-12-29T15:53"
   },
   "MKJEWELS": {
-   "price": 193.14,
+   "price": 201.48,
    "prev": 197.74,
-   "at": "2026-12-29T11:50"
+   "at": "2026-12-29T15:53"
   },
   "OLAELEC": {
-   "price": 29.23,
+   "price": 28.92,
    "prev": 28.11,
-   "at": "2026-12-29T11:51"
+   "at": "2026-12-29T15:52"
   },
   "MATANGI": {
-   "price": 141.33,
+   "price": 140.13,
    "prev": 145.9,
-   "at": "2026-12-29T11:51"
+   "at": "2026-12-29T15:53"
   },
   "OLECTRA": {
-   "price": 983.75,
+   "price": 999.35,
    "prev": 1015.3,
-   "at": "2026-12-29T11:51"
+   "at": "2026-12-29T15:53"
   },
   "PGEL": {
-   "price": 547.1,
+   "price": 545,
    "prev": 549.45,
-   "at": "2026-12-29T11:50"
+   "at": "2026-12-29T15:53"
   },
   "TANFACIND": {
-   "price": 3400,
+   "price": 3392.3,
    "prev": 3447.6,
-   "at": "2026-12-29T11:51"
+   "at": "2026-12-29T15:53"
   },
   "MANAKCOAT": {
-   "price": 130.5,
+   "price": 131.1,
    "prev": 132.05,
-   "at": "2026-12-29T11:50"
+   "at": "2026-12-29T15:53"
   },
   "SUDEEPPHRM": {
-   "price": 1549.4,
+   "price": 1522.8,
    "prev": 1601,
-   "at": "2026-12-29T11:51"
+   "at": "2026-12-29T15:53"
   },
   "PREMEXPLN": {
-   "price": 574.8,
+   "price": 574.55,
    "prev": 538.35,
-   "at": "2026-12-29T11:51"
+   "at": "2026-12-29T15:53"
   },
   "SPMLINFRA": {
-   "price": 141.35,
+   "price": 138.28,
    "prev": 136.69,
-   "at": "2026-12-29T11:50"
+   "at": "2026-12-29T15:53"
   }
  },
  "tags": {
@@ -699,6 +699,11 @@
      "name": "Spectrum Talent Management",
      "why": "With a partner, it was chosen for a ₹240 crore project to improve training institutes in Uttarakhand. But almost none of its shares are bought and sold in a day, and the final agreement is still to be signed.",
      "why_hi": "एक साझेदार के साथ इसे उत्तराखंड में ट्रेनिंग संस्थान सुधारने के ₹240 करोड़ के प्रोजेक्ट के लिए चुना गया है। पर इसके लगभग कोई शेयर रोज़ खरीदे-बेचे नहीं जाते, और पक्का समझौता अभी बाकी है।"
+    },
+    {
+     "name": "Solar Industries",
+     "why": "It got export orders worth ₹3,400 crore for defence products, over 5 years. That is a big amount, but only about 2% of what the whole company is worth.",
+     "why_hi": "इसे रक्षा के सामान के ₹3,400 करोड़ के विदेशी ऑर्डर मिले हैं, जो 5 साल में पूरे होंगे। रकम बड़ी है, पर यह पूरी कंपनी की कीमत का सिर्फ लगभग 2% है।"
     }
    ]
   },
@@ -1961,41 +1966,37 @@
      "prev_close": 237.4,
      "listed_price": 271.9,
      "listed_at": "2026-12-24T12:00",
-     "catch": "The order is shared with a partner, and the company has not said how much of it is Bondada's. This is an early order letter, and the filing gives no end date.",
-     "watch": "An announcement that says how much of the order is Bondada's and when the work must finish.",
+     "catch": "More than half of the money comes slowly, over 10 years. This is an early order letter, so the final agreement is still to come. The company has not said how much profit it expects, or if the partner gets a part of the money.",
+     "watch": "The final signed agreement, and when the building work starts.",
      "about": "Builds telecom towers and networks for other companies.",
-     "happened": "A Gujarat government company chose Bondada and a partner to build and maintain a broadband network across Gujarat.",
-     "how_big": "The whole order is worth ₹5,601 crore, including tax. That is almost twice what the entire company is worth on the stock market (about ₹2,860 crore).",
+     "happened": "A Gujarat government company chose Bondada and a partner to build and maintain a broadband network across Gujarat. On 29 December Bondada said it is responsible for carrying out the whole project.",
+     "how_big": "The whole order is worth ₹5,601 crore, including tax. That is almost twice what the entire company is worth on the stock market (about ₹2,860 crore). About ₹2,108 crore is for building the network in about 2.5 years. The rest is for looking after it, over 10 years in all.",
      "amount": "₹5,601 crore order",
-     "amount_note": "Almost twice what the company is worth, but shared with a partner",
+     "amount_note": "Almost twice what the company is worth, spread over 10 years",
      "hi": {
       "news": "गुजरात में ब्रॉडबैंड का बड़ा ऑर्डर",
       "amount": "₹5,601 करोड़ का ऑर्डर",
-      "amount_note": "कंपनी की कुल कीमत का लगभग दोगुना, पर इसमें एक साझेदार का भी हिस्सा है",
+      "amount_note": "कंपनी की कुल कीमत का लगभग दोगुना, 10 सालों में",
       "about": "दूसरी कंपनियों के लिए टेलीकॉम टावर और नेटवर्क बनाती है।",
-      "happened": "गुजरात सरकार की एक कंपनी ने पूरे गुजरात में ब्रॉडबैंड नेटवर्क बनाने और संभालने का काम Bondada और उसके एक साझेदार को दिया है।",
-      "how_big": "पूरा ऑर्डर टैक्स मिलाकर ₹5,601 करोड़ का है। यह शेयर बाज़ार में पूरी कंपनी की कीमत (लगभग ₹2,860 करोड़) का करीब दोगुना है।",
-      "catch": "इस ऑर्डर में एक साझेदार भी है, और कंपनी ने नहीं बताया कि उसका अपना हिस्सा कितना है। यह शुरुआती ऑर्डर पत्र है, और इसमें काम पूरा होने की तारीख नहीं दी गई है।",
-      "watch": "कंपनी की ऐसी घोषणा, जिसमें उसका हिस्सा और काम पूरा होने की तारीख बताई जाए।",
-      "strength_why": "ऑर्डर इतना बड़ा है कि छोटा हिस्सा भी मायने रखेगा, पर अभी यह सिर्फ शुरुआती ऑर्डर पत्र है।"
+      "happened": "गुजरात सरकार की एक कंपनी ने पूरे गुजरात में ब्रॉडबैंड नेटवर्क बनाने और संभालने का काम Bondada और उसके एक साझेदार को दिया है। 29 दिसंबर को Bondada ने बताया कि पूरे प्रोजेक्ट के काम की ज़िम्मेदारी उसी की है।",
+      "how_big": "पूरा ऑर्डर टैक्स मिलाकर ₹5,601 करोड़ का है। यह शेयर बाज़ार में पूरी कंपनी की कीमत (लगभग ₹2,860 करोड़) का करीब दोगुना है। इसमें लगभग ₹2,108 करोड़ करीब 2.5 साल में नेटवर्क बनाने के हैं। बाकी रकम उसे संभालने की है, और पूरा काम 10 साल का है।",
+      "catch": "आधे से ज़्यादा पैसा धीरे-धीरे, 10 सालों में आएगा। यह शुरुआती ऑर्डर पत्र है, पक्का समझौता अभी बाकी है। कंपनी ने नहीं बताया कि कितना मुनाफ़ा होगा, या साझेदार को भी कुछ पैसा मिलेगा या नहीं।",
+      "watch": "पक्का समझौता कब होता है, और नेटवर्क बनाने का काम कब शुरू होता है।",
+      "strength_why": "ऑर्डर कंपनी के हिसाब से बहुत बड़ा है, पर अभी यह शुरुआती ऑर्डर पत्र है और पैसा 10 सालों में आएगा।"
      },
      "strength": {
       "amount_cr": 5601,
       "firm": "chosen",
-      "money": null,
-      "share_unknown": true,
+      "money": "2036-12",
       "label": "medium",
       "points": [
        2,
        1,
        0
       ],
-      "missing": [
-       "share",
-       "money"
-      ]
+      "missing": []
      },
-     "strength_why": "The order is so large that even a small share would matter, but it is an early order letter.",
+     "strength_why": "The order is very large for the company, but it is an early order letter and the money is spread over 10 years.",
      "checks": {
       "company_cr": 2651,
       "traded_cr": 3.01,
@@ -2794,7 +2795,7 @@
    },
    "checked_at": "2026-12-26T11:52",
    "checks": {
-    "company_cr": 1087,
+    "company_cr": 1134,
     "traded_cr": 10.83,
     "loans_cr": 74,
     "own_cr": 199,
@@ -2848,7 +2849,7 @@
    },
    "checked_at": "2026-12-26T11:52",
    "checks": {
-    "company_cr": 13529,
+    "company_cr": 13385,
     "traded_cr": 265.49,
     "loans_cr": 1819,
     "own_cr": 3428,
@@ -2896,7 +2897,7 @@
    },
    "checked_at": "2026-12-25T18:53",
    "checks": {
-    "company_cr": 58022,
+    "company_cr": 57304,
     "traded_cr": 800.53,
     "loans_cr": 0,
     "own_cr": 16970,
@@ -3004,13 +3005,13 @@
    },
    "checked_at": "2026-12-28T18:50",
    "checks": {
-    "company_cr": 3803,
+    "company_cr": 3738,
     "traded_cr": 24.82,
     "loans_cr": 957,
     "own_cr": 2168,
     "loans_at": "2026-09-30",
     "lender": false,
-    "price_times": 27.0,
+    "price_times": 26.6,
     "price_why": null,
     "few": "ok",
     "debt": "ok",
@@ -3051,7 +3052,7 @@
    },
    "checked_at": "2026-12-25T15:53",
    "checks": {
-    "company_cr": 29102,
+    "company_cr": 28449,
     "traded_cr": 1454.32,
     "loans_cr": null,
     "own_cr": null,
@@ -3105,13 +3106,13 @@
    },
    "checked_at": "2026-12-25T15:53",
    "checks": {
-    "company_cr": 15364,
+    "company_cr": 15267,
     "traded_cr": 196.63,
     "loans_cr": 654,
     "own_cr": 1510,
     "loans_at": "2026-09-30",
     "lender": false,
-    "price_times": 110.6,
+    "price_times": 109.9,
     "price_why": null,
     "few": "ok",
     "debt": "ok",
@@ -3153,13 +3154,13 @@
     "watch": "टैक्स की अपील में क्या होता है, और क्या अक्टूबर से दिसंबर के नतीजों में मुनाफ़ा बढ़ता रहता है।"
    },
    "checks": {
-    "company_cr": 18199,
+    "company_cr": 18008,
     "traded_cr": 78.23,
     "loans_cr": 183,
     "own_cr": 6019,
     "loans_at": "2026-09-30",
     "lender": false,
-    "price_times": 113.8,
+    "price_times": 112.6,
     "price_why": null,
     "few": "ok",
     "debt": "ok",
@@ -3201,7 +3202,7 @@
     "watch": "क्या ग्राहक बढ़े हुए खर्च का कुछ हिस्सा देता है, और क्या अक्टूबर से दिसंबर के नतीजों में फिर मुनाफ़ा होता है।"
    },
    "checks": {
-    "company_cr": 2985,
+    "company_cr": 2968,
     "traded_cr": 8.91,
     "loans_cr": 46,
     "own_cr": 404,
@@ -3255,13 +3256,13 @@
     "watch": "अक्टूबर से दिसंबर के नतीजे, और क्या TeamLease Edtech की खरीद पूरी होती है।"
    },
    "checks": {
-    "company_cr": 41059,
+    "company_cr": 41251,
     "traded_cr": 61.82,
     "loans_cr": 12,
     "own_cr": 4709,
     "loans_at": "2026-09-30",
     "lender": false,
-    "price_times": 438.5,
+    "price_times": 440.6,
     "price_why": null,
     "few": "ok",
     "debt": "ok",
@@ -3296,7 +3297,7 @@
     "watch": "शेयर बाज़ार में आने के बाद इसके पहले तिमाही नतीजे, और क्या एक बार की कमाई के बिना भी मुनाफ़ा होता है।"
    },
    "checks": {
-    "company_cr": 9924,
+    "company_cr": 9450,
     "traded_cr": 622.44,
     "loans_cr": null,
     "own_cr": null,
@@ -4233,7 +4234,7 @@
   ]
  },
  "market": {
-  "checked": "2026-12-29T11:52",
+  "checked": "2026-12-29T15:54",
   "days": {
    "2026-12-29": {
     "open": true
