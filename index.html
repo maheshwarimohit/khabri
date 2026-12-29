@@ -183,7 +183,7 @@ tabnews:'Company news',tabfunds:'Mutual fund deals',fhead:'Shares that mutual fu
  kind:x=>'Business: '+x,worth:x=>`The whole company is worth about ₹${x} crore on the stock market.`,range:(a,b)=>`In the last one year its price was between ${a} and ${b}.`,asof:x=>`Price on ${x}`,
  result:'Latest results',months:(a,b)=>`From ${a} to ${b}`,sales:'Income',gain:'Profit',lossw:'Loss',crore:x=>`₹${x} crore`,yearago:(a,b)=>`${a} in the same months a year earlier`,nores:'No recent results found on NSE.',
  caution:'Warnings',told:'What the company told NSE',told2:'Last 3 months, newest first. Routine notices are left out.',nothing:'No important announcement in the last 3 months.',nonews:'The announcements could not load. Touch the name again to retry.',readit:'Read it (in English)',
- hide:'Hide',show:'Show',hidden:'News hidden',tohide:n=>'Hide the news about '+n,toshow:n=>'Show the news about '+n,mine:n=>'My shares: '+n,nomine:'No shares here yet',mineline:'Touch a share to see more. This phone gets an alert when one of these companies tells NSE something important. The list stays only on this phone.',minehow:'Search a share and add it here. This phone then gets an alert when that company tells NSE something important. The list stays only on this phone.',more:'+ Add a share',quiet:'No important news in 30 days',nonews1:'News could not load',backmine:'‹ My shares',
+ renewed:n=>n?`The list is updated. New stories: ${n}`:'The list is updated.',hide:'Hide',show:'Show',hidden:'News hidden',tohide:n=>'Hide the news about '+n,toshow:n=>'Show the news about '+n,mine:n=>'My shares: '+n,nomine:'No shares here yet',mineline:'Touch a share to see more. This phone gets an alert when one of these companies tells NSE something important. The list stays only on this phone.',minehow:'Search a share and add it here. This phone then gets an alert when that company tells NSE something important. The list stays only on this phone.',more:'+ Add a share',quiet:'No important news in 30 days',nonews1:'News could not load',backmine:'‹ My shares',
  keep:'Add to My shares',keepwhy:'This phone will get an alert when the company tells NSE something important.',have:'In My shares',havewhy:'This phone gets an alert when the company tells NSE something important.',drop:'Remove from My shares',kept:'Added to My shares.',dropped:'Removed from My shares.',nokeep:'Could not save. Please try again.',full:'My shares can hold 30 shares. Remove one first.',
  askfor:'Ask for the full analysis',askwhy:'We read the company\'s latest news and results and explain them in simple words.',askok:x=>`Your request is saved. The analysis usually comes with the next update, at about ${x}. This phone will get an alert.`,askwait:'Your request is saved. It will be sent when the internet works.',askno:'Could not save the request. Please try again.',ready:'Ready to read',waiting:'Waiting for the next update',
  unread:'Khabri has not read or checked these announcements. This page shows facts from NSE. It does not say whether to buy or sell.',ours:'Khabri has written about this share',
@@ -275,7 +275,7 @@ tabnews:'कंपनियों की खबरें',tabfunds:'म्यू
  kind:x=>'कारोबार: '+x,worth:x=>`शेयर बाज़ार में पूरी कंपनी की कीमत लगभग ₹${x} करोड़ है।`,range:(a,b)=>`पिछले एक साल में इसका भाव ${a} और ${b} के बीच रहा।`,asof:x=>`${x} का भाव`,
  result:'सबसे नए नतीजे',months:(a,b)=>`${a} से ${b} तक`,sales:'कमाई',gain:'मुनाफ़ा',lossw:'घाटा',crore:x=>`₹${x} करोड़`,yearago:(a,b)=>`एक साल पहले इन्हीं महीनों में ${a}`,nores:'NSE पर हाल के नतीजे नहीं मिले।',
  caution:'चेतावनी',told:'कंपनी ने NSE को क्या बताया',told2:'पिछले 3 महीने की सूचनाएँ, सबसे नई ऊपर। रोज़मर्रा की सूचनाएँ नहीं दिखाई गई हैं।',nothing:'पिछले 3 महीने में कोई खास सूचना नहीं है।',nonews:'सूचनाएँ नहीं खुलीं। नाम को फिर दबाएँ।',readit:'पढ़ें (अंग्रेज़ी में)',
- hide:'छिपाएँ',show:'दिखाएँ',hidden:'खबर छिपी है',tohide:n=>n+' की खबर छिपाएँ',toshow:n=>n+' की खबर दिखाएँ',mine:n=>'मेरे शेयर: '+n,nomine:'यहाँ अभी कोई शेयर नहीं है',mineline:'ज़्यादा जानने के लिए शेयर को दबाएँ। इनमें से कोई कंपनी NSE को खास बात बताएगी, तो इस फ़ोन पर सूचना आएगी। यह सूची सिर्फ इसी फ़ोन में रहती है।',minehow:'कोई शेयर खोजें और यहाँ जोड़ें। फिर वह कंपनी NSE को कोई खास बात बताएगी, तो इस फ़ोन पर सूचना आएगी। यह सूची सिर्फ इसी फ़ोन में रहती है।',more:'+ शेयर जोड़ें',quiet:'30 दिन में कोई खास खबर नहीं',nonews1:'खबर नहीं खुली',backmine:'‹ मेरे शेयर',
+ renewed:n=>n?`सूची अपडेट हो गई। नई खबरें: ${n}`:'सूची अपडेट हो गई।',hide:'छिपाएँ',show:'दिखाएँ',hidden:'खबर छिपी है',tohide:n=>n+' की खबर छिपाएँ',toshow:n=>n+' की खबर दिखाएँ',mine:n=>'मेरे शेयर: '+n,nomine:'यहाँ अभी कोई शेयर नहीं है',mineline:'ज़्यादा जानने के लिए शेयर को दबाएँ। इनमें से कोई कंपनी NSE को खास बात बताएगी, तो इस फ़ोन पर सूचना आएगी। यह सूची सिर्फ इसी फ़ोन में रहती है।',minehow:'कोई शेयर खोजें और यहाँ जोड़ें। फिर वह कंपनी NSE को कोई खास बात बताएगी, तो इस फ़ोन पर सूचना आएगी। यह सूची सिर्फ इसी फ़ोन में रहती है।',more:'+ शेयर जोड़ें',quiet:'30 दिन में कोई खास खबर नहीं',nonews1:'खबर नहीं खुली',backmine:'‹ मेरे शेयर',
  keep:'मेरे शेयर में जोड़ें',keepwhy:'कंपनी NSE को कोई खास बात बताएगी, तो इस फ़ोन पर सूचना आएगी।',have:'मेरे शेयर में है',havewhy:'कंपनी NSE को कोई खास बात बताएगी, तो इस फ़ोन पर सूचना आएगी।',drop:'मेरे शेयर से हटाएँ',kept:'मेरे शेयर में जुड़ गया।',dropped:'मेरे शेयर से हटा दिया।',nokeep:'सेव नहीं हुआ। फिर कोशिश करें।',full:'मेरे शेयर में 30 शेयर रख सकते हैं। पहले कोई एक हटाएँ।',
  askfor:'पूरी जानकारी माँगें',askwhy:'हम कंपनी की ताज़ा खबरें और नतीजे पढ़कर आसान शब्दों में समझाएँगे।',askok:x=>`आपकी माँग सेव हो गई है। जानकारी आम तौर पर अगले अपडेट में, लगभग ${x} आ जाती है। इस फ़ोन पर सूचना आएगी।`,askwait:'आपकी माँग सेव हो गई है। इंटरनेट चलते ही भेज दी जाएगी।',askno:'माँग सेव नहीं हुई। फिर कोशिश करें।',ready:'जानकारी तैयार है',waiting:'अगले अपडेट का इंतज़ार है',
  unread:'खबरी ने ये सूचनाएँ पढ़ी या जाँची नहीं हैं। यहाँ NSE से मिली जानकारी है। यह नहीं बताती कि शेयर खरीदें या बेचें।',ours:'इस शेयर पर खबरी में खबर है',
@@ -673,8 +673,9 @@ function past(){
  $('sum').textContent=t.empty;
  $('old').tBodies[0].innerHTML=R.map(x=>`<tr><td><button class="day" data-i="${x.i}">${dt(x.d)}</button></td><td><b>${e(x.s.name)}</b></td><td>${e(tr(x.s,'news'))}</td></tr>`).join('');
 }
+const dates=()=>{$('day').innerHTML=D.lists.map((l,i)=>`<option value="${i}">${dt(l.date,1)}</option>`).join('');$('day').value=at;past()};
 // The address keeps the language, day and tab: #hi, #en, #2026-12-24, #hi-2026-12-24 or #hi-funds.
-let failed=false;
+let failed=false,body=''; // body: the data as it arrived
 const tag=()=>{const d=buying?'funds':choosing?'choice':D&&at>0?D.lists[at].date:'';return '#'+(lang=='hi'?'hi':'en')+(d?'-'+d:'')};
 function words(){
  t=T[lang];document.documentElement.lang=lang;
@@ -684,7 +685,7 @@ function words(){
  $('fundrules').innerHTML=t.frules.map(([a,b])=>`<div><dt>${e(a)}</dt><dd>${e(b)}</dd></div>`).join('');
  $('prev').setAttribute('aria-label',t.prev);$('next').setAttribute('aria-label',t.nxt);$('day').setAttribute('aria-label',t.pick);
  $('again').href=$('latest').href=PAGE+'#'+lang;
- if(D){$('day').innerHTML=D.lists.map((l,i)=>`<option value="${i}">${dt(l.date,1)}</option>`).join('');past();show()}
+ if(D){dates();show()}
  else{$('find').textContent=failed?t.failed:t.loading;$('when').textContent=failed?t.retry:''}
 }
 const keep=()=>{if(location.hash!=tag())location.hash=tag()};
@@ -698,7 +699,7 @@ function route(){
 }
 try{if(localStorage.getItem('watchlist-lang')=='hi')lang='hi'}catch{}
 route();
-fetch('data.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{D=d;route();const y=new URLSearchParams(location.search).get('share');if(y&&window.khabriSearch)openLook(y)})
+fetch('data.json').then(r=>{if(!r.ok)throw 0;return r.text()}).then(x=>{D=JSON.parse(body=x);route();const y=new URLSearchParams(location.search).get('share');if(y&&window.khabriSearch)openLook(y)})
  .catch(()=>{failed=true;words();for(const i of['stocks','asked','past','outs'])$(i).hidden=true});
 $('to-en').onclick=()=>pick('en');$('to-hi').onclick=()=>pick('hi');
 const turnTo=x=>{buying=x=='funds';choosing=x=='choice';keep();show();scrollTo(0,0)};
@@ -740,10 +741,43 @@ $('stocks').onclick=$('choice').onclick=$('funds').onclick=$('askedlist').onclic
  b.classList.toggle('ok',ok);toast(ok?t.copied(b.dataset.n):t.nocopy);
 };
 addEventListener('hashchange',()=>{if(location.hash!=tag())route()});
-// An open page keeps the version it was opened with, so say when a later daily update should be out.
-const opened=Date.now(),ready=[15,550,735,975,1155,1275]; // minutes after midnight, India time, when each update is live
-const stale=()=>{const m=6e4,day=864e5,ist=Date.now()+330*m,start=Math.floor(ist/day)*day;
- const last=[start-day,start].flatMap(b=>ready.map(x=>b+x*m)).filter(t=>t<=ist).pop();$('stale').hidden=opened+330*m>=last};
+// In the app, an open page brings in each new list by itself: every minute from an update's time until it arrives, else
+// every five minutes. The web page can't: it keeps the version it was opened with, so it says when a newer one should be out.
+const opened=Date.now(),MIN=6e4;
+const times=[0,530,720,960,1140,1260],ready=[15,550,735,975,1155,1275]; // minutes after midnight, India time: each update, and when it is surely live
+const latest=A=>{const now=Date.now()+330*MIN,start=Math.floor(now/864e5)*864e5;return [start-864e5,start].flatMap(b=>A.map(x=>b+x*MIN)).filter(x=>x<=now).pop()};
+// Some updates start their check ten minutes early.
+const behind=()=>!D?.checked||Date.parse(D.checked.slice(0,16)+'Z')<latest(times)-20*MIN;
+const stale=()=>{$('stale').hidden=window.App?!D||!behind()||latest(ready)<latest(times):opened+330*MIN>=latest(ready)};
+let lastLook=Date.now(),busy=false;
+async function renew(){
+ if(!window.App||!D||busy||document.hidden)return;
+ const soon=behind()&&Date.now()+330*MIN-latest(times)<45*MIN;
+ if(Date.now()-lastLook<(soon?MIN:5*MIN)-1e3)return;
+ busy=true;lastLook=Date.now();
+ try{
+  const r=await fetch('data.json',{cache:'no-store'}),x=r.ok?await r.text():body,d=x==body?null:JSON.parse(x);
+  if(d&&!(d.checked<D.checked)){body=x;take(d)} // the server may still send an older copy for a few minutes
+ }catch{}
+ busy=false;stale();
+}
+// Puts new data on the open page. What the person is reading stays where it is on the screen, and opened parts stay open.
+function take(d){
+ const had=stories(),news=[...new Set(d.lists.flatMap(l=>l.stocks.map(key)))].filter(k=>!had.has(k)).length,newer=d.checked!=D.checked,day=D.lists[at].date;
+ const name=x=>(x.querySelector('h3')?.textContent||'')+(x.querySelector('.head')?.textContent||''),fold=x=>(x.closest('article')?name(x.closest('article')):'')+x.querySelector('summary').textContent;
+ const shown=()=>[...document.querySelectorAll('article')].filter(x=>x.offsetHeight);
+ const read=scrollY>200?shown().find(x=>x.getBoundingClientRect().bottom>60):null,was=read&&name(read),top=read?.getBoundingClientRect().top;
+ const open=new Set([...document.querySelectorAll('details[open]')].map(fold));
+ D=d;at=at?Math.max(0,D.lists.findIndex(l=>l.date==day)):0;
+ dates();
+ if(!starred&&!looking&&!minding){ // those show the new data when they are closed
+  show();
+  for(const x of document.querySelectorAll('details'))if(open.has(fold(x)))x.open=true;
+  if(read){const now=shown().find(x=>name(x)==was);if(now)scrollBy(0,now.getBoundingClientRect().top-top);else scrollTo(0,0)}
+ }
+ if(newer)toast(t.renewed(news));
+}
+setInterval(renew,1e4);document.addEventListener('visibilitychange',renew);
 document.addEventListener('visibilitychange',stale);addEventListener('pageshow',stale);setInterval(stale,60000);
 }
 </script></body></html>
