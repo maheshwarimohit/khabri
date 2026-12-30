@@ -1,195 +1,205 @@
 {
- "checked": "2026-12-30T11:50",
+ "checked": "2026-12-30T15:50",
  "prices": {
   "AEROFLEX": {
-   "price": 492.3,
+   "price": 488.95,
    "prev": 507.65,
-   "at": "2026-12-30T11:51"
+   "at": "2026-12-30T15:52"
   },
   "BONDADA": {
-   "price": 254.15,
+   "price": 250.15,
    "prev": 264.75,
-   "at": "2026-12-30T11:51"
+   "at": "2026-12-30T15:52"
   },
   "INTEGRIS": {
-   "price": 573.25,
+   "price": 562.9,
    "prev": 584.95,
-   "at": "2026-12-30T11:51"
+   "at": "2026-12-30T15:52"
   },
   "JUBLINGREA": {
-   "price": 624.75,
+   "price": 610.5,
    "prev": 643.3,
-   "at": "2026-12-30T11:51"
+   "at": "2026-12-30T15:53"
   },
   "MUKANDLTD": {
-   "price": 129.14,
+   "price": 127.42,
    "prev": 131.79,
-   "at": "2026-12-30T11:51"
+   "at": "2026-12-30T15:53"
   },
   "VINATIORGA": {
-   "price": 1141.1,
+   "price": 1149.9,
    "prev": 1192.2,
-   "at": "2026-12-30T11:51"
+   "at": "2026-12-30T15:53"
   },
   "PACEDIGITK": {
-   "price": 163.22,
+   "price": 160.21,
    "prev": 164.94,
-   "at": "2026-12-30T11:50"
+   "at": "2026-12-30T15:52"
   },
   "PANACEABIO": {
-   "price": 368,
+   "price": 356.2,
    "prev": 369.05,
-   "at": "2026-12-30T11:51"
+   "at": "2026-12-30T15:53"
   },
   "SWANDEF": {
-   "price": 2401.3,
+   "price": 2379.4,
    "prev": 2409.9,
-   "at": "2026-12-30T11:51"
+   "at": "2026-12-30T15:53"
   },
   "PANACHE": {
-   "price": 895,
+   "price": 883.25,
    "prev": 912.95,
-   "at": "2026-12-30T11:51"
+   "at": "2026-12-30T15:53"
   },
   "KAYNES": {
-   "price": 2385.5,
+   "price": 2328,
    "prev": 2584.9,
-   "at": "2026-12-30T11:50"
+   "at": "2026-12-30T15:53"
   },
   "STLTECH": {
-   "price": 565,
+   "price": 583.1,
    "prev": 587.6,
-   "at": "2026-12-30T11:51"
+   "at": "2026-12-30T15:53"
   },
   "RAMKY": {
-   "price": 301.75,
+   "price": 303,
    "prev": 313.45,
-   "at": "2026-12-30T11:51"
+   "at": "2026-12-30T15:53"
   },
   "ATOMBERG": {
-   "price": 171.06,
+   "price": 170.44,
    "prev": 172.22,
-   "at": "2026-12-30T11:50"
+   "at": "2026-12-30T15:52"
   },
   "PWL": {
-   "price": 142.22,
+   "price": 142.2,
    "prev": 141.74,
-   "at": "2026-12-30T11:51"
+   "at": "2026-12-30T15:53"
   },
   "HCC": {
-   "price": 13.92,
+   "price": 13.76,
    "prev": 14.27,
-   "at": "2026-12-30T11:51"
+   "at": "2026-12-30T15:52"
   },
   "MOSCHIP": {
-   "price": 148.24,
+   "price": 146.5,
    "prev": 151.6,
-   "at": "2026-12-30T11:51"
+   "at": "2026-12-30T15:53"
   },
   "PINELABS": {
-   "price": 152.8,
+   "price": 156.07,
    "prev": 155.84,
-   "at": "2026-12-30T11:51"
+   "at": "2026-12-30T15:53"
   },
   "APOLLO": {
-   "price": 409.4,
+   "price": 405.5,
    "prev": 410.85,
-   "at": "2026-12-30T11:51"
+   "at": "2026-12-30T15:52"
   },
   "BHARATFORG": {
-   "price": 1803,
+   "price": 1770,
    "prev": 1842.5,
-   "at": "2026-12-30T11:51"
+   "at": "2026-12-30T15:52"
   },
   "PRISMOYO": {
-   "price": 15.96,
+   "price": 16.4,
    "prev": 16.11,
-   "at": "2026-12-30T11:51"
+   "at": "2026-12-30T15:53"
   },
   "BEML": {
-   "price": 2445.2,
+   "price": 2395.6,
    "prev": 2422.2,
-   "at": "2026-12-30T11:51"
+   "at": "2026-12-30T15:52"
   },
   "HMAAGRO": {
-   "price": 35.65,
+   "price": 34.22,
    "prev": 38.02,
-   "at": "2026-12-30T11:51"
+   "at": "2026-12-30T15:52"
   },
   "SWIGGY": {
-   "price": 207.8,
+   "price": 202.46,
    "prev": 207.6,
-   "at": "2026-12-30T11:51"
+   "at": "2026-12-30T15:52"
   },
   "WEWORK": {
-   "price": 632.45,
+   "price": 625.85,
    "prev": 650.55,
-   "at": "2026-12-30T11:51"
+   "at": "2026-12-30T15:53"
   },
   "DATAPATTNS": {
-   "price": 5040,
+   "price": 5043.4,
    "prev": 5074.4,
-   "at": "2026-12-30T11:51"
+   "at": "2026-12-30T15:52"
   },
   "MKJEWELS": {
-   "price": 197.17,
+   "price": 196.9,
    "prev": 201.48,
-   "at": "2026-12-30T11:50"
+   "at": "2026-12-30T15:53"
   },
   "OLAELEC": {
-   "price": 28.21,
+   "price": 27.24,
    "prev": 28.92,
-   "at": "2026-12-30T11:50"
+   "at": "2026-12-30T15:53"
   },
   "MATANGI": {
-   "price": 134.65,
+   "price": 132.45,
    "prev": 140.13,
-   "at": "2026-12-30T11:51"
+   "at": "2026-12-30T15:53"
   },
   "OLECTRA": {
-   "price": 971.3,
+   "price": 962.5,
    "prev": 999.35,
-   "at": "2026-12-30T11:50"
+   "at": "2026-12-30T15:53"
   },
   "PGEL": {
-   "price": 529.55,
+   "price": 521.15,
    "prev": 545,
-   "at": "2026-12-30T11:51"
+   "at": "2026-12-30T15:53"
   },
   "TANFACIND": {
-   "price": 3278,
+   "price": 3181.6,
    "prev": 3392.3,
-   "at": "2026-12-30T11:51"
+   "at": "2026-12-30T15:53"
   },
   "MANAKCOAT": {
-   "price": 127.42,
+   "price": 127.17,
    "prev": 131.1,
-   "at": "2026-12-30T11:51"
+   "at": "2026-12-30T15:53"
   },
   "SUDEEPPHRM": {
-   "price": 1548.6,
+   "price": 1543,
    "prev": 1522.8,
-   "at": "2026-12-30T11:51"
+   "at": "2026-12-30T15:53"
   },
   "PREMEXPLN": {
-   "price": 558.05,
+   "price": 555.6,
    "prev": 574.55,
-   "at": "2026-12-30T11:50"
+   "at": "2026-12-30T15:53"
   },
   "SPMLINFRA": {
-   "price": 136.5,
+   "price": 137.83,
    "prev": 138.28,
-   "at": "2026-12-30T11:51"
+   "at": "2026-12-30T15:53"
   },
   "ASHOKA": {
-   "price": 104.57,
+   "price": 105.31,
    "prev": 101.76,
-   "at": "2026-12-30T11:50"
+   "at": "2026-12-30T15:52"
   },
   "SAATVIKGL": {
-   "price": 395.8,
+   "price": 400.75,
    "prev": 392.85,
-   "at": "2026-12-30T11:51"
+   "at": "2026-12-30T15:53"
+  },
+  "MILEGEARS": {
+   "price": 248.76,
+   "prev": 260.33,
+   "at": "2026-12-30T15:52"
+  },
+  "YESBANK": {
+   "price": 22.02,
+   "prev": 21.21,
+   "at": "2026-12-30T15:53"
   }
  },
  "tags": {
@@ -526,6 +536,22 @@
    "tight": true,
    "suspended": false,
    "watch": []
+  },
+  "MILEGEARS": {
+   "at": "2026-12-29",
+   "series": "EQ",
+   "limit": "20",
+   "tight": false,
+   "suspended": false,
+   "watch": []
+  },
+  "YESBANK": {
+   "at": "2026-12-29",
+   "series": "EQ",
+   "limit": "No Band",
+   "tight": false,
+   "suspended": false,
+   "watch": []
   }
  },
  "lists": [
@@ -650,6 +676,122 @@
       "debt": "ok",
       "cost": "unknown"
      }
+    },
+    {
+     "symbol": "MILEGEARS",
+     "name": "Milestone Gears",
+     "news": "Profit doubled in its first results on the stock market",
+     "filed": "2026-12-30T15:02",
+     "link": "https://nsearchives.nseindia.in/corporate/MILESTONE_30122026152218_Investorpresentation30122026.pdf",
+     "prev_close": 260.33,
+     "listed_price": 248.76,
+     "listed_at": "2026-12-30T15:50",
+     "about": "Makes gears for tractors, electric vehicles and building machines.",
+     "happened": "It announced its results for July to September 2026. Sales grew 32.5% to ₹230 crore. It sold more gears for tractors and for electric vehicles.",
+     "how_big": "Profit was ₹14 crore, against ₹6.9 crore in the same months last year. The whole company is worth about ₹3,140 crore on the stock market.",
+     "catch": "It has been on the stock market only since 15 December, so there is little past record to judge it by. The profit is still small for what the company is worth. The share moved a lot today, between ₹228.55 and ₹267.65.",
+     "watch": "Whether sales and profit keep growing in the October to December results.",
+     "amount": "₹14 crore profit",
+     "amount_note": "For July to September, against ₹6.9 crore a year ago",
+     "strength": {
+      "profit_cr": 14.0,
+      "profit_before_cr": 6.9,
+      "sales_growth": 32.5,
+      "firm": "done",
+      "money": "now",
+      "label": "strong",
+      "points": [
+       2,
+       2,
+       2
+      ],
+      "missing": []
+     },
+     "order": null,
+     "project": false,
+     "strength_why": "Profit doubled and sales grew by about a third, and the money is already earned.",
+     "hi": {
+      "news": "शेयर बाज़ार में आने के बाद पहले नतीजे, मुनाफ़ा दोगुना",
+      "amount": "₹14 करोड़ का मुनाफ़ा",
+      "amount_note": "जुलाई से सितंबर का, एक साल पहले ₹6.9 करोड़ था",
+      "about": "ट्रैक्टर, इलेक्ट्रिक गाड़ियों और निर्माण की मशीनों के गियर बनाती है।",
+      "happened": "इसने जुलाई से सितंबर 2026 के नतीजे बताए। बिक्री 32.5% बढ़कर ₹230 करोड़ हुई। ट्रैक्टर और इलेक्ट्रिक गाड़ियों के गियर ज़्यादा बिके।",
+      "how_big": "मुनाफ़ा ₹14 करोड़ रहा, जो पिछले साल इन्हीं महीनों में ₹6.9 करोड़ था। शेयर बाज़ार में पूरी कंपनी की कीमत लगभग ₹3,140 करोड़ है।",
+      "catch": "यह शेयर बाज़ार में 15 दिसंबर से ही है, इसलिए इसे परखने के लिए पुराना रिकॉर्ड कम है। कंपनी की कीमत के हिसाब से मुनाफ़ा अभी छोटा है। आज शेयर बहुत ऊपर-नीचे हुआ, ₹228.55 से ₹267.65 के बीच।",
+      "watch": "क्या अक्टूबर से दिसंबर के नतीजों में बिक्री और मुनाफ़ा बढ़ते रहते हैं।",
+      "strength_why": "मुनाफ़ा दोगुना हुआ और बिक्री लगभग एक तिहाई बढ़ी, और यह पैसा कमाया जा चुका है।"
+     },
+     "checks": {
+      "company_cr": 3281,
+      "traded_cr": 32.12,
+      "loans_cr": null,
+      "own_cr": null,
+      "loans_at": null,
+      "lender": false,
+      "price_times": null,
+      "price_why": "no_year",
+      "few": "ok",
+      "debt": "unknown",
+      "cost": "unknown"
+     }
+    },
+    {
+     "symbol": "YESBANK",
+     "name": "YES Bank",
+     "news": "Japan's SMBC plans to take over the bank",
+     "filed": "2026-12-30T15:18",
+     "link": "https://nsearchives.nseindia.in/corporate/YESBANK_30122026151815_YBLSEIntimationoutcome.pdf",
+     "prev_close": 21.21,
+     "listed_price": 22.02,
+     "listed_at": "2026-12-30T15:50",
+     "about": "A private bank with branches across India.",
+     "happened": "The bank's board approved a plan for SMBC, a large Japanese bank, to own at least 61% to 62% of it. SMBC owns about 25% now. It will put in new money, merge its four Indian branches into YES Bank, and offer to buy shares from the public at ₹22.10 each.",
+     "how_big": "SMBC will put in up to ₹53,180 crore, and at least ₹16,000 crore in most cases. The full amount is more than three quarters of what the whole bank is worth on the stock market.",
+     "catch": "The shares closed at ₹22.02, already very near SMBC's price of ₹22.10. The bank will make many new shares, so each old share will own a smaller part of it. The Reserve Bank, the government and shareholders must still agree, and SMBC can walk away if it cannot get enough shares.",
+     "watch": "The shareholders' vote on 23 January 2027, and the Reserve Bank's decision.",
+     "amount": "Up to ₹53,180 crore coming in",
+     "amount_note": "New money from SMBC, at least ₹16,000 crore in most cases",
+     "strength": {
+      "amount_cr": 16000,
+      "firm": "pending",
+      "money": null,
+      "label": "weak",
+      "points": [
+       2,
+       0,
+       0
+      ],
+      "missing": [
+       "money"
+      ]
+     },
+     "order": null,
+     "project": false,
+     "strength_why": "The amount is very large, but many approvals are still needed and no date was given for the money.",
+     "hi": {
+      "news": "जापान का SMBC बैंक इसे अपने हाथ में लेना चाहता है",
+      "amount": "₹53,180 करोड़ तक आएँगे",
+      "amount_note": "SMBC से नया पैसा, ज़्यादातर हालात में कम से कम ₹16,000 करोड़",
+      "about": "निजी बैंक, जिसकी शाखाएँ पूरे भारत में हैं।",
+      "happened": "बैंक के बोर्ड ने एक योजना मंज़ूर की है, जिससे जापान के बड़े बैंक SMBC के पास इसका कम से कम 61% से 62% हिस्सा होगा। अभी उसके पास लगभग 25% है। SMBC नया पैसा लगाएगा, अपनी चार भारतीय शाखाएँ YES Bank में मिलाएगा, और लोगों से ₹22.10 के भाव पर शेयर खरीदने की पेशकश करेगा।",
+      "how_big": "SMBC ₹53,180 करोड़ तक लगाएगा, और ज़्यादातर हालात में कम से कम ₹16,000 करोड़। पूरी रकम शेयर बाज़ार में पूरे बैंक की कीमत के तीन चौथाई से ज़्यादा है।",
+      "catch": "शेयर ₹22.02 पर बंद हुआ, जो SMBC के ₹22.10 के भाव के पहले से ही बहुत पास है। बैंक बहुत सारे नए शेयर बनाएगा, इसलिए हर पुराने शेयर का हिस्सा छोटा हो जाएगा। रिज़र्व बैंक, सरकार और शेयरधारकों की मंज़ूरी अभी बाकी है। ज़रूरी हिस्सा न मिलने पर SMBC पीछे भी हट सकता है।",
+      "watch": "23 जनवरी 2027 को शेयरधारकों का वोट, और रिज़र्व बैंक का फ़ैसला।",
+      "strength_why": "रकम बहुत बड़ी है, पर कई मंज़ूरियाँ बाकी हैं और पैसा कब आएगा, यह नहीं बताया गया।"
+     },
+     "checks": {
+      "company_cr": 66581,
+      "traded_cr": 152.95,
+      "loans_cr": null,
+      "own_cr": null,
+      "loans_at": null,
+      "lender": true,
+      "price_times": 15.9,
+      "price_why": null,
+      "few": "ok",
+      "debt": "lender",
+      "cost": "ok"
+     }
     }
    ],
    "left_out": [
@@ -682,6 +824,21 @@
      "name": "EPACK Prefab",
      "why": "It finished expanding its factory in Andhra Pradesh. This adds only about 8% to what the company can make, and it was planned since last year.",
      "why_hi": "इसने आंध्र प्रदेश की फैक्ट्री को बड़ा करने का काम पूरा किया। इससे कंपनी की बनाने की क्षमता सिर्फ लगभग 8% बढ़ती है, और यह पिछले साल से तय था।"
+    },
+    {
+     "name": "BF Investment",
+     "why": "It will sell its 15% part of a wheel maker for ₹240 crore, which is big for its size. But very few of its shares are bought and sold in a day.",
+     "why_hi": "यह पहिए बनाने वाली एक कंपनी का अपना 15% हिस्सा ₹240 करोड़ में बेचेगी, जो इसके आकार के हिसाब से बड़ा है। पर इसके बहुत कम शेयर रोज़ खरीदे-बेचे जाते हैं।"
+    },
+    {
+     "name": "Surya Roshni",
+     "why": "It got orders for steel pipes worth about ₹152 crore. That is under 4% of what the whole company is worth, too small for this list.",
+     "why_hi": "इसे स्टील पाइप के लगभग ₹152 करोड़ के ऑर्डर मिले। यह पूरी कंपनी की कीमत का 4% से कम है, जो इस सूची के लिए छोटा है।"
+    },
+    {
+     "name": "Ceigall India",
+     "why": "It made the lowest bid for a power line project in Madhya Pradesh that would pay about ₹97 crore a year, but the project is not awarded yet.",
+     "why_hi": "इसने मध्य प्रदेश में बिजली की लाइनों के एक प्रोजेक्ट के लिए सबसे कम बोली लगाई, जिससे साल में लगभग ₹97 करोड़ मिलेंगे। पर प्रोजेक्ट अभी मिला नहीं है।"
     }
    ]
   },
@@ -3120,7 +3277,7 @@
    },
    "checked_at": "2026-12-26T11:52",
    "checks": {
-    "company_cr": 1110,
+    "company_cr": 1108,
     "traded_cr": 13.95,
     "loans_cr": 74,
     "own_cr": 199,
@@ -3174,7 +3331,7 @@
    },
    "checked_at": "2026-12-26T11:52",
    "checks": {
-    "company_cr": 13057,
+    "company_cr": 12608,
     "traded_cr": 272.59,
     "loans_cr": 1819,
     "own_cr": 3428,
@@ -3222,7 +3379,7 @@
    },
    "checked_at": "2026-12-25T18:53",
    "checks": {
-    "company_cr": 57359,
+    "company_cr": 55885,
     "traded_cr": 800.53,
     "loans_cr": 0,
     "own_cr": 16970,
@@ -3276,13 +3433,13 @@
    },
    "checked_at": "2026-12-25T18:53",
    "checks": {
-    "company_cr": 1785,
+    "company_cr": 1714,
     "traded_cr": 14.22,
     "loans_cr": 1083,
     "own_cr": 1119,
     "loans_at": "2026-09-30",
     "lender": false,
-    "price_times": 7.8,
+    "price_times": 7.5,
     "price_why": null,
     "few": "ok",
     "debt": "ok",
@@ -3330,13 +3487,13 @@
    },
    "checked_at": "2026-12-28T18:50",
    "checks": {
-    "company_cr": 3646,
+    "company_cr": 3604,
     "traded_cr": 24.82,
     "loans_cr": 957,
     "own_cr": 2168,
     "loans_at": "2026-09-30",
     "lender": false,
-    "price_times": 25.9,
+    "price_times": 25.6,
     "price_why": null,
     "few": "ok",
     "debt": "ok",
@@ -3377,7 +3534,7 @@
    },
    "checked_at": "2026-12-25T15:53",
    "checks": {
-    "company_cr": 28184,
+    "company_cr": 28961,
     "traded_cr": 1112.39,
     "loans_cr": null,
     "own_cr": null,
@@ -3431,13 +3588,13 @@
    },
    "checked_at": "2026-12-25T15:53",
    "checks": {
-    "company_cr": 15213,
+    "company_cr": 15068,
     "traded_cr": 193.22,
     "loans_cr": 654,
     "own_cr": 1510,
     "loans_at": "2026-09-30",
     "lender": false,
-    "price_times": 109.5,
+    "price_times": 108.4,
     "price_why": null,
     "few": "ok",
     "debt": "ok",
@@ -3479,13 +3636,13 @@
     "watch": "टैक्स की अपील में क्या होता है, और क्या अक्टूबर से दिसंबर के नतीजों में मुनाफ़ा बढ़ता रहता है।"
    },
    "checks": {
-    "company_cr": 17657,
+    "company_cr": 18035,
     "traded_cr": 69.26,
     "loans_cr": 183,
     "own_cr": 6019,
     "loans_at": "2026-09-30",
     "lender": false,
-    "price_times": 110.4,
+    "price_times": 112.8,
     "price_why": null,
     "few": "ok",
     "debt": "ok",
@@ -3527,7 +3684,7 @@
     "watch": "क्या ग्राहक बढ़े हुए खर्च का कुछ हिस्सा देता है, और क्या अक्टूबर से दिसंबर के नतीजों में फिर मुनाफ़ा होता है।"
    },
    "checks": {
-    "company_cr": 2903,
+    "company_cr": 2869,
     "traded_cr": 8.91,
     "loans_cr": 46,
     "own_cr": 404,
@@ -3581,13 +3738,13 @@
     "watch": "अक्टूबर से दिसंबर के नतीजे, और क्या SmartSchool और TeamLease Edtech की खरीद पूरी होती है।"
    },
    "checks": {
-    "company_cr": 41391,
+    "company_cr": 41385,
     "traded_cr": 59.4,
     "loans_cr": 12,
     "own_cr": 4709,
     "loans_at": "2026-09-30",
     "lender": false,
-    "price_times": 442.1,
+    "price_times": 442.0,
     "price_why": null,
     "few": "ok",
     "debt": "ok",
@@ -3622,7 +3779,7 @@
     "watch": "शेयर बाज़ार में आने के बाद इसके पहले तिमाही नतीजे, और क्या एक बार की कमाई के बिना भी मुनाफ़ा होता है।"
    },
    "checks": {
-    "company_cr": 9386,
+    "company_cr": 9352,
     "traded_cr": 505.07,
     "loans_cr": null,
     "own_cr": null,
@@ -4572,7 +4729,7 @@
   ]
  },
  "market": {
-  "checked": "2026-12-30T11:52",
+  "checked": "2026-12-30T15:54",
   "days": {
    "2026-12-30": {
     "open": true
