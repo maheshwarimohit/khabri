@@ -1,205 +1,220 @@
 {
- "checked": "2026-12-30T15:50",
+ "checked": "2026-12-30T18:50",
  "prices": {
   "AEROFLEX": {
    "price": 488.95,
    "prev": 507.65,
-   "at": "2026-12-30T15:52"
+   "at": "2026-12-30T16:00"
   },
   "BONDADA": {
    "price": 250.15,
    "prev": 264.75,
-   "at": "2026-12-30T15:52"
+   "at": "2026-12-30T16:00"
   },
   "INTEGRIS": {
    "price": 562.9,
    "prev": 584.95,
-   "at": "2026-12-30T15:52"
+   "at": "2026-12-30T16:00"
   },
   "JUBLINGREA": {
    "price": 610.5,
    "prev": 643.3,
-   "at": "2026-12-30T15:53"
+   "at": "2026-12-30T16:00"
   },
   "MUKANDLTD": {
    "price": 127.42,
    "prev": 131.79,
-   "at": "2026-12-30T15:53"
+   "at": "2026-12-30T16:00"
   },
   "VINATIORGA": {
    "price": 1149.9,
    "prev": 1192.2,
-   "at": "2026-12-30T15:53"
+   "at": "2026-12-30T16:00"
   },
   "PACEDIGITK": {
    "price": 160.21,
    "prev": 164.94,
-   "at": "2026-12-30T15:52"
+   "at": "2026-12-30T16:00"
   },
   "PANACEABIO": {
    "price": 356.2,
    "prev": 369.05,
-   "at": "2026-12-30T15:53"
+   "at": "2026-12-30T16:00"
   },
   "SWANDEF": {
    "price": 2379.4,
    "prev": 2409.9,
-   "at": "2026-12-30T15:53"
+   "at": "2026-12-30T16:00"
   },
   "PANACHE": {
    "price": 883.25,
    "prev": 912.95,
-   "at": "2026-12-30T15:53"
+   "at": "2026-12-30T16:00"
   },
   "KAYNES": {
    "price": 2328,
    "prev": 2584.9,
-   "at": "2026-12-30T15:53"
+   "at": "2026-12-30T16:00"
   },
   "STLTECH": {
    "price": 583.1,
    "prev": 587.6,
-   "at": "2026-12-30T15:53"
+   "at": "2026-12-30T16:00"
   },
   "RAMKY": {
    "price": 303,
    "prev": 313.45,
-   "at": "2026-12-30T15:53"
+   "at": "2026-12-30T16:00"
   },
   "ATOMBERG": {
    "price": 170.44,
    "prev": 172.22,
-   "at": "2026-12-30T15:52"
+   "at": "2026-12-30T16:00"
   },
   "PWL": {
    "price": 142.2,
    "prev": 141.74,
-   "at": "2026-12-30T15:53"
+   "at": "2026-12-30T16:00"
   },
   "HCC": {
    "price": 13.76,
    "prev": 14.27,
-   "at": "2026-12-30T15:52"
+   "at": "2026-12-30T16:00"
   },
   "MOSCHIP": {
    "price": 146.5,
    "prev": 151.6,
-   "at": "2026-12-30T15:53"
+   "at": "2026-12-30T16:00"
   },
   "PINELABS": {
    "price": 156.07,
    "prev": 155.84,
-   "at": "2026-12-30T15:53"
+   "at": "2026-12-30T16:00"
   },
   "APOLLO": {
    "price": 405.5,
    "prev": 410.85,
-   "at": "2026-12-30T15:52"
+   "at": "2026-12-30T16:00"
   },
   "BHARATFORG": {
    "price": 1770,
    "prev": 1842.5,
-   "at": "2026-12-30T15:52"
+   "at": "2026-12-30T16:00"
   },
   "PRISMOYO": {
    "price": 16.4,
    "prev": 16.11,
-   "at": "2026-12-30T15:53"
+   "at": "2026-12-30T16:00"
   },
   "BEML": {
    "price": 2395.6,
    "prev": 2422.2,
-   "at": "2026-12-30T15:52"
+   "at": "2026-12-30T16:00"
   },
   "HMAAGRO": {
    "price": 34.22,
    "prev": 38.02,
-   "at": "2026-12-30T15:52"
+   "at": "2026-12-30T16:00"
   },
   "SWIGGY": {
    "price": 202.46,
    "prev": 207.6,
-   "at": "2026-12-30T15:52"
+   "at": "2026-12-30T16:00"
   },
   "WEWORK": {
    "price": 625.85,
    "prev": 650.55,
-   "at": "2026-12-30T15:53"
+   "at": "2026-12-30T16:00"
   },
   "DATAPATTNS": {
    "price": 5043.4,
    "prev": 5074.4,
-   "at": "2026-12-30T15:52"
+   "at": "2026-12-30T16:00"
   },
   "MKJEWELS": {
    "price": 196.9,
    "prev": 201.48,
-   "at": "2026-12-30T15:53"
+   "at": "2026-12-30T16:00"
   },
   "OLAELEC": {
    "price": 27.24,
    "prev": 28.92,
-   "at": "2026-12-30T15:53"
+   "at": "2026-12-30T16:00"
   },
   "MATANGI": {
    "price": 132.45,
    "prev": 140.13,
-   "at": "2026-12-30T15:53"
+   "at": "2026-12-30T16:00"
   },
   "OLECTRA": {
    "price": 962.5,
    "prev": 999.35,
-   "at": "2026-12-30T15:53"
+   "at": "2026-12-30T16:00"
   },
   "PGEL": {
    "price": 521.15,
    "prev": 545,
-   "at": "2026-12-30T15:53"
+   "at": "2026-12-30T16:00"
   },
   "TANFACIND": {
    "price": 3181.6,
    "prev": 3392.3,
-   "at": "2026-12-30T15:53"
+   "at": "2026-12-30T16:00"
   },
   "MANAKCOAT": {
    "price": 127.17,
    "prev": 131.1,
-   "at": "2026-12-30T15:53"
+   "at": "2026-12-30T16:00"
   },
   "SUDEEPPHRM": {
    "price": 1543,
    "prev": 1522.8,
-   "at": "2026-12-30T15:53"
+   "at": "2026-12-30T16:00"
   },
   "PREMEXPLN": {
    "price": 555.6,
    "prev": 574.55,
-   "at": "2026-12-30T15:53"
+   "at": "2026-12-30T16:00"
   },
   "SPMLINFRA": {
    "price": 137.83,
    "prev": 138.28,
-   "at": "2026-12-30T15:53"
+   "at": "2026-12-30T16:00"
   },
   "ASHOKA": {
    "price": 105.31,
    "prev": 101.76,
-   "at": "2026-12-30T15:52"
+   "at": "2026-12-30T16:00"
   },
   "SAATVIKGL": {
    "price": 400.75,
    "prev": 392.85,
-   "at": "2026-12-30T15:53"
+   "at": "2026-12-30T16:00"
   },
   "MILEGEARS": {
    "price": 248.76,
    "prev": 260.33,
-   "at": "2026-12-30T15:52"
+   "at": "2026-12-30T16:00"
   },
   "YESBANK": {
    "price": 22.02,
    "prev": 21.21,
-   "at": "2026-12-30T15:53"
+   "at": "2026-12-30T16:00"
+  },
+  "HGINFRA": {
+   "price": 345.3,
+   "prev": 355.35,
+   "at": "2026-12-30T16:00"
+  },
+  "TEJASNET": {
+   "price": 386.2,
+   "prev": 399.3,
+   "at": "2026-12-30T16:00"
+  },
+  "UJINPHARMA": {
+   "price": 203.66,
+   "prev": 170.68,
+   "at": "2026-12-30T16:00"
   }
  },
  "tags": {
@@ -552,6 +567,30 @@
    "tight": false,
    "suspended": false,
    "watch": []
+  },
+  "HGINFRA": {
+   "at": "2026-12-29",
+   "series": "EQ",
+   "limit": "20",
+   "tight": false,
+   "suspended": false,
+   "watch": []
+  },
+  "TEJASNET": {
+   "at": "2026-12-29",
+   "series": "EQ",
+   "limit": "20",
+   "tight": false,
+   "suspended": false,
+   "watch": []
+  },
+  "UJINPHARMA": {
+   "at": "2026-12-29",
+   "series": "EQ",
+   "limit": "20",
+   "tight": false,
+   "suspended": false,
+   "watch": []
   }
  },
  "lists": [
@@ -792,6 +831,177 @@
       "debt": "lender",
       "cost": "ok"
      }
+    },
+    {
+     "symbol": "TEJASNET",
+     "name": "Tejas Networks",
+     "news": "Signs a deal to supply 4G mobile network equipment abroad",
+     "filed": "2026-12-30T18:34",
+     "link": "https://nsearchives.nseindia.in/corporate/TEJAS2000_30122026183400_Covering_Letter.pdf",
+     "prev_close": 386.2,
+     "about": "Makes equipment for mobile and internet networks. It is a Tata group company.",
+     "happened": "It signed an agreement with a customer in another country. It will supply 4G mobile tower equipment, software and related services over three financial years, starting from April 2027.",
+     "how_big": "The deal is worth about 77 million US dollars, or about ₹721 crore at today's rate. That is about 10% of what the whole company is worth on the stock market, spread over three years.",
+     "catch": "The deal goes ahead only after certain conditions are met, and the company has not said what they are. It has not named the customer or the country. The company is making a loss at present.",
+     "watch": "News that the conditions are met, and the first supplies after April 2027.",
+     "amount": "About ₹721 crore deal",
+     "amount_note": "77 million US dollars. About 10% of what the company is worth, over 3 years",
+     "strength": {
+      "amount_cr": 721,
+      "years": 3,
+      "firm": "done",
+      "money": "2027-04",
+      "label": "medium",
+      "points": [
+       1,
+       2,
+       2
+      ],
+      "missing": []
+     },
+     "order": "signed",
+     "project": false,
+     "strength_why": "The agreement is signed and supply starts within months, but the amount is spread over three years and some conditions must be met first.",
+     "hi": {
+      "news": "विदेश में 4G मोबाइल नेटवर्क के उपकरण देने का समझौता",
+      "amount": "लगभग ₹721 करोड़ का सौदा",
+      "amount_note": "7.7 करोड़ अमेरिकी डॉलर। कंपनी की कुल कीमत का लगभग 10%, 3 साल में",
+      "about": "मोबाइल और इंटरनेट नेटवर्क के उपकरण बनाती है। यह टाटा समूह की कंपनी है।",
+      "happened": "इसने दूसरे देश के एक ग्राहक के साथ समझौता किया है। यह अप्रैल 2027 से शुरू होकर तीन वित्त वर्षों में 4G मोबाइल टावर के उपकरण, सॉफ़्टवेयर और उनसे जुड़ी सेवाएँ देगी।",
+      "how_big": "सौदा लगभग 7.7 करोड़ अमेरिकी डॉलर का है, यानी आज के भाव से लगभग ₹721 करोड़। यह शेयर बाज़ार में पूरी कंपनी की कीमत का लगभग 10% है, जो तीन साल में बँटा है।",
+      "catch": "सौदा कुछ शर्तें पूरी होने के बाद ही आगे बढ़ेगा, और कंपनी ने नहीं बताया कि वे शर्तें क्या हैं। उसने ग्राहक या देश का नाम भी नहीं बताया। कंपनी अभी घाटे में है।",
+      "watch": "शर्तें पूरी होने की खबर, और अप्रैल 2027 के बाद पहली सप्लाई।",
+      "strength_why": "समझौता हो चुका है और सप्लाई कुछ महीनों में शुरू होगी, पर रकम तीन साल में बँटी है और पहले कुछ शर्तें पूरी होनी हैं।"
+     },
+     "listed_price": 386.2,
+     "listed_at": "2026-12-30T18:50",
+     "checks": {
+      "company_cr": 6885,
+      "traded_cr": 32.0,
+      "loans_cr": 4835,
+      "own_cr": 2528,
+      "loans_at": "2026-09-30",
+      "lender": false,
+      "price_times": null,
+      "price_why": "loss",
+      "few": "ok",
+      "debt": "warn",
+      "cost": "warn"
+     }
+    },
+    {
+     "symbol": "HGINFRA",
+     "name": "H.G. Infra Engineering",
+     "news": "Takes charge of a big power line project in Rajasthan",
+     "filed": "2026-12-30T16:55",
+     "link": "https://nsearchives.nseindia.in/corporate/HGINFRA_30122026165440_FinalIntimationBikaner.pdf",
+     "prev_close": 345.3,
+     "about": "Builds roads, and also railway and power projects.",
+     "happened": "It took over the company set up for a power line project near Bikaner, which is a needed step after winning it. The lines will carry electricity from Rajasthan's renewable energy areas. It must build the project, own it and run it.",
+     "how_big": "Once the lines are running, the project should bring in ₹747 crore a year. That is about a third of what the whole company is worth on the stock market.",
+     "catch": "It must first build the project within 36 months, so this money is about three years away. It has not said how much the building will cost. The win is not new: it announced on 15 December that its bid was the lowest.",
+     "watch": "The cost of the project, and how it arranges the money to build it.",
+     "amount": "₹747 crore a year",
+     "amount_note": "About a third of what the company is worth, but only after it builds the project",
+     "strength": {
+      "amount_cr": 747,
+      "firm": "done",
+      "money": "2029-12",
+      "label": "medium",
+      "points": [
+       2,
+       2,
+       0
+      ],
+      "missing": []
+     },
+     "order": null,
+     "project": false,
+     "strength_why": "The project is very large for the company and is now in its hands, but the money comes only after about three years of building.",
+     "hi": {
+      "news": "राजस्थान में बिजली लाइन का बड़ा प्रोजेक्ट हाथ में लिया",
+      "amount": "₹747 करोड़ हर साल",
+      "amount_note": "कंपनी की कुल कीमत का लगभग एक तिहाई, पर प्रोजेक्ट बनाने के बाद ही",
+      "about": "सड़कें बनाती है, और रेलवे और बिजली के प्रोजेक्ट भी करती है।",
+      "happened": "इसने बीकानेर के पास बिजली लाइन के प्रोजेक्ट के लिए बनी कंपनी को अपने हाथ में ले लिया है। प्रोजेक्ट जीतने के बाद यह ज़रूरी कदम था। ये लाइनें राजस्थान के सौर और पवन ऊर्जा जैसे इलाकों से बिजली ले जाएँगी। इसे प्रोजेक्ट बनाना, अपने पास रखना और चलाना है।",
+      "how_big": "लाइनें चालू होने के बाद प्रोजेक्ट से हर साल ₹747 करोड़ आने चाहिए। यह शेयर बाज़ार में पूरी कंपनी की कीमत का लगभग एक तिहाई है।",
+      "catch": "पहले इसे 36 महीनों में प्रोजेक्ट बनाना है, इसलिए यह पैसा लगभग तीन साल दूर है। कंपनी ने नहीं बताया कि बनाने में कितना खर्च आएगा। यह जीत नई नहीं है: उसने 15 दिसंबर को बताया था कि उसकी बोली सबसे कम है।",
+      "watch": "प्रोजेक्ट का खर्च, और उसे बनाने के लिए पैसा कहाँ से आता है।",
+      "strength_why": "प्रोजेक्ट कंपनी के हिसाब से बहुत बड़ा है और अब उसके हाथ में है, पर पैसा लगभग तीन साल के निर्माण के बाद ही आएगा।"
+     },
+     "listed_price": 345.3,
+     "listed_at": "2026-12-30T18:50",
+     "checks": {
+      "company_cr": 2250,
+      "traded_cr": 6.34,
+      "loans_cr": 4881,
+      "own_cr": 3305,
+      "loans_at": "2026-09-30",
+      "lender": false,
+      "price_times": 10.5,
+      "price_why": null,
+      "few": "ok",
+      "debt": "warn",
+      "cost": "ok"
+     }
+    },
+    {
+     "symbol": "UJINPHARMA",
+     "name": "Ujin Pharma",
+     "news": "Profit more than doubled in its first results since listing",
+     "filed": "2026-12-30T17:22",
+     "link": "https://nsearchives.nseindia.in/corporate/UJINPHARMA_30122026172103_BM_Outcome.pdf",
+     "prev_close": 203.66,
+     "about": "Buys and sells chemicals and raw materials for medicines.",
+     "happened": "It announced its results for July to September 2026. Sales grew about 67% to ₹1,178 crore.",
+     "how_big": "Profit was ₹30.3 crore, against ₹11.6 crore in the same months last year. The whole company is worth about ₹1,560 crore on the stock market.",
+     "catch": "The share had already jumped 20% today, before the results came out. It has been on the stock market only since 24 December. It keeps only about ₹2.60 as profit from every ₹100 of sales. Money that customers still owe it rose from ₹372 crore to ₹678 crore in six months.",
+     "watch": "Whether customers pay what they owe, and whether profit keeps growing in the October to December results.",
+     "amount": "₹30.3 crore profit",
+     "amount_note": "For July to September, against ₹11.6 crore a year ago",
+     "strength": {
+      "profit_cr": 30.3,
+      "profit_before_cr": 11.6,
+      "sales_growth": 66.7,
+      "firm": "done",
+      "money": "now",
+      "label": "strong",
+      "points": [
+       2,
+       2,
+       2
+      ],
+      "missing": []
+     },
+     "order": null,
+     "project": false,
+     "strength_why": "Profit more than doubled and sales grew by about two-thirds, and these results are already in.",
+     "hi": {
+      "news": "शेयर बाज़ार में आने के बाद पहले नतीजे, मुनाफ़ा दोगुने से ज़्यादा",
+      "amount": "₹30.3 करोड़ का मुनाफ़ा",
+      "amount_note": "जुलाई से सितंबर का, एक साल पहले ₹11.6 करोड़ था",
+      "about": "केमिकल और दवाओं का कच्चा माल खरीदती और बेचती है।",
+      "happened": "इसने जुलाई से सितंबर 2026 के नतीजे बताए। बिक्री लगभग 67% बढ़कर ₹1,178 करोड़ हुई।",
+      "how_big": "मुनाफ़ा ₹30.3 करोड़ रहा, जो पिछले साल इन्हीं महीनों में ₹11.6 करोड़ था। शेयर बाज़ार में पूरी कंपनी की कीमत लगभग ₹1,560 करोड़ है।",
+      "catch": "नतीजे आने से पहले ही शेयर आज 20% बढ़ चुका था। यह शेयर बाज़ार में 24 दिसंबर से ही है। हर ₹100 की बिक्री पर इसे सिर्फ़ लगभग ₹2.60 मुनाफ़ा बचता है। ग्राहकों पर इसका बकाया छह महीनों में ₹372 करोड़ से बढ़कर ₹678 करोड़ हो गया।",
+      "watch": "ग्राहक बकाया चुकाते हैं या नहीं, और अक्टूबर से दिसंबर के नतीजों में मुनाफ़ा बढ़ता रहता है या नहीं।",
+      "strength_why": "मुनाफ़ा दोगुने से ज़्यादा हुआ और बिक्री लगभग दो तिहाई बढ़ी, और ये नतीजे आ चुके हैं।"
+     },
+     "listed_price": 203.66,
+     "listed_at": "2026-12-30T18:50",
+     "checks": {
+      "company_cr": 1560,
+      "traded_cr": null,
+      "loans_cr": null,
+      "own_cr": null,
+      "loans_at": null,
+      "lender": false,
+      "price_times": null,
+      "price_why": "no_year",
+      "few": "unknown",
+      "debt": "unknown",
+      "cost": "unknown"
+     }
     }
    ],
    "left_out": [
@@ -839,6 +1049,11 @@
      "name": "Ceigall India",
      "why": "It made the lowest bid for a power line project in Madhya Pradesh that would pay about ₹97 crore a year, but the project is not awarded yet.",
      "why_hi": "इसने मध्य प्रदेश में बिजली की लाइनों के एक प्रोजेक्ट के लिए सबसे कम बोली लगाई, जिससे साल में लगभग ₹97 करोड़ मिलेंगे। पर प्रोजेक्ट अभी मिला नहीं है।"
+    },
+    {
+     "name": "BHEL",
+     "why": "It can start early work on a power plant in Odisha, worth ₹100 to 150 crore now. The main order of ₹8,000 to 10,000 crore, about 5% to 6% of what BHEL is worth, is still to be given.",
+     "why_hi": "इसे ओडिशा के एक बिजली घर का शुरुआती काम मिला है, जो अभी ₹100 से 150 करोड़ का है। ₹8,000 से 10,000 करोड़ का मुख्य ऑर्डर, जो BHEL की कुल कीमत का लगभग 5% से 6% है, अभी मिलना बाकी है।"
     }
    ]
   },
@@ -3278,7 +3493,7 @@
    "checked_at": "2026-12-26T11:52",
    "checks": {
     "company_cr": 1108,
-    "traded_cr": 13.95,
+    "traded_cr": 17.45,
     "loans_cr": 74,
     "own_cr": 199,
     "loans_at": "2026-09-30",
@@ -3380,7 +3595,7 @@
    "checked_at": "2026-12-25T18:53",
    "checks": {
     "company_cr": 55885,
-    "traded_cr": 800.53,
+    "traded_cr": 737.54,
     "loans_cr": 0,
     "own_cr": 16970,
     "loans_at": "2026-09-30",
@@ -3434,7 +3649,7 @@
    "checked_at": "2026-12-25T18:53",
    "checks": {
     "company_cr": 1714,
-    "traded_cr": 14.22,
+    "traded_cr": 12.03,
     "loans_cr": 1083,
     "own_cr": 1119,
     "loans_at": "2026-09-30",
@@ -3488,7 +3703,7 @@
    "checked_at": "2026-12-28T18:50",
    "checks": {
     "company_cr": 3604,
-    "traded_cr": 24.82,
+    "traded_cr": 23.21,
     "loans_cr": 957,
     "own_cr": 2168,
     "loans_at": "2026-09-30",
@@ -3535,7 +3750,7 @@
    "checked_at": "2026-12-25T15:53",
    "checks": {
     "company_cr": 28961,
-    "traded_cr": 1112.39,
+    "traded_cr": 1040.25,
     "loans_cr": null,
     "own_cr": null,
     "loans_at": null,
@@ -3589,7 +3804,7 @@
    "checked_at": "2026-12-25T15:53",
    "checks": {
     "company_cr": 15068,
-    "traded_cr": 193.22,
+    "traded_cr": 191.66,
     "loans_cr": 654,
     "own_cr": 1510,
     "loans_at": "2026-09-30",
@@ -3685,7 +3900,7 @@
    },
    "checks": {
     "company_cr": 2869,
-    "traded_cr": 8.91,
+    "traded_cr": 9.38,
     "loans_cr": 46,
     "own_cr": 404,
     "loans_at": "2026-09-30",
@@ -3780,7 +3995,7 @@
    },
    "checks": {
     "company_cr": 9352,
-    "traded_cr": 505.07,
+    "traded_cr": 493.36,
     "loans_cr": null,
     "own_cr": null,
     "loans_at": null,
@@ -4695,6 +4910,12 @@
   ],
   "quiet": [
    {
+    "date": "2026-12-30",
+    "by_funds": 0.0,
+    "funds": [],
+    "so_far": true
+   },
+   {
     "date": "2026-12-29",
     "by_funds": 0.01,
     "funds": [
@@ -4729,7 +4950,7 @@
   ]
  },
  "market": {
-  "checked": "2026-12-30T15:54",
+  "checked": "2026-12-30T18:55",
   "days": {
    "2026-12-30": {
     "open": true
