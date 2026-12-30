@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-30T00:04",
+ "checked": "2026-12-30T08:50",
  "prices": {
   "AEROFLEX": {
    "price": 507.65,
@@ -529,6 +529,152 @@
   }
  },
  "lists": [
+  {
+   "date": "2026-12-30",
+   "note": "",
+   "note_hi": "",
+   "stocks": [
+    {
+     "symbol": "SAATVIKGL",
+     "name": "Saatvik Green Energy",
+     "news": "Its first solar cell factory has started",
+     "filed": "2026-12-29T18:34",
+     "link": "https://nsearchives.nseindia.in/corporate/SAATVIK_29122026182659_Reg_30_intimation_commencement_cell_signed.pdf",
+     "prev_close": 392.85,
+     "listed_price": 392.85,
+     "listed_at": "2026-12-30T08:50",
+     "about": "Makes solar panels.",
+     "happened": "It has started regular production of solar cells at a new factory in Odisha. Solar cells are the main part of a solar panel. Until now it had no cell factory of its own.",
+     "how_big": "The factory cost about ₹1,225 crore. That is about 24% of what the whole company is worth on the stock market. It can make enough cells each year for 2.4 gigawatts of solar panels. Its panel factories can make 6.1 gigawatts a year.",
+     "catch": "₹1,225 crore is money the company spends, not money it receives, and part of it is borrowed. The start was expected, as the company had said it would come by December. It has not said how much extra profit it expects.",
+     "watch": "Whether profit grows in the coming results, now that it can use its own cells.",
+     "amount": "₹1,225 crore factory",
+     "amount_note": "About 24% of what the company is worth",
+     "strength": {
+      "amount_cr": 1225,
+      "firm": "done",
+      "money": "now",
+      "label": "strong",
+      "points": [
+       2,
+       2,
+       2
+      ],
+      "missing": []
+     },
+     "order": null,
+     "project": true,
+     "strength_why": "The factory is running and is a very large investment for the company, so it can start to help profits now.",
+     "hi": {
+      "news": "इसकी पहली सोलर सेल फैक्ट्री शुरू हुई",
+      "amount": "₹1,225 करोड़ की फैक्ट्री",
+      "amount_note": "कंपनी की कुल कीमत का लगभग 24%",
+      "about": "सोलर पैनल बनाती है।",
+      "happened": "इसने ओडिशा की नई फैक्ट्री में सोलर सेल का नियमित उत्पादन शुरू कर दिया है। सोलर सेल सोलर पैनल का सबसे ज़रूरी हिस्सा है। अब तक इसकी अपनी कोई सेल फैक्ट्री नहीं थी।",
+      "how_big": "फैक्ट्री पर लगभग ₹1,225 करोड़ का खर्च आया है। यह शेयर बाज़ार में पूरी कंपनी की कीमत का लगभग 24% है। इसमें हर साल 2.4 गीगावॉट के सोलर पैनल के लिए सेल बन सकते हैं। इसकी पैनल फैक्ट्रियाँ साल में 6.1 गीगावॉट के पैनल बना सकती हैं।",
+      "catch": "₹1,225 करोड़ कंपनी का खर्च है, कमाई नहीं, और इसका एक हिस्सा कर्ज़ से आया है। फैक्ट्री का शुरू होना पहले से अनुमानित था, क्योंकि कंपनी ने दिसंबर तक का समय बताया था। उसने नहीं बताया कि इससे कितना ज़्यादा मुनाफ़ा होगा।",
+      "watch": "अपने सेल इस्तेमाल करने से आने वाले नतीजों में मुनाफ़ा बढ़ता है या नहीं।",
+      "strength_why": "फैक्ट्री चल रही है और कंपनी के हिसाब से बहुत बड़ा निवेश है, इसलिए अब से मुनाफ़े में मदद मिल सकती है।"
+     },
+     "checks": {
+      "company_cr": 4993,
+      "traded_cr": 1.95,
+      "loans_cr": 1963,
+      "own_cr": 1391,
+      "loans_at": "2026-09-30",
+      "lender": false,
+      "price_times": 26.8,
+      "price_why": null,
+      "few": "warn",
+      "debt": "warn",
+      "cost": "ok"
+     }
+    },
+    {
+     "symbol": "ASHOKA",
+     "name": "Ashoka Buildcon",
+     "news": "Wins two Jaipur Metro projects with a partner",
+     "filed": "2026-12-29T16:47",
+     "link": "https://nsearchives.nseindia.in/corporate/ASHOKA_29122026164606_524_ABL_BSE_NSE_Announcement_LoA_Raj_Metro_291226.pdf",
+     "prev_close": 101.76,
+     "listed_price": 101.76,
+     "listed_at": "2026-12-30T08:50",
+     "about": "Builds roads, bridges, railways and power lines.",
+     "happened": "The Rajasthan metro company accepted the bid of Ashoka and its partner SAM India. They will build raised metro tracks and 23 stations in Jaipur, in two projects. Each must be finished in 36 months.",
+     "how_big": "The two projects are worth ₹2,758 crore together, including tax. That is about 97% of what the whole company is worth on the stock market. But a part of this belongs to the partner.",
+     "catch": "The company has not said how much of the work is its own. This was also expected, because it said on 20 November that its bid was the lowest. The amount includes tax.",
+     "watch": "An announcement of Ashoka's own part, the signed contract, and when the work starts.",
+     "amount": "₹2,758 crore order",
+     "amount_note": "About 97% of what the company is worth, but shared with a partner",
+     "strength": {
+      "amount_cr": 2758.31,
+      "years": 3,
+      "share_unknown": true,
+      "firm": "chosen",
+      "money": null,
+      "label": "weak",
+      "points": [
+       1,
+       1,
+       0
+      ],
+      "missing": [
+       "share",
+       "money"
+      ]
+     },
+     "order": "letter",
+     "project": false,
+     "strength_why": "The projects are very large, but Ashoka's own part is not known, the contract is still to be signed, and the start date was not given.",
+     "hi": {
+      "news": "साझेदार के साथ जयपुर मेट्रो के दो प्रोजेक्ट मिले",
+      "amount": "₹2,758 करोड़ का ऑर्डर",
+      "amount_note": "कंपनी की कुल कीमत का लगभग 97%, पर इसमें एक साझेदार का भी हिस्सा है",
+      "about": "सड़कें, पुल, रेलवे और बिजली की लाइनें बनाती है।",
+      "happened": "राजस्थान की मेट्रो कंपनी ने Ashoka और उसके साझेदार SAM India की बोली मंज़ूर कर ली है। वे जयपुर में दो प्रोजेक्ट में ऊँची मेट्रो लाइन और 23 स्टेशन बनाएँगे। दोनों का काम 36 महीनों में पूरा करना है।",
+      "how_big": "दोनों प्रोजेक्ट टैक्स मिलाकर ₹2,758 करोड़ के हैं। यह शेयर बाज़ार में पूरी कंपनी की कीमत का लगभग 97% है। पर इसका एक हिस्सा साझेदार का है।",
+      "catch": "कंपनी ने नहीं बताया कि इसमें उसका अपना काम कितना है। यह खबर पहले से अनुमानित थी, क्योंकि उसने 20 नवंबर को बताया था कि उसकी बोली सबसे कम है। रकम में टैक्स भी शामिल है।",
+      "watch": "Ashoka के अपने हिस्से की घोषणा, पक्का समझौता, और काम कब शुरू होता है।",
+      "strength_why": "प्रोजेक्ट बहुत बड़े हैं, पर Ashoka का अपना हिस्सा पता नहीं है, पक्का समझौता बाकी है, और शुरू होने की तारीख नहीं दी गई है।"
+     },
+     "checks": {
+      "company_cr": 2857,
+      "traded_cr": 5.39,
+      "loans_cr": 1552,
+      "own_cr": 6592,
+      "loans_at": "2026-09-30",
+      "lender": false,
+      "price_times": null,
+      "price_why": "one_time",
+      "few": "ok",
+      "debt": "ok",
+      "cost": "unknown"
+     }
+    }
+   ],
+   "left_out": [
+    {
+     "name": "Fujiyama Power Systems",
+     "why": "It started a large new battery factory in Madhya Pradesh. But it did not say what the factory cost or how much it will earn, and the start was expected.",
+     "why_hi": "इसने मध्य प्रदेश में बैटरी की बड़ी नई फैक्ट्री शुरू की है। पर इसने फैक्ट्री का खर्च या उससे होने वाली कमाई नहीं बताई, और इसका शुरू होना पहले से अनुमानित था।"
+    },
+    {
+     "name": "Interarch Building Solutions",
+     "why": "It got a ₹116 crore order to build a factory building in Karnataka. That is about 4% of what the whole company is worth, a little too small for this list.",
+     "why_hi": "इसे कर्नाटक में एक फैक्ट्री की इमारत बनाने का ₹116 करोड़ का ऑर्डर मिला। यह पूरी कंपनी की कीमत का लगभग 4% है, जो इस सूची के लिए थोड़ा कम है।"
+    },
+    {
+     "name": "Tara Chand InfraLogistic",
+     "why": "It got a ₹96 crore contract from Ambuja Cements, spread over 8 years. But very few of its shares are bought and sold in a day.",
+     "why_hi": "इसे अंबुजा सीमेंट्स से ₹96 करोड़ का ठेका मिला, जो 8 सालों में पूरा होगा। पर इसके बहुत कम शेयर रोज़ खरीदे-बेचे जाते हैं।"
+    },
+    {
+     "name": "Juniper Green Energy",
+     "why": "It signed a 25-year deal to sell electricity to SJVN, worth about ₹265 crore a year. Each year's amount is only about 2% of what the company is worth, and it must first build the power project, which may take 2 years.",
+     "why_hi": "इसने SJVN को 25 साल तक बिजली बेचने का समझौता किया है, जो साल में लगभग ₹265 करोड़ का है। हर साल की रकम कंपनी की कुल कीमत का सिर्फ लगभग 2% है, और पहले बिजली प्रोजेक्ट बनाना होगा, जिसमें 2 साल लग सकते हैं।"
+    }
+   ]
+  },
   {
    "date": "2026-12-29",
    "note": "",
@@ -4416,7 +4562,7 @@
   ]
  },
  "market": {
-  "checked": "2026-12-30T00:06",
+  "checked": "2026-12-30T08:52",
   "days": {
    "2026-12-30": {
     "open": true
