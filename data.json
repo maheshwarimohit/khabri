@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-30T18:50",
+ "checked": "2026-12-30T20:50",
  "prices": {
   "AEROFLEX": {
    "price": 488.95,
@@ -215,11 +215,16 @@
    "price": 203.66,
    "prev": 170.68,
    "at": "2026-12-30T16:00"
+  },
+  "JSWENERGY": {
+   "price": 477.8,
+   "prev": 482.25,
+   "at": "2026-12-30T16:00"
   }
  },
  "tags": {
   "AEROFLEX": {
-   "at": "2026-12-29",
+   "at": "2026-12-30",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -227,7 +232,7 @@
    "watch": []
   },
   "BONDADA": {
-   "at": "2026-12-29",
+   "at": "2026-12-30",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -235,7 +240,7 @@
    "watch": []
   },
   "INTEGRIS": {
-   "at": "2026-12-29",
+   "at": "2026-12-30",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -243,7 +248,7 @@
    "watch": []
   },
   "JUBLINGREA": {
-   "at": "2026-12-29",
+   "at": "2026-12-30",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -251,7 +256,7 @@
    "watch": []
   },
   "KAYNES": {
-   "at": "2026-12-29",
+   "at": "2026-12-30",
    "series": "EQ",
    "limit": "No Band",
    "tight": false,
@@ -259,7 +264,7 @@
    "watch": []
   },
   "MUKANDLTD": {
-   "at": "2026-12-29",
+   "at": "2026-12-30",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -267,7 +272,7 @@
    "watch": []
   },
   "PACEDIGITK": {
-   "at": "2026-12-29",
+   "at": "2026-12-30",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -275,7 +280,7 @@
    "watch": []
   },
   "PANACEABIO": {
-   "at": "2026-12-29",
+   "at": "2026-12-30",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -283,7 +288,7 @@
    "watch": []
   },
   "PANACHE": {
-   "at": "2026-12-29",
+   "at": "2026-12-30",
    "series": "BE",
    "limit": "5",
    "tight": true,
@@ -296,7 +301,7 @@
    ]
   },
   "STLTECH": {
-   "at": "2026-12-29",
+   "at": "2026-12-30",
    "series": "BE",
    "limit": "5",
    "tight": true,
@@ -309,7 +314,7 @@
    ]
   },
   "SWANDEF": {
-   "at": "2026-12-29",
+   "at": "2026-12-30",
    "series": "BE",
    "limit": "5",
    "tight": true,
@@ -322,7 +327,7 @@
    ]
   },
   "VINATIORGA": {
-   "at": "2026-12-29",
+   "at": "2026-12-30",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -330,7 +335,7 @@
    "watch": []
   },
   "RAMKY": {
-   "at": "2026-12-29",
+   "at": "2026-12-30",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -338,7 +343,7 @@
    "watch": []
   },
   "ATOMBERG": {
-   "at": "2026-12-29",
+   "at": "2026-12-30",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -346,7 +351,7 @@
    "watch": []
   },
   "PWL": {
-   "at": "2026-12-29",
+   "at": "2026-12-30",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -354,7 +359,7 @@
    "watch": []
   },
   "HCC": {
-   "at": "2026-12-29",
+   "at": "2026-12-30",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -362,7 +367,7 @@
    "watch": []
   },
   "MOSCHIP": {
-   "at": "2026-12-29",
+   "at": "2026-12-30",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -370,7 +375,7 @@
    "watch": []
   },
   "PINELABS": {
-   "at": "2026-12-29",
+   "at": "2026-12-30",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -378,7 +383,7 @@
    "watch": []
   },
   "APOLLO": {
-   "at": "2026-12-29",
+   "at": "2026-12-30",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -386,7 +391,7 @@
    "watch": []
   },
   "BHARATFORG": {
-   "at": "2026-12-29",
+   "at": "2026-12-30",
    "series": "EQ",
    "limit": "No Band",
    "tight": false,
@@ -394,7 +399,7 @@
    "watch": []
   },
   "PRISMOYO": {
-   "at": "2026-12-29",
+   "at": "2026-12-30",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -402,7 +407,7 @@
    "watch": []
   },
   "BEML": {
-   "at": "2026-12-29",
+   "at": "2026-12-30",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -410,7 +415,7 @@
    "watch": []
   },
   "HMAAGRO": {
-   "at": "2026-12-29",
+   "at": "2026-12-30",
    "series": "EQ",
    "limit": "10",
    "tight": true,
@@ -423,7 +428,7 @@
    ]
   },
   "SWIGGY": {
-   "at": "2026-12-29",
+   "at": "2026-12-30",
    "series": "EQ",
    "limit": "No Band",
    "tight": false,
@@ -431,7 +436,7 @@
    "watch": []
   },
   "WEWORK": {
-   "at": "2026-12-29",
+   "at": "2026-12-30",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -439,7 +444,7 @@
    "watch": []
   },
   "DATAPATTNS": {
-   "at": "2026-12-29",
+   "at": "2026-12-30",
    "series": "EQ",
    "limit": "No Band",
    "tight": false,
@@ -447,7 +452,7 @@
    "watch": []
   },
   "MKJEWELS": {
-   "at": "2026-12-29",
+   "at": "2026-12-30",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -455,7 +460,7 @@
    "watch": []
   },
   "OLAELEC": {
-   "at": "2026-12-29",
+   "at": "2026-12-30",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -463,7 +468,7 @@
    "watch": []
   },
   "MATANGI": {
-   "at": "2026-12-29",
+   "at": "2026-12-30",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -471,7 +476,7 @@
    "watch": []
   },
   "OLECTRA": {
-   "at": "2026-12-29",
+   "at": "2026-12-30",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -479,7 +484,7 @@
    "watch": []
   },
   "PGEL": {
-   "at": "2026-12-29",
+   "at": "2026-12-30",
    "series": "EQ",
    "limit": "No Band",
    "tight": false,
@@ -487,7 +492,7 @@
    "watch": []
   },
   "TANFACIND": {
-   "at": "2026-12-29",
+   "at": "2026-12-30",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -495,7 +500,7 @@
    "watch": []
   },
   "MANAKCOAT": {
-   "at": "2026-12-29",
+   "at": "2026-12-30",
    "series": "EQ",
    "limit": "10",
    "tight": true,
@@ -508,7 +513,7 @@
    ]
   },
   "SUDEEPPHRM": {
-   "at": "2026-12-29",
+   "at": "2026-12-30",
    "series": "EQ",
    "limit": "10",
    "tight": true,
@@ -521,7 +526,7 @@
    ]
   },
   "PREMEXPLN": {
-   "at": "2026-12-29",
+   "at": "2026-12-30",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -529,7 +534,7 @@
    "watch": []
   },
   "SPMLINFRA": {
-   "at": "2026-12-29",
+   "at": "2026-12-30",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -537,7 +542,7 @@
    "watch": []
   },
   "ASHOKA": {
-   "at": "2026-12-29",
+   "at": "2026-12-30",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -545,7 +550,7 @@
    "watch": []
   },
   "SAATVIKGL": {
-   "at": "2026-12-29",
+   "at": "2026-12-30",
    "series": "EQ",
    "limit": "10",
    "tight": true,
@@ -553,7 +558,7 @@
    "watch": []
   },
   "MILEGEARS": {
-   "at": "2026-12-29",
+   "at": "2026-12-30",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -561,7 +566,7 @@
    "watch": []
   },
   "YESBANK": {
-   "at": "2026-12-29",
+   "at": "2026-12-30",
    "series": "EQ",
    "limit": "No Band",
    "tight": false,
@@ -569,7 +574,7 @@
    "watch": []
   },
   "HGINFRA": {
-   "at": "2026-12-29",
+   "at": "2026-12-30",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -577,7 +582,7 @@
    "watch": []
   },
   "TEJASNET": {
-   "at": "2026-12-29",
+   "at": "2026-12-30",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -585,9 +590,17 @@
    "watch": []
   },
   "UJINPHARMA": {
-   "at": "2026-12-29",
+   "at": "2026-12-30",
    "series": "EQ",
    "limit": "20",
+   "tight": false,
+   "suspended": false,
+   "watch": []
+  },
+  "JSWENERGY": {
+   "at": "2026-12-30",
+   "series": "EQ",
+   "limit": "No Band",
    "tight": false,
    "suspended": false,
    "watch": []
@@ -763,14 +776,14 @@
      "checks": {
       "company_cr": 3281,
       "traded_cr": 32.12,
-      "loans_cr": null,
-      "own_cr": null,
-      "loans_at": null,
+      "loans_cr": 481,
+      "own_cr": 191,
+      "loans_at": "2026-09-30",
       "lender": false,
       "price_times": null,
       "price_why": "no_year",
       "few": "ok",
-      "debt": "unknown",
+      "debt": "warn",
       "cost": "unknown"
      }
     },
@@ -1002,6 +1015,64 @@
       "debt": "unknown",
       "cost": "unknown"
      }
+    },
+    {
+     "symbol": "JSWENERGY",
+     "name": "JSW Energy",
+     "news": "Joins Karnataka's power company to build a big coal power plant",
+     "filed": "2026-12-30T18:55",
+     "link": "https://nsearchives.nseindia.in/corporate/AJAYJSWEL_30122026185513_Lettertobsense_JSWEL_KCPL_JV_Signingsd.pdf",
+     "prev_close": 477.8,
+     "listed_price": 477.8,
+     "listed_at": "2026-12-30T20:50",
+     "about": "Makes and sells electricity from coal, wind, solar and water.",
+     "happened": "It signed an agreement with Karnataka's state power company, KPCL, to build and run a 1,600 megawatt coal power plant in Chhattisgarh. They will set up a new company for it. JSW Energy will own 74% and KPCL 26%.",
+     "how_big": "The company gave no cost. News reports say about ₹19,200 crore. JSW Energy's 74% of that would be about ₹14,200 crore, or 16% of what the whole company is worth on the stock market. The plant would add about a tenth to the 15,300 megawatts it can make now.",
+     "catch": "This is money to be spent, not received, and reports say about 70% of it would be borrowed. The plant still needs environmental and other approvals. Reports say it should start only in 2030-31. Karnataka's government had already approved the plan on 19 November.",
+     "watch": "The environmental approval, the cost announced by the company, and when building starts.",
+     "amount": "About ₹19,200 crore plant (from news reports, shared with KPCL)",
+     "amount_note": "JSW Energy's 74% would be about 16% of what it is worth. The company has not announced the cost yet.",
+     "strength": {
+      "amount_cr": null,
+      "firm": "pending",
+      "money": null,
+      "label": "weak",
+      "points": [
+       0,
+       0,
+       0
+      ],
+      "missing": [
+       "money"
+      ]
+     },
+     "order": null,
+     "project": true,
+     "strength_why": "The agreement is signed, but approvals are still needed, and the company has not given the cost or the start date.",
+     "hi": {
+      "news": "कर्नाटक की बिजली कंपनी के साथ कोयले का बड़ा बिजली घर बनाएगी",
+      "amount": "लगभग ₹19,200 करोड़ का बिजली घर (खबरों के मुताबिक, KPCL के साथ साझा)",
+      "amount_note": "इसमें JSW Energy का 74% हिस्सा उसकी कीमत का लगभग 16% होगा। कंपनी ने खर्च अभी नहीं बताया है।",
+      "about": "कोयले, हवा, सूरज और पानी से बिजली बनाती और बेचती है।",
+      "happened": "इसने कर्नाटक की सरकारी बिजली कंपनी KPCL के साथ छत्तीसगढ़ में 1,600 मेगावॉट का कोयले का बिजली घर बनाने और चलाने का समझौता किया है। इसके लिए दोनों एक नई कंपनी बनाएँगी। उसमें JSW Energy का हिस्सा 74% और KPCL का 26% होगा।",
+      "how_big": "कंपनी ने खर्च नहीं बताया। खबरों के मुताबिक यह लगभग ₹19,200 करोड़ है। इसमें JSW Energy का 74% हिस्सा लगभग ₹14,200 करोड़ बनता है, यानी शेयर बाज़ार में पूरी कंपनी की कीमत का 16%। कंपनी अभी 15,300 मेगावॉट बिजली बना सकती है, इससे लगभग दसवाँ हिस्सा और जुड़ेगा।",
+      "catch": "यह खर्च होने वाला पैसा है, कमाई नहीं, और खबरों के मुताबिक इसका लगभग 70% कर्ज़ से आएगा। पर्यावरण और दूसरी मंज़ूरियाँ अभी बाकी हैं। खबरों के मुताबिक यह 2030-31 में ही शुरू होगा। कर्नाटक सरकार ने 19 नवंबर को ही इसे मंज़ूरी दे दी थी।",
+      "watch": "पर्यावरण की मंज़ूरी, कंपनी का बताया खर्च, और निर्माण कब शुरू होता है।",
+      "strength_why": "समझौता हो गया है, पर मंज़ूरियाँ अभी बाकी हैं, और कंपनी ने खर्च या शुरू होने की तारीख नहीं बताई है।"
+     },
+     "checks": {
+      "company_cr": 87604,
+      "traded_cr": 63.74,
+      "loans_cr": 81274,
+      "own_cr": 39795,
+      "loans_at": "2026-09-30",
+      "lender": false,
+      "price_times": null,
+      "price_why": "one_time",
+      "few": "ok",
+      "debt": "warn",
+      "cost": "unknown"
+     }
     }
    ],
    "left_out": [
@@ -1054,6 +1125,16 @@
      "name": "BHEL",
      "why": "It can start early work on a power plant in Odisha, worth ₹100 to 150 crore now. The main order of ₹8,000 to 10,000 crore, about 5% to 6% of what BHEL is worth, is still to be given.",
      "why_hi": "इसे ओडिशा के एक बिजली घर का शुरुआती काम मिला है, जो अभी ₹100 से 150 करोड़ का है। ₹8,000 से 10,000 करोड़ का मुख्य ऑर्डर, जो BHEL की कुल कीमत का लगभग 5% से 6% है, अभी मिलना बाकी है।"
+    },
+    {
+     "name": "Gallantt Ispat",
+     "why": "The coal ministry chose its planned iron plant for a government incentive, but no amount was given.",
+     "why_hi": "कोयला मंत्रालय ने इसके प्रस्तावित लोहे के कारखाने को सरकारी मदद के लिए चुना है, पर रकम नहीं बताई गई।"
+    },
+    {
+     "name": "Zydus Lifesciences",
+     "why": "It will sell a partner's cancer medicine in 21 European countries, but no amount was given and the medicine is not approved yet.",
+     "why_hi": "यह एक साझेदार की कैंसर की दवा यूरोप के 21 देशों में बेचेगी, पर रकम नहीं बताई गई और दवा को अभी मंज़ूरी नहीं मिली है।"
     }
    ]
   },
@@ -4009,7 +4090,7 @@
   }
  ],
  "funds": {
-  "through": "2026-12-29",
+  "through": "2026-12-30",
   "deals": [
    {
     "date": "2026-12-23",
@@ -4913,7 +4994,7 @@
     "date": "2026-12-30",
     "by_funds": 0.0,
     "funds": [],
-    "so_far": true
+    "so_far": false
    },
    {
     "date": "2026-12-29",
@@ -4950,7 +5031,7 @@
   ]
  },
  "market": {
-  "checked": "2026-12-30T18:55",
+  "checked": "2026-12-30T20:53",
   "days": {
    "2026-12-30": {
     "open": true
