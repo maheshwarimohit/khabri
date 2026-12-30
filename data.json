@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-30T20:50",
+ "checked": "2026-12-31T00:04",
  "prices": {
   "AEROFLEX": {
    "price": 488.95,
@@ -1005,14 +1005,14 @@
      "checks": {
       "company_cr": 1560,
       "traded_cr": null,
-      "loans_cr": null,
-      "own_cr": null,
-      "loans_at": null,
+      "loans_cr": 317,
+      "own_cr": 228,
+      "loans_at": "2026-09-30",
       "lender": false,
       "price_times": null,
       "price_why": "no_year",
       "few": "unknown",
-      "debt": "unknown",
+      "debt": "warn",
       "cost": "unknown"
      }
     },
@@ -1135,6 +1135,11 @@
      "name": "Zydus Lifesciences",
      "why": "It will sell a partner's cancer medicine in 21 European countries, but no amount was given and the medicine is not approved yet.",
      "why_hi": "यह एक साझेदार की कैंसर की दवा यूरोप के 21 देशों में बेचेगी, पर रकम नहीं बताई गई और दवा को अभी मंज़ूरी नहीं मिली है।"
+    },
+    {
+     "name": "Talbros Automotive",
+     "why": "It signed the first agreement to buy its partner's half of a joint company for about ₹150 crore, but it had already announced this on 22 December.",
+     "why_hi": "इसने साझा कंपनी में अपने साझेदार का आधा हिस्सा लगभग ₹150 करोड़ में खरीदने का शुरुआती समझौता किया है, पर यह बात उसने 22 दिसंबर को ही बता दी थी।"
     }
    ]
   },
@@ -5031,11 +5036,8 @@
   ]
  },
  "market": {
-  "checked": "2026-12-30T20:53",
+  "checked": "2026-12-31T00:07",
   "days": {
-   "2026-12-30": {
-    "open": true
-   },
    "2026-12-31": {
     "open": true
    },
@@ -5079,6 +5081,9 @@
     "open": true
    },
    "2027-01-14": {
+    "open": true
+   },
+   "2027-01-15": {
     "open": true
    }
   }
