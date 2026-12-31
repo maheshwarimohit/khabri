@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31T18:50",
+ "checked": "2026-12-31T20:50",
  "prices": {
   "AEROFLEX": {
    "price": 499.4,
@@ -245,11 +245,16 @@
    "price": 725.5,
    "prev": 722.2,
    "at": "2026-12-31T16:00"
+  },
+  "BAJEL": {
+   "price": 126.26,
+   "prev": 122.44,
+   "at": "2026-12-31T16:00"
   }
  },
  "tags": {
   "AEROFLEX": {
-   "at": "2026-12-30",
+   "at": "2026-12-31",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -257,7 +262,7 @@
    "watch": []
   },
   "BONDADA": {
-   "at": "2026-12-30",
+   "at": "2026-12-31",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -265,7 +270,7 @@
    "watch": []
   },
   "INTEGRIS": {
-   "at": "2026-12-30",
+   "at": "2026-12-31",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -273,7 +278,7 @@
    "watch": []
   },
   "JUBLINGREA": {
-   "at": "2026-12-30",
+   "at": "2026-12-31",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -281,7 +286,7 @@
    "watch": []
   },
   "KAYNES": {
-   "at": "2026-12-30",
+   "at": "2026-12-31",
    "series": "EQ",
    "limit": "No Band",
    "tight": false,
@@ -289,7 +294,7 @@
    "watch": []
   },
   "MUKANDLTD": {
-   "at": "2026-12-30",
+   "at": "2026-12-31",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -297,7 +302,7 @@
    "watch": []
   },
   "PACEDIGITK": {
-   "at": "2026-12-30",
+   "at": "2026-12-31",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -305,7 +310,7 @@
    "watch": []
   },
   "PANACEABIO": {
-   "at": "2026-12-30",
+   "at": "2026-12-31",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -313,7 +318,7 @@
    "watch": []
   },
   "PANACHE": {
-   "at": "2026-12-30",
+   "at": "2026-12-31",
    "series": "BE",
    "limit": "5",
    "tight": true,
@@ -326,7 +331,7 @@
    ]
   },
   "STLTECH": {
-   "at": "2026-12-30",
+   "at": "2026-12-31",
    "series": "BE",
    "limit": "5",
    "tight": true,
@@ -339,7 +344,7 @@
    ]
   },
   "SWANDEF": {
-   "at": "2026-12-30",
+   "at": "2026-12-31",
    "series": "BE",
    "limit": "5",
    "tight": true,
@@ -352,7 +357,7 @@
    ]
   },
   "VINATIORGA": {
-   "at": "2026-12-30",
+   "at": "2026-12-31",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -360,7 +365,7 @@
    "watch": []
   },
   "RAMKY": {
-   "at": "2026-12-30",
+   "at": "2026-12-31",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -368,7 +373,7 @@
    "watch": []
   },
   "ATOMBERG": {
-   "at": "2026-12-30",
+   "at": "2026-12-31",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -376,7 +381,7 @@
    "watch": []
   },
   "PWL": {
-   "at": "2026-12-30",
+   "at": "2026-12-31",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -384,7 +389,7 @@
    "watch": []
   },
   "HCC": {
-   "at": "2026-12-30",
+   "at": "2026-12-31",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -392,7 +397,7 @@
    "watch": []
   },
   "MOSCHIP": {
-   "at": "2026-12-30",
+   "at": "2026-12-31",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -400,7 +405,7 @@
    "watch": []
   },
   "PINELABS": {
-   "at": "2026-12-30",
+   "at": "2026-12-31",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -408,7 +413,7 @@
    "watch": []
   },
   "APOLLO": {
-   "at": "2026-12-30",
+   "at": "2026-12-31",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -416,7 +421,7 @@
    "watch": []
   },
   "BHARATFORG": {
-   "at": "2026-12-30",
+   "at": "2026-12-31",
    "series": "EQ",
    "limit": "No Band",
    "tight": false,
@@ -424,7 +429,7 @@
    "watch": []
   },
   "PRISMOYO": {
-   "at": "2026-12-30",
+   "at": "2026-12-31",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -432,7 +437,7 @@
    "watch": []
   },
   "BEML": {
-   "at": "2026-12-30",
+   "at": "2026-12-31",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -440,7 +445,7 @@
    "watch": []
   },
   "HMAAGRO": {
-   "at": "2026-12-30",
+   "at": "2026-12-31",
    "series": "EQ",
    "limit": "10",
    "tight": true,
@@ -453,7 +458,7 @@
    ]
   },
   "SWIGGY": {
-   "at": "2026-12-30",
+   "at": "2026-12-31",
    "series": "EQ",
    "limit": "No Band",
    "tight": false,
@@ -461,7 +466,7 @@
    "watch": []
   },
   "WEWORK": {
-   "at": "2026-12-30",
+   "at": "2026-12-31",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -469,7 +474,7 @@
    "watch": []
   },
   "DATAPATTNS": {
-   "at": "2026-12-30",
+   "at": "2026-12-31",
    "series": "EQ",
    "limit": "No Band",
    "tight": false,
@@ -477,7 +482,7 @@
    "watch": []
   },
   "MKJEWELS": {
-   "at": "2026-12-30",
+   "at": "2026-12-31",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -485,7 +490,7 @@
    "watch": []
   },
   "OLAELEC": {
-   "at": "2026-12-30",
+   "at": "2026-12-31",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -493,7 +498,7 @@
    "watch": []
   },
   "MATANGI": {
-   "at": "2026-12-30",
+   "at": "2026-12-31",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -501,7 +506,7 @@
    "watch": []
   },
   "OLECTRA": {
-   "at": "2026-12-30",
+   "at": "2026-12-31",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -509,7 +514,7 @@
    "watch": []
   },
   "PGEL": {
-   "at": "2026-12-30",
+   "at": "2026-12-31",
    "series": "EQ",
    "limit": "No Band",
    "tight": false,
@@ -517,7 +522,7 @@
    "watch": []
   },
   "TANFACIND": {
-   "at": "2026-12-30",
+   "at": "2026-12-31",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -525,7 +530,7 @@
    "watch": []
   },
   "MANAKCOAT": {
-   "at": "2026-12-30",
+   "at": "2026-12-31",
    "series": "EQ",
    "limit": "10",
    "tight": true,
@@ -538,7 +543,7 @@
    ]
   },
   "SUDEEPPHRM": {
-   "at": "2026-12-30",
+   "at": "2026-12-31",
    "series": "EQ",
    "limit": "10",
    "tight": true,
@@ -551,7 +556,7 @@
    ]
   },
   "PREMEXPLN": {
-   "at": "2026-12-30",
+   "at": "2026-12-31",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -559,7 +564,7 @@
    "watch": []
   },
   "SPMLINFRA": {
-   "at": "2026-12-30",
+   "at": "2026-12-31",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -567,7 +572,7 @@
    "watch": []
   },
   "ASHOKA": {
-   "at": "2026-12-30",
+   "at": "2026-12-31",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -575,7 +580,7 @@
    "watch": []
   },
   "SAATVIKGL": {
-   "at": "2026-12-30",
+   "at": "2026-12-31",
    "series": "EQ",
    "limit": "10",
    "tight": true,
@@ -583,7 +588,7 @@
    "watch": []
   },
   "MILEGEARS": {
-   "at": "2026-12-30",
+   "at": "2026-12-31",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -591,7 +596,7 @@
    "watch": []
   },
   "YESBANK": {
-   "at": "2026-12-30",
+   "at": "2026-12-31",
    "series": "EQ",
    "limit": "No Band",
    "tight": false,
@@ -599,7 +604,7 @@
    "watch": []
   },
   "HGINFRA": {
-   "at": "2026-12-30",
+   "at": "2026-12-31",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -607,7 +612,7 @@
    "watch": []
   },
   "TEJASNET": {
-   "at": "2026-12-30",
+   "at": "2026-12-31",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -615,7 +620,7 @@
    "watch": []
   },
   "UJINPHARMA": {
-   "at": "2026-12-30",
+   "at": "2026-12-31",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -623,7 +628,7 @@
    "watch": []
   },
   "JSWENERGY": {
-   "at": "2026-12-30",
+   "at": "2026-12-31",
    "series": "EQ",
    "limit": "No Band",
    "tight": false,
@@ -631,7 +636,7 @@
    "watch": []
   },
   "SIMPLEXINF": {
-   "at": "2026-12-30",
+   "at": "2026-12-31",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -639,7 +644,7 @@
    "watch": []
   },
   "TRANSRAILL": {
-   "at": "2026-12-30",
+   "at": "2026-12-31",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -647,7 +652,7 @@
    "watch": []
   },
   "NCC": {
-   "at": "2026-12-30",
+   "at": "2026-12-31",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -655,7 +660,7 @@
    "watch": []
   },
   "NITCO": {
-   "at": "2026-12-30",
+   "at": "2026-12-31",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -663,7 +668,15 @@
    "watch": []
   },
   "NITINSPIN": {
-   "at": "2026-12-30",
+   "at": "2026-12-31",
+   "series": "EQ",
+   "limit": "20",
+   "tight": false,
+   "suspended": false,
+   "watch": []
+  },
+  "BAJEL": {
+   "at": "2026-12-31",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -1191,6 +1204,64 @@
       "debt": "ok",
       "cost": "warn"
      }
+    },
+    {
+     "symbol": "BAJEL",
+     "name": "Bajel Projects",
+     "news": "Power line order in Karnataka from Power Grid",
+     "filed": "2026-12-31T19:07",
+     "link": "https://nsearchives.nseindia.in/corporate/BAJEL_31122026190652_Intimationunderreg30pressreleasesigned.pdf",
+     "prev_close": 126.26,
+     "listed_price": 126.26,
+     "listed_at": "2026-12-31T20:50",
+     "about": "Builds power lines and substations. It is part of the Bajaj group.",
+     "happened": "Power Grid, the government's power line company, gave it an order to supply and build a high-voltage power line in Bidar district, Karnataka. The work should take 21 months.",
+     "how_big": "The order is worth more than ₹350 crore, with tax included. That is about 24% of what the whole company is worth on the stock market.",
+     "catch": "The company keeps very little of what it sells: ₹10 crore profit on ₹1,081 crore of sales in April to September. Its sales were 11% lower than a year before, partly because projects started late. It already had about ₹6,500 crore of work waiting in early November, so this order adds only a little.",
+     "watch": "Whether sales start growing again in the coming results.",
+     "amount": "Over ₹350 crore order",
+     "amount_note": "About 24% of what the company is worth, over 21 months",
+     "strength": {
+      "amount_cr": 350,
+      "firm": "done",
+      "money": null,
+      "label": "medium",
+      "points": [
+       2,
+       2,
+       0
+      ],
+      "missing": [
+       "money"
+      ]
+     },
+     "order": "order",
+     "project": false,
+     "strength_why": "The order is won and is large next to what the company is worth, but it has not said when the money will start to come.",
+     "hi": {
+      "news": "कर्नाटक में बिजली लाइन का Power Grid से ऑर्डर",
+      "amount": "₹350 करोड़ से ज़्यादा का ऑर्डर",
+      "amount_note": "कंपनी की कुल कीमत का लगभग 24%, 21 महीनों में",
+      "about": "बिजली की लाइनें और सबस्टेशन बनाती है। यह Bajaj समूह की कंपनी है।",
+      "happened": "बिजली लाइनों की सरकारी कंपनी Power Grid ने इसे कर्नाटक के बीदर ज़िले में एक हाई-वोल्टेज बिजली लाइन का सामान देने और उसे बनाने का ऑर्डर दिया है। काम 21 महीनों में पूरा होना है।",
+      "how_big": "ऑर्डर टैक्स मिलाकर ₹350 करोड़ से ज़्यादा का है। यह शेयर बाज़ार में पूरी कंपनी की कीमत का लगभग 24% है।",
+      "catch": "कंपनी को बिक्री में से बहुत कम बचता है: अप्रैल से सितंबर में ₹1,081 करोड़ की बिक्री पर ₹10 करोड़ का मुनाफ़ा हुआ। बिक्री एक साल पहले से 11% कम रही, कुछ हद तक इसलिए कि प्रोजेक्ट देर से शुरू हुए। नवंबर की शुरुआत में इसके पास लगभग ₹6,500 करोड़ का काम पहले से बाकी था, इसलिए यह ऑर्डर उसमें थोड़ा ही जोड़ता है।",
+      "watch": "आने वाले नतीजों में बिक्री फिर से बढ़ती है या नहीं।",
+      "strength_why": "ऑर्डर मिल चुका है और कंपनी की कीमत के मुकाबले बड़ा है, पर उसने नहीं बताया कि पैसा कब से आने लगेगा।"
+     },
+     "checks": {
+      "company_cr": 1461,
+      "traded_cr": 1.86,
+      "loans_cr": 375,
+      "own_cr": 712,
+      "loans_at": "2026-09-30",
+      "lender": false,
+      "price_times": 59.5,
+      "price_why": null,
+      "few": "warn",
+      "debt": "ok",
+      "cost": "warn"
+     }
     }
    ],
    "left_out": [
@@ -1238,6 +1309,11 @@
      "name": "Chemplast Sanmar",
      "why": "Its new plant for a cooling gas has started. It cost about ₹250 crore, under 5% of what the company is worth.",
      "why_hi": "ठंडक देने वाली गैस का इसका नया प्लांट शुरू हो गया है। इस पर लगभग ₹250 करोड़ का खर्च आया, जो कंपनी की कुल कीमत के 5% से कम है।"
+    },
+    {
+     "name": "GK Energy",
+     "why": "It got a letter for a battery storage project worth ₹188 crore, but that money comes over 15 years, so it is small for each year.",
+     "why_hi": "इसे ₹188 करोड़ के बैटरी स्टोरेज प्रोजेक्ट का पत्र मिला है, पर यह पैसा 15 साल में आएगा, इसलिए हर साल के हिसाब से छोटा है।"
     }
    ]
   },
@@ -4729,8 +4805,36 @@
   }
  ],
  "funds": {
-  "through": "2026-12-30",
+  "through": "2026-12-31",
   "deals": [
+   {
+    "date": "2026-12-31",
+    "symbol": "SHADOWFAX",
+    "name": "Shadowfax Technologies",
+    "cr": 27.0,
+    "price": 325.05,
+    "part": 0.14,
+    "funds": [
+     [
+      "Helios",
+      27.0
+     ]
+    ]
+   },
+   {
+    "date": "2026-12-31",
+    "symbol": "KLBRENG-B",
+    "name": "Kilburn Engineering",
+    "cr": 19.7,
+    "price": 407.52,
+    "part": 0.93,
+    "funds": [
+     [
+      "Carnelian",
+      19.7
+     ]
+    ]
+   },
    {
     "date": "2026-12-23",
     "symbol": "RPEL",
@@ -5628,49 +5732,10 @@
     ]
    }
   ],
-  "quiet": [
-   {
-    "date": "2026-12-30",
-    "by_funds": 0.0,
-    "funds": [],
-    "so_far": false
-   },
-   {
-    "date": "2026-12-29",
-    "by_funds": 0.01,
-    "funds": [
-     {
-      "fund": "SBI",
-      "name": "Dalmia Bharat",
-      "bought": 263.9,
-      "sold": 263.9
-     }
-    ],
-    "so_far": false
-   },
-   {
-    "date": "2026-12-28",
-    "by_funds": 0.0,
-    "funds": [],
-    "so_far": false
-   },
-   {
-    "date": "2026-12-24",
-    "by_funds": 0.011,
-    "funds": [
-     {
-      "fund": "SBI",
-      "name": "Westlife Foodworld",
-      "bought": 393.7,
-      "sold": 393.7
-     }
-    ],
-    "so_far": false
-   }
-  ]
+  "quiet": []
  },
  "market": {
-  "checked": "2026-12-31T18:57",
+  "checked": "2026-12-31T20:53",
   "days": {
    "2026-12-31": {
     "open": true
