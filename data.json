@@ -1,235 +1,250 @@
 {
- "checked": "2026-12-31T15:50",
+ "checked": "2026-12-31T18:50",
  "prices": {
   "AEROFLEX": {
    "price": 499.4,
    "prev": 488.95,
-   "at": "2026-12-31T15:52"
+   "at": "2026-12-31T16:00"
   },
   "BONDADA": {
    "price": 253.1,
    "prev": 250.15,
-   "at": "2026-12-31T15:52"
+   "at": "2026-12-31T16:00"
   },
   "INTEGRIS": {
    "price": 567.35,
    "prev": 562.9,
-   "at": "2026-12-31T15:52"
+   "at": "2026-12-31T16:00"
   },
   "JUBLINGREA": {
    "price": 625.05,
    "prev": 610.5,
-   "at": "2026-12-31T15:52"
+   "at": "2026-12-31T16:00"
   },
   "MUKANDLTD": {
    "price": 129.18,
    "prev": 127.42,
-   "at": "2026-12-31T15:52"
+   "at": "2026-12-31T16:00"
   },
   "VINATIORGA": {
    "price": 1141,
    "prev": 1149.9,
-   "at": "2026-12-31T15:52"
+   "at": "2026-12-31T16:00"
   },
   "PACEDIGITK": {
    "price": 155.57,
    "prev": 160.21,
-   "at": "2026-12-31T15:52"
+   "at": "2026-12-31T16:00"
   },
   "PANACEABIO": {
    "price": 357.5,
    "prev": 356.2,
-   "at": "2026-12-31T15:52"
+   "at": "2026-12-31T16:00"
   },
   "SWANDEF": {
    "price": 2360.5,
    "prev": 2379.4,
-   "at": "2026-12-31T15:53"
+   "at": "2026-12-31T16:00"
   },
   "PANACHE": {
    "price": 910.15,
    "prev": 883.25,
-   "at": "2026-12-31T15:53"
+   "at": "2026-12-31T16:00"
   },
   "KAYNES": {
    "price": 2311,
    "prev": 2328,
-   "at": "2026-12-31T15:52"
+   "at": "2026-12-31T16:00"
   },
   "STLTECH": {
    "price": 588.7,
    "prev": 583.1,
-   "at": "2026-12-31T15:52"
+   "at": "2026-12-31T16:00"
   },
   "RAMKY": {
    "price": 299.85,
    "prev": 303,
-   "at": "2026-12-31T15:53"
+   "at": "2026-12-31T16:00"
   },
   "ATOMBERG": {
    "price": 172.9,
    "prev": 170.44,
-   "at": "2026-12-31T15:52"
+   "at": "2026-12-31T16:00"
   },
   "PWL": {
    "price": 141.86,
    "prev": 142.2,
-   "at": "2026-12-31T15:52"
+   "at": "2026-12-31T16:00"
   },
   "HCC": {
    "price": 13.73,
    "prev": 13.76,
-   "at": "2026-12-31T15:52"
+   "at": "2026-12-31T16:00"
   },
   "MOSCHIP": {
    "price": 147.74,
    "prev": 146.5,
-   "at": "2026-12-31T15:52"
+   "at": "2026-12-31T16:00"
   },
   "PINELABS": {
    "price": 155.56,
    "prev": 156.07,
-   "at": "2026-12-31T15:53"
+   "at": "2026-12-31T16:00"
   },
   "APOLLO": {
    "price": 406.2,
    "prev": 405.5,
-   "at": "2026-12-31T15:52"
+   "at": "2026-12-31T16:00"
   },
   "BHARATFORG": {
    "price": 1829.4,
    "prev": 1770,
-   "at": "2026-12-31T15:52"
+   "at": "2026-12-31T16:00"
   },
   "PRISMOYO": {
    "price": 16.91,
    "prev": 16.4,
-   "at": "2026-12-31T15:53"
+   "at": "2026-12-31T16:00"
   },
   "BEML": {
    "price": 2382,
    "prev": 2395.6,
-   "at": "2026-12-31T15:52"
+   "at": "2026-12-31T16:00"
   },
   "HMAAGRO": {
    "price": 33.19,
    "prev": 34.22,
-   "at": "2026-12-31T15:52"
+   "at": "2026-12-31T16:00"
   },
   "SWIGGY": {
    "price": 202,
    "prev": 202.46,
-   "at": "2026-12-31T15:52"
+   "at": "2026-12-31T16:00"
   },
   "WEWORK": {
    "price": 637.25,
    "prev": 625.85,
-   "at": "2026-12-31T15:53"
+   "at": "2026-12-31T16:00"
   },
   "DATAPATTNS": {
    "price": 5075,
    "prev": 5043.4,
-   "at": "2026-12-31T15:52"
+   "at": "2026-12-31T16:00"
   },
   "MKJEWELS": {
    "price": 206.83,
    "prev": 196.9,
-   "at": "2026-12-31T15:52"
+   "at": "2026-12-31T16:00"
   },
   "OLAELEC": {
    "price": 27.14,
    "prev": 27.24,
-   "at": "2026-12-31T15:52"
+   "at": "2026-12-31T16:00"
   },
   "MATANGI": {
    "price": 129.6,
    "prev": 132.45,
-   "at": "2026-12-31T15:52"
+   "at": "2026-12-31T16:00"
   },
   "OLECTRA": {
    "price": 955.1,
    "prev": 962.5,
-   "at": "2026-12-31T15:52"
+   "at": "2026-12-31T16:00"
   },
   "PGEL": {
    "price": 517.95,
    "prev": 521.15,
-   "at": "2026-12-31T15:53"
+   "at": "2026-12-31T16:00"
   },
   "TANFACIND": {
    "price": 3310.8,
    "prev": 3181.6,
-   "at": "2026-12-31T15:53"
+   "at": "2026-12-31T16:00"
   },
   "MANAKCOAT": {
    "price": 128.5,
    "prev": 127.17,
-   "at": "2026-12-31T15:52"
+   "at": "2026-12-31T16:00"
   },
   "SUDEEPPHRM": {
    "price": 1549,
    "prev": 1543,
-   "at": "2026-12-31T15:53"
+   "at": "2026-12-31T16:00"
   },
   "PREMEXPLN": {
    "price": 555.2,
    "prev": 555.6,
-   "at": "2026-12-31T15:53"
+   "at": "2026-12-31T16:00"
   },
   "SPMLINFRA": {
    "price": 136.76,
    "prev": 137.83,
-   "at": "2026-12-31T15:53"
+   "at": "2026-12-31T16:00"
   },
   "ASHOKA": {
    "price": 104.16,
    "prev": 105.31,
-   "at": "2026-12-31T15:52"
+   "at": "2026-12-31T16:00"
   },
   "SAATVIKGL": {
    "price": 392.85,
    "prev": 400.75,
-   "at": "2026-12-31T15:53"
+   "at": "2026-12-31T16:00"
   },
   "MILEGEARS": {
    "price": 267.16,
    "prev": 248.76,
-   "at": "2026-12-31T15:52"
+   "at": "2026-12-31T16:00"
   },
   "YESBANK": {
    "price": 21.02,
    "prev": 22.02,
-   "at": "2026-12-31T15:52"
+   "at": "2026-12-31T16:00"
   },
   "HGINFRA": {
    "price": 341.05,
    "prev": 345.3,
-   "at": "2026-12-31T15:52"
+   "at": "2026-12-31T16:00"
   },
   "TEJASNET": {
    "price": 402.3,
    "prev": 386.2,
-   "at": "2026-12-31T15:53"
+   "at": "2026-12-31T16:00"
   },
   "UJINPHARMA": {
    "price": 190.45,
    "prev": 203.66,
-   "at": "2026-12-31T15:52"
+   "at": "2026-12-31T16:00"
   },
   "JSWENERGY": {
    "price": 487.6,
    "prev": 477.8,
-   "at": "2026-12-31T15:51"
+   "at": "2026-12-31T16:00"
   },
   "SIMPLEXINF": {
    "price": 241.75,
    "prev": 244.9,
-   "at": "2026-12-31T15:52"
+   "at": "2026-12-31T16:00"
   },
   "TRANSRAILL": {
    "price": 376.2,
    "prev": 359.3,
-   "at": "2026-12-31T15:52"
+   "at": "2026-12-31T16:00"
+  },
+  "NCC": {
+   "price": 106.28,
+   "prev": 106.81,
+   "at": "2026-12-31T16:00"
+  },
+  "NITCO": {
+   "price": 77.13,
+   "prev": 70.95,
+   "at": "2026-12-31T16:00"
+  },
+  "NITINSPIN": {
+   "price": 725.5,
+   "prev": 722.2,
+   "at": "2026-12-31T16:00"
   }
  },
  "tags": {
@@ -630,6 +645,30 @@
    "tight": false,
    "suspended": false,
    "watch": []
+  },
+  "NCC": {
+   "at": "2026-12-30",
+   "series": "EQ",
+   "limit": "20",
+   "tight": false,
+   "suspended": false,
+   "watch": []
+  },
+  "NITCO": {
+   "at": "2026-12-30",
+   "series": "EQ",
+   "limit": "20",
+   "tight": false,
+   "suspended": false,
+   "watch": []
+  },
+  "NITINSPIN": {
+   "at": "2026-12-30",
+   "series": "EQ",
+   "limit": "20",
+   "tight": false,
+   "suspended": false,
+   "watch": []
   }
  },
  "lists": [
@@ -982,6 +1021,176 @@
       "debt": "warn",
       "cost": "ok"
      }
+    },
+    {
+     "symbol": "NITINSPIN",
+     "name": "Nitin Spinners",
+     "news": "Big expansion of its yarn and cloth factory has started",
+     "filed": "2026-12-31T16:05",
+     "link": "https://nsearchives.nseindia.in/corporate/NITINSPIN_31122026160534_CAPACITY_EXPANSION.pdf",
+     "prev_close": 725.5,
+     "about": "Makes cotton yarn and cloth.",
+     "happened": "It has started regular production from its expansion. It can now make about 22,000 tonnes more yarn and 35 million metres more cloth each year.",
+     "how_big": "The company had put the cost of the expansion at about ₹1,120 crore. That is about 27% of what the whole company is worth on the stock market.",
+     "catch": "₹1,120 crore is money the company spends, not money it receives, and part of it is borrowed. The start was expected, as the company had said it would come by the end of December. It also said that finished cloth may take until August or September to reach full production.",
+     "watch": "Whether sales and profit grow in the coming results as the new machines are used more.",
+     "amount": "About ₹1,120 crore expansion",
+     "amount_note": "About 27% of what the company is worth",
+     "strength": {
+      "amount_cr": 1120,
+      "firm": "done",
+      "money": "now",
+      "label": "strong",
+      "points": [
+       2,
+       2,
+       2
+      ],
+      "missing": []
+     },
+     "order": null,
+     "project": true,
+     "strength_why": "The new machines are running and it is a very large investment for the company, so it can start to help sales now.",
+     "hi": {
+      "news": "धागे और कपड़े की फैक्ट्री का बड़ा विस्तार शुरू हुआ",
+      "amount": "लगभग ₹1,120 करोड़ का विस्तार",
+      "amount_note": "कंपनी की कुल कीमत का लगभग 27%",
+      "about": "सूती धागा और कपड़ा बनाती है।",
+      "happened": "इसने अपने विस्तार से नियमित उत्पादन शुरू कर दिया है। अब यह हर साल लगभग 22,000 टन ज़्यादा धागा और 3.5 करोड़ मीटर ज़्यादा कपड़ा बना सकती है।",
+      "how_big": "कंपनी ने इस विस्तार का खर्च लगभग ₹1,120 करोड़ बताया था। यह शेयर बाज़ार में पूरी कंपनी की कीमत का लगभग 27% है।",
+      "catch": "₹1,120 करोड़ कंपनी का खर्च है, कमाई नहीं, और इसका एक हिस्सा कर्ज़ से आया है। इसका शुरू होना पहले से अनुमानित था, क्योंकि कंपनी ने दिसंबर के अंत तक का समय बताया था। उसने यह भी कहा था कि तैयार कपड़े का पूरा उत्पादन अगस्त या सितंबर तक हो पाएगा।",
+      "watch": "नई मशीनों के ज़्यादा चलने से आने वाले नतीजों में बिक्री और मुनाफ़ा बढ़ते हैं या नहीं।",
+      "strength_why": "नई मशीनें चल रही हैं और कंपनी के हिसाब से यह बहुत बड़ा निवेश है, इसलिए अब से बिक्री में मदद मिल सकती है।"
+     },
+     "listed_price": 725.5,
+     "listed_at": "2026-12-31T18:50",
+     "checks": {
+      "company_cr": 4079,
+      "traded_cr": 6.36,
+      "loans_cr": 1780,
+      "own_cr": 1622,
+      "loans_at": "2026-09-30",
+      "lender": false,
+      "price_times": 15.4,
+      "price_why": null,
+      "few": "ok",
+      "debt": "warn",
+      "cost": "ok"
+     }
+    },
+    {
+     "symbol": "NCC",
+     "name": "NCC",
+     "news": "Nine new building, transport and water orders in December",
+     "filed": "2026-12-31T17:30",
+     "link": "https://nsearchives.nseindia.in/corporate/NCC_31122026172953_Reg30.pdf",
+     "prev_close": 106.28,
+     "about": "Builds buildings, roads, water projects and other large works.",
+     "happened": "It received nine orders in December. Most of the money, ₹1,134 crore, is for buildings. Another ₹583 crore is for transport work and ₹46 crore for water projects.",
+     "how_big": "The orders are worth ₹1,763 crore together, without tax. That is about 26% of what the whole company is worth on the stock market. In November it got only one order, of ₹448 crore.",
+     "catch": "For NCC this is about one month of its usual sales, so it is less special than it looks. It already had work worth about ₹80,000 crore waiting at the end of September. It has not named the customers or said when the work must be finished.",
+     "watch": "Whether sales and profit grow in the coming results, and the orders it gets in January.",
+     "amount": "₹1,763 crore orders",
+     "amount_note": "About 26% of what the company is worth",
+     "strength": {
+      "amount_cr": 1762.73,
+      "firm": "done",
+      "money": null,
+      "label": "medium",
+      "points": [
+       2,
+       2,
+       0
+      ],
+      "missing": [
+       "money"
+      ]
+     },
+     "order": "order",
+     "project": false,
+     "strength_why": "The orders are won and are large next to what the company is worth, but it has not said when the money will come.",
+     "hi": {
+      "news": "दिसंबर में इमारत, परिवहन और पानी के नौ नए ऑर्डर",
+      "amount": "₹1,763 करोड़ के ऑर्डर",
+      "amount_note": "कंपनी की कुल कीमत का लगभग 26%",
+      "about": "इमारतें, सड़कें, पानी के प्रोजेक्ट और दूसरे बड़े काम करती है।",
+      "happened": "इसे दिसंबर में नौ ऑर्डर मिले। सबसे ज़्यादा रकम, ₹1,134 करोड़, इमारतों के काम की है। ₹583 करोड़ परिवहन के काम के और ₹46 करोड़ पानी के प्रोजेक्ट के हैं।",
+      "how_big": "सभी ऑर्डर मिलाकर, बिना टैक्स के, ₹1,763 करोड़ के हैं। यह शेयर बाज़ार में पूरी कंपनी की कीमत का लगभग 26% है। नवंबर में इसे सिर्फ़ एक ऑर्डर मिला था, ₹448 करोड़ का।",
+      "catch": "NCC के लिए यह लगभग एक महीने की आम बिक्री जितना है, इसलिए यह उतना खास नहीं है जितना दिखता है। सितंबर के अंत में इसके पास लगभग ₹80,000 करोड़ का काम पहले से बाकी था। कंपनी ने ग्राहकों के नाम या काम पूरा करने का समय नहीं बताया।",
+      "watch": "आने वाले नतीजों में बिक्री और मुनाफ़ा बढ़ते हैं या नहीं, और जनवरी में कितने ऑर्डर मिलते हैं।",
+      "strength_why": "ऑर्डर मिल चुके हैं और कंपनी की कीमत के मुकाबले बड़े हैं, पर उसने नहीं बताया कि पैसा कब आएगा।"
+     },
+     "listed_price": 106.28,
+     "listed_at": "2026-12-31T18:50",
+     "checks": {
+      "company_cr": 6673,
+      "traded_cr": 17.35,
+      "loans_cr": 4110,
+      "own_cr": 8300,
+      "loans_at": "2026-09-30",
+      "lender": false,
+      "price_times": 9.2,
+      "price_why": null,
+      "few": "ok",
+      "debt": "ok",
+      "cost": "ok"
+     }
+    },
+    {
+     "symbol": "NITCO",
+     "name": "Nitco",
+     "news": "Marble and tiles order from the builder Prestige",
+     "filed": "2026-12-31T18:48",
+     "link": "https://nsearchives.nseindia.in/corporate/NITCO_31122026184631_intimation_prestigeorder.pdf",
+     "prev_close": 77.13,
+     "about": "Sells tiles, marble and mosaics.",
+     "happened": "The Prestige group, a large builder, ordered marble and tiles from it. The work should take about 12 months. Prestige has now ordered goods worth about ₹488 crore from it since December 2024.",
+     "how_big": "The order is worth ₹140.73 crore, without tax. That is about 7% of what the whole company is worth on the stock market. It is nearly as much as the company sold in all of July to September, which was ₹156 crore.",
+     "catch": "The company is making a loss: ₹17 crore in April to September. A lot of its orders come from this one customer. The share had already risen 8.7% today, before this news.",
+     "watch": "Whether the company starts making a profit in the coming results.",
+     "amount": "₹140.73 crore order",
+     "amount_note": "About 7% of what the company is worth, over about 12 months",
+     "strength": {
+      "amount_cr": 140.73,
+      "firm": "done",
+      "money": "2027-12",
+      "label": "medium",
+      "points": [
+       1,
+       2,
+       2
+      ],
+      "missing": []
+     },
+     "order": "order",
+     "project": false,
+     "strength_why": "The order is won and the money should come within about a year, but the amount is not very large for the company.",
+     "hi": {
+      "news": "बिल्डर Prestige से संगमरमर और टाइल्स का ऑर्डर",
+      "amount": "₹140.73 करोड़ का ऑर्डर",
+      "amount_note": "कंपनी की कुल कीमत का लगभग 7%, लगभग 12 महीनों में",
+      "about": "टाइल्स, संगमरमर और मोज़ेक बेचती है।",
+      "happened": "बड़े बिल्डर Prestige समूह ने इसे संगमरमर और टाइल्स का ऑर्डर दिया है। काम लगभग 12 महीनों में पूरा होना है। दिसंबर 2024 से अब तक Prestige इसे कुल लगभग ₹488 करोड़ के ऑर्डर दे चुका है।",
+      "how_big": "ऑर्डर बिना टैक्स के ₹140.73 करोड़ का है। यह शेयर बाज़ार में पूरी कंपनी की कीमत का लगभग 7% है। जुलाई से सितंबर में कंपनी की पूरी बिक्री ₹156 करोड़ थी, यानी यह ऑर्डर लगभग उतना ही बड़ा है।",
+      "catch": "कंपनी घाटे में है: अप्रैल से सितंबर में ₹17 करोड़ का घाटा हुआ। इसके काफ़ी ऑर्डर इसी एक ग्राहक से आते हैं। इस खबर से पहले ही शेयर आज 8.7% बढ़ चुका था।",
+      "watch": "आने वाले नतीजों में कंपनी मुनाफ़े में आती है या नहीं।",
+      "strength_why": "ऑर्डर मिल चुका है और पैसा लगभग एक साल में आना चाहिए, पर रकम कंपनी के हिसाब से बहुत बड़ी नहीं है।"
+     },
+     "listed_price": 77.13,
+     "listed_at": "2026-12-31T18:50",
+     "checks": {
+      "company_cr": 1948,
+      "traded_cr": 4.48,
+      "loans_cr": 331,
+      "own_cr": 433,
+      "loans_at": "2026-09-30",
+      "lender": false,
+      "price_times": null,
+      "price_why": "loss",
+      "few": "ok",
+      "debt": "ok",
+      "cost": "warn"
+     }
     }
    ],
    "left_out": [
@@ -1019,6 +1228,16 @@
      "name": "Viviana Power Tech",
      "why": "It signed a first agreement with the Gujarat government for proposed power projects of ₹1,077 crore, more than the company is worth. But these are only plans, not orders, and need approvals.",
      "why_hi": "इसने गुजरात सरकार के साथ ₹1,077 करोड़ के प्रस्तावित बिजली प्रोजेक्ट के लिए शुरुआती समझौता किया है, जो कंपनी की कुल कीमत से भी ज़्यादा है। पर ये अभी सिर्फ़ योजनाएँ हैं, ऑर्डर नहीं, और इन्हें मंज़ूरी चाहिए।"
+    },
+    {
+     "name": "Godawari Power",
+     "why": "It got the environmental approval for a big steel plant, but in August it had put off building that plant.",
+     "why_hi": "इसे एक बड़े स्टील कारखाने के लिए पर्यावरण की मंज़ूरी मिली है, पर अगस्त में इसने उस कारखाने को बनाना टाल दिया था।"
+    },
+    {
+     "name": "Chemplast Sanmar",
+     "why": "Its new plant for a cooling gas has started. It cost about ₹250 crore, under 5% of what the company is worth.",
+     "why_hi": "ठंडक देने वाली गैस का इसका नया प्लांट शुरू हो गया है। इस पर लगभग ₹250 करोड़ का खर्च आया, जो कंपनी की कुल कीमत के 5% से कम है।"
     }
    ]
   },
@@ -4096,7 +4315,7 @@
    "checked_at": "2026-12-25T18:53",
    "checks": {
     "company_cr": 55758,
-    "traded_cr": 737.54,
+    "traded_cr": 792.03,
     "loans_cr": 0,
     "own_cr": 16970,
     "loans_at": "2026-09-30",
@@ -4204,7 +4423,7 @@
    "checked_at": "2026-12-28T18:50",
    "checks": {
     "company_cr": 3597,
-    "traded_cr": 23.21,
+    "traded_cr": 22.44,
     "loans_cr": 957,
     "own_cr": 2168,
     "loans_at": "2026-09-30",
@@ -4251,7 +4470,7 @@
    "checked_at": "2026-12-25T15:53",
    "checks": {
     "company_cr": 29862,
-    "traded_cr": 1040.25,
+    "traded_cr": 1112.39,
     "loans_cr": null,
     "own_cr": null,
     "loans_at": null,
@@ -4305,7 +4524,7 @@
    "checked_at": "2026-12-25T15:53",
    "checks": {
     "company_cr": 15094,
-    "traded_cr": 191.66,
+    "traded_cr": 185.57,
     "loans_cr": 654,
     "own_cr": 1510,
     "loans_at": "2026-09-30",
@@ -4353,7 +4572,7 @@
    },
    "checks": {
     "company_cr": 17976,
-    "traded_cr": 69.26,
+    "traded_cr": 62.47,
     "loans_cr": 183,
     "own_cr": 6019,
     "loans_at": "2026-09-30",
@@ -4401,7 +4620,7 @@
    },
    "checks": {
     "company_cr": 2895,
-    "traded_cr": 9.38,
+    "traded_cr": 8.91,
     "loans_cr": 46,
     "own_cr": 404,
     "loans_at": "2026-09-30",
@@ -4496,7 +4715,7 @@
    },
    "checks": {
     "company_cr": 9487,
-    "traded_cr": 493.36,
+    "traded_cr": 481.65,
     "loans_cr": null,
     "own_cr": null,
     "loans_at": null,
@@ -5451,7 +5670,7 @@
   ]
  },
  "market": {
-  "checked": "2026-12-31T15:53",
+  "checked": "2026-12-31T18:57",
   "days": {
    "2026-12-31": {
     "open": true
