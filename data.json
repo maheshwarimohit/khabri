@@ -1,225 +1,235 @@
 {
- "checked": "2026-12-31T11:50",
+ "checked": "2026-12-31T15:50",
  "prices": {
   "AEROFLEX": {
-   "price": 492.25,
+   "price": 499.4,
    "prev": 488.95,
-   "at": "2026-12-31T11:51"
+   "at": "2026-12-31T15:52"
   },
   "BONDADA": {
-   "price": 256.7,
+   "price": 253.1,
    "prev": 250.15,
-   "at": "2026-12-31T11:51"
+   "at": "2026-12-31T15:52"
   },
   "INTEGRIS": {
-   "price": 571.45,
+   "price": 567.35,
    "prev": 562.9,
-   "at": "2026-12-31T11:51"
+   "at": "2026-12-31T15:52"
   },
   "JUBLINGREA": {
-   "price": 615.55,
+   "price": 625.05,
    "prev": 610.5,
-   "at": "2026-12-31T11:51"
+   "at": "2026-12-31T15:52"
   },
   "MUKANDLTD": {
-   "price": 126.19,
+   "price": 129.18,
    "prev": 127.42,
-   "at": "2026-12-31T11:51"
+   "at": "2026-12-31T15:52"
   },
   "VINATIORGA": {
-   "price": 1115,
+   "price": 1141,
    "prev": 1149.9,
-   "at": "2026-12-31T11:52"
+   "at": "2026-12-31T15:52"
   },
   "PACEDIGITK": {
-   "price": 153.67,
+   "price": 155.57,
    "prev": 160.21,
-   "at": "2026-12-31T11:51"
+   "at": "2026-12-31T15:52"
   },
   "PANACEABIO": {
-   "price": 351.5,
+   "price": 357.5,
    "prev": 356.2,
-   "at": "2026-12-31T11:51"
+   "at": "2026-12-31T15:52"
   },
   "SWANDEF": {
-   "price": 2331.1,
+   "price": 2360.5,
    "prev": 2379.4,
-   "at": "2026-12-31T11:51"
+   "at": "2026-12-31T15:53"
   },
   "PANACHE": {
-   "price": 875,
+   "price": 910.15,
    "prev": 883.25,
-   "at": "2026-12-31T11:51"
+   "at": "2026-12-31T15:53"
   },
   "KAYNES": {
-   "price": 2328.6,
+   "price": 2311,
    "prev": 2328,
-   "at": "2026-12-31T11:51"
+   "at": "2026-12-31T15:52"
   },
   "STLTECH": {
-   "price": 571,
+   "price": 588.7,
    "prev": 583.1,
-   "at": "2026-12-31T11:51"
+   "at": "2026-12-31T15:52"
   },
   "RAMKY": {
-   "price": 296.3,
+   "price": 299.85,
    "prev": 303,
-   "at": "2026-12-31T11:51"
+   "at": "2026-12-31T15:53"
   },
   "ATOMBERG": {
-   "price": 171.85,
+   "price": 172.9,
    "prev": 170.44,
-   "at": "2026-12-31T11:51"
+   "at": "2026-12-31T15:52"
   },
   "PWL": {
-   "price": 143.21,
+   "price": 141.86,
    "prev": 142.2,
-   "at": "2026-12-31T11:51"
+   "at": "2026-12-31T15:52"
   },
   "HCC": {
-   "price": 13.51,
+   "price": 13.73,
    "prev": 13.76,
-   "at": "2026-12-31T11:51"
+   "at": "2026-12-31T15:52"
   },
   "MOSCHIP": {
-   "price": 145.67,
+   "price": 147.74,
    "prev": 146.5,
-   "at": "2026-12-31T11:51"
+   "at": "2026-12-31T15:52"
   },
   "PINELABS": {
-   "price": 153.13,
+   "price": 155.56,
    "prev": 156.07,
-   "at": "2026-12-31T11:51"
+   "at": "2026-12-31T15:53"
   },
   "APOLLO": {
-   "price": 402.4,
+   "price": 406.2,
    "prev": 405.5,
-   "at": "2026-12-31T11:50"
+   "at": "2026-12-31T15:52"
   },
   "BHARATFORG": {
-   "price": 1799.4,
+   "price": 1829.4,
    "prev": 1770,
-   "at": "2026-12-31T11:51"
+   "at": "2026-12-31T15:52"
   },
   "PRISMOYO": {
-   "price": 17.3,
+   "price": 16.91,
    "prev": 16.4,
-   "at": "2026-12-31T11:51"
+   "at": "2026-12-31T15:53"
   },
   "BEML": {
-   "price": 2325.2,
+   "price": 2382,
    "prev": 2395.6,
-   "at": "2026-12-31T11:51"
+   "at": "2026-12-31T15:52"
   },
   "HMAAGRO": {
-   "price": 33.93,
+   "price": 33.19,
    "prev": 34.22,
-   "at": "2026-12-31T11:51"
+   "at": "2026-12-31T15:52"
   },
   "SWIGGY": {
-   "price": 196.39,
+   "price": 202,
    "prev": 202.46,
-   "at": "2026-12-31T11:52"
+   "at": "2026-12-31T15:52"
   },
   "WEWORK": {
-   "price": 619.95,
+   "price": 637.25,
    "prev": 625.85,
-   "at": "2026-12-31T11:51"
+   "at": "2026-12-31T15:53"
   },
   "DATAPATTNS": {
-   "price": 4930,
+   "price": 5075,
    "prev": 5043.4,
-   "at": "2026-12-31T11:51"
+   "at": "2026-12-31T15:52"
   },
   "MKJEWELS": {
-   "price": 201.22,
+   "price": 206.83,
    "prev": 196.9,
-   "at": "2026-12-31T11:51"
+   "at": "2026-12-31T15:52"
   },
   "OLAELEC": {
-   "price": 26.65,
+   "price": 27.14,
    "prev": 27.24,
-   "at": "2026-12-31T11:51"
+   "at": "2026-12-31T15:52"
   },
   "MATANGI": {
-   "price": 127.1,
+   "price": 129.6,
    "prev": 132.45,
-   "at": "2026-12-31T11:51"
+   "at": "2026-12-31T15:52"
   },
   "OLECTRA": {
-   "price": 951.5,
+   "price": 955.1,
    "prev": 962.5,
-   "at": "2026-12-31T11:51"
+   "at": "2026-12-31T15:52"
   },
   "PGEL": {
-   "price": 504.15,
+   "price": 517.95,
    "prev": 521.15,
-   "at": "2026-12-31T11:51"
+   "at": "2026-12-31T15:53"
   },
   "TANFACIND": {
-   "price": 3147,
+   "price": 3310.8,
    "prev": 3181.6,
-   "at": "2026-12-31T11:52"
+   "at": "2026-12-31T15:53"
   },
   "MANAKCOAT": {
-   "price": 128.74,
+   "price": 128.5,
    "prev": 127.17,
-   "at": "2026-12-31T11:51"
+   "at": "2026-12-31T15:52"
   },
   "SUDEEPPHRM": {
-   "price": 1556.8,
+   "price": 1549,
    "prev": 1543,
-   "at": "2026-12-31T11:52"
+   "at": "2026-12-31T15:53"
   },
   "PREMEXPLN": {
-   "price": 539.4,
+   "price": 555.2,
    "prev": 555.6,
-   "at": "2026-12-31T11:51"
+   "at": "2026-12-31T15:53"
   },
   "SPMLINFRA": {
-   "price": 136.31,
+   "price": 136.76,
    "prev": 137.83,
-   "at": "2026-12-31T11:51"
+   "at": "2026-12-31T15:53"
   },
   "ASHOKA": {
-   "price": 103.36,
+   "price": 104.16,
    "prev": 105.31,
-   "at": "2026-12-31T11:51"
+   "at": "2026-12-31T15:52"
   },
   "SAATVIKGL": {
-   "price": 395.65,
+   "price": 392.85,
    "prev": 400.75,
-   "at": "2026-12-31T11:51"
+   "at": "2026-12-31T15:53"
   },
   "MILEGEARS": {
-   "price": 253.79,
+   "price": 267.16,
    "prev": 248.76,
-   "at": "2026-12-31T11:51"
+   "at": "2026-12-31T15:52"
   },
   "YESBANK": {
-   "price": 20.91,
+   "price": 21.02,
    "prev": 22.02,
-   "at": "2026-12-31T11:51"
+   "at": "2026-12-31T15:52"
   },
   "HGINFRA": {
-   "price": 337.7,
+   "price": 341.05,
    "prev": 345.3,
-   "at": "2026-12-31T11:51"
+   "at": "2026-12-31T15:52"
   },
   "TEJASNET": {
-   "price": 392.45,
+   "price": 402.3,
    "prev": 386.2,
-   "at": "2026-12-31T11:51"
+   "at": "2026-12-31T15:53"
   },
   "UJINPHARMA": {
-   "price": 190.93,
+   "price": 190.45,
    "prev": 203.66,
-   "at": "2026-12-31T11:52"
+   "at": "2026-12-31T15:52"
   },
   "JSWENERGY": {
-   "price": 483.05,
+   "price": 487.6,
    "prev": 477.8,
-   "at": "2026-12-31T11:51"
+   "at": "2026-12-31T15:51"
+  },
+  "SIMPLEXINF": {
+   "price": 241.75,
+   "prev": 244.9,
+   "at": "2026-12-31T15:52"
+  },
+  "TRANSRAILL": {
+   "price": 376.2,
+   "prev": 359.3,
+   "at": "2026-12-31T15:52"
   }
  },
  "tags": {
@@ -604,6 +614,22 @@
    "tight": false,
    "suspended": false,
    "watch": []
+  },
+  "SIMPLEXINF": {
+   "at": "2026-12-30",
+   "series": "EQ",
+   "limit": "20",
+   "tight": false,
+   "suspended": false,
+   "watch": []
+  },
+  "TRANSRAILL": {
+   "at": "2026-12-30",
+   "series": "EQ",
+   "limit": "20",
+   "tight": false,
+   "suspended": false,
+   "watch": []
   }
  },
  "lists": [
@@ -840,6 +866,122 @@
       "debt": "warn",
       "cost": "unknown"
      }
+    },
+    {
+     "symbol": "TRANSRAILL",
+     "name": "Transrail Lighting",
+     "news": "New orders for power lines, solar and railway work",
+     "filed": "2026-12-31T15:10",
+     "link": "https://nsearchives.nseindia.in/corporate/TRANSRAIL_31122026151003_TLLPressrelease31122026.pdf",
+     "prev_close": 359.3,
+     "listed_price": 376.2,
+     "listed_at": "2026-12-31T15:50",
+     "about": "Builds power lines, and makes the towers and cables for them.",
+     "happened": "It won several new orders in India and abroad. They are for power lines, solar projects, railway work, cables and poles.",
+     "how_big": "The orders are worth ₹674 crore together. That is about 13% of what the whole company is worth on the stock market. Its new orders this financial year now add up to ₹4,030 crore.",
+     "catch": "It has not named the customers, or said when the work must be finished. It has also not said how much each order is worth. The share rose 4.7% today, so part of the news may already be in the price.",
+     "watch": "When the work is to be done, and whether sales and profit grow in the coming results.",
+     "amount": "₹674 crore orders",
+     "amount_note": "About 13% of what the company is worth",
+     "strength": {
+      "amount_cr": 674,
+      "firm": "done",
+      "money": null,
+      "label": "medium",
+      "points": [
+       1,
+       2,
+       0
+      ],
+      "missing": [
+       "money"
+      ]
+     },
+     "order": "order",
+     "project": false,
+     "strength_why": "The orders are won and are a good size for the company, but it has not said when the money will come.",
+     "hi": {
+      "news": "बिजली लाइन, सोलर और रेलवे के काम के नए ऑर्डर",
+      "amount": "₹674 करोड़ के ऑर्डर",
+      "amount_note": "कंपनी की कुल कीमत का लगभग 13%",
+      "about": "बिजली की लाइनें बिछाती है, और उनके टावर और तार बनाती है।",
+      "happened": "इसे भारत और विदेश से कई नए ऑर्डर मिले हैं। ये बिजली की लाइनों, सोलर प्रोजेक्ट, रेलवे के काम, तारों और खंभों के लिए हैं।",
+      "how_big": "सभी ऑर्डर मिलाकर ₹674 करोड़ के हैं। यह शेयर बाज़ार में पूरी कंपनी की कीमत का लगभग 13% है। इस वित्त वर्ष में इसे अब तक कुल ₹4,030 करोड़ के नए ऑर्डर मिले हैं।",
+      "catch": "कंपनी ने ग्राहकों के नाम या काम पूरा करने का समय नहीं बताया। यह भी नहीं बताया कि कौन सा ऑर्डर कितने का है। शेयर आज 4.7% बढ़ा, इसलिए हो सकता है कि खबर का कुछ असर भाव में आ चुका हो।",
+      "watch": "काम कब पूरा होना है, और आने वाले नतीजों में बिक्री और मुनाफ़ा बढ़ते हैं या नहीं।",
+      "strength_why": "ऑर्डर मिल चुके हैं और कंपनी के हिसाब से अच्छे आकार के हैं, पर उसने नहीं बताया कि पैसा कब आएगा।"
+     },
+     "checks": {
+      "company_cr": 4835,
+      "traded_cr": 9.86,
+      "loans_cr": 751,
+      "own_cr": 2443,
+      "loans_at": "2026-09-30",
+      "lender": false,
+      "price_times": 11.6,
+      "price_why": null,
+      "few": "ok",
+      "debt": "ok",
+      "cost": "ok"
+     }
+    },
+    {
+     "symbol": "SIMPLEXINF",
+     "name": "Simplex Infrastructures",
+     "news": "New building and construction contracts",
+     "filed": "2026-12-31T12:59",
+     "link": "https://nsearchives.nseindia.in/corporate/SIMPLEXINF_31122026125843_Intimation_Contracts.pdf",
+     "prev_close": 244.9,
+     "listed_price": 241.75,
+     "listed_at": "2026-12-31T15:50",
+     "about": "Builds bridges, power plants, buildings and other large structures.",
+     "happened": "It has been given new contracts for construction work. The announcement is very short and gives only the total amount.",
+     "how_big": "The contracts are worth about ₹200 crore together. That is about 10% of what the whole company is worth on the stock market.",
+     "catch": "It has not said who gave the contracts, what will be built, or when the work must be finished.",
+     "watch": "Details of the contracts, and whether sales grow in the coming results.",
+     "amount": "About ₹200 crore contracts",
+     "amount_note": "About 10% of what the company is worth",
+     "strength": {
+      "amount_cr": 200,
+      "firm": "done",
+      "money": null,
+      "label": "medium",
+      "points": [
+       1,
+       2,
+       0
+      ],
+      "missing": [
+       "money"
+      ]
+     },
+     "order": "order",
+     "project": false,
+     "strength_why": "The contracts are won and are a fair size for the company, but it has not said when the money will come.",
+     "hi": {
+      "news": "निर्माण के काम के नए ठेके मिले",
+      "amount": "लगभग ₹200 करोड़ के ठेके",
+      "amount_note": "कंपनी की कुल कीमत का लगभग 10%",
+      "about": "पुल, बिजली घर, इमारतें और दूसरे बड़े ढाँचे बनाती है।",
+      "happened": "इसे निर्माण के काम के नए ठेके मिले हैं। कंपनी की सूचना बहुत छोटी है और उसमें सिर्फ़ कुल रकम बताई गई है।",
+      "how_big": "सभी ठेके मिलाकर लगभग ₹200 करोड़ के हैं। यह शेयर बाज़ार में पूरी कंपनी की कीमत का लगभग 10% है।",
+      "catch": "कंपनी ने नहीं बताया कि ठेके किसने दिए, क्या बनाना है, या काम कब तक पूरा करना है।",
+      "watch": "ठेकों की पूरी जानकारी, और आने वाले नतीजों में बिक्री बढ़ती है या नहीं।",
+      "strength_why": "ठेके मिल चुके हैं और कंपनी के हिसाब से ठीक आकार के हैं, पर उसने नहीं बताया कि पैसा कब आएगा।"
+     },
+     "checks": {
+      "company_cr": 1937,
+      "traded_cr": 2.74,
+      "loans_cr": 1512,
+      "own_cr": 1016,
+      "loans_at": "2026-09-30",
+      "lender": false,
+      "price_times": 32.1,
+      "price_why": null,
+      "few": "ok",
+      "debt": "warn",
+      "cost": "ok"
+     }
     }
    ],
    "left_out": [
@@ -872,6 +1014,11 @@
      "name": "Raymond",
      "why": "It is buying a German maker of aircraft parts for about 10 million euros, which is small for the company.",
      "why_hi": "यह विमान के पुर्ज़े बनाने वाली एक जर्मन कंपनी को लगभग 1 करोड़ यूरो में खरीद रही है, जो इसके हिसाब से छोटा सौदा है।"
+    },
+    {
+     "name": "Viviana Power Tech",
+     "why": "It signed a first agreement with the Gujarat government for proposed power projects of ₹1,077 crore, more than the company is worth. But these are only plans, not orders, and need approvals.",
+     "why_hi": "इसने गुजरात सरकार के साथ ₹1,077 करोड़ के प्रस्तावित बिजली प्रोजेक्ट के लिए शुरुआती समझौता किया है, जो कंपनी की कुल कीमत से भी ज़्यादा है। पर ये अभी सिर्फ़ योजनाएँ हैं, ऑर्डर नहीं, और इन्हें मंज़ूरी चाहिए।"
     }
    ]
   },
@@ -3846,7 +3993,7 @@
    },
    "checked_at": "2026-12-26T11:52",
    "checks": {
-    "company_cr": 1133,
+    "company_cr": 1164,
     "traded_cr": 17.45,
     "loans_cr": 74,
     "own_cr": 199,
@@ -3900,7 +4047,7 @@
    },
    "checked_at": "2026-12-26T11:52",
    "checks": {
-    "company_cr": 12335,
+    "company_cr": 12562,
     "traded_cr": 272.59,
     "loans_cr": 1819,
     "own_cr": 3428,
@@ -3948,7 +4095,7 @@
    },
    "checked_at": "2026-12-25T18:53",
    "checks": {
-    "company_cr": 54210,
+    "company_cr": 55758,
     "traded_cr": 737.54,
     "loans_cr": 0,
     "own_cr": 16970,
@@ -4002,13 +4149,13 @@
    },
    "checked_at": "2026-12-25T18:53",
    "checks": {
-    "company_cr": 1699,
+    "company_cr": 1662,
     "traded_cr": 12.03,
     "loans_cr": 1083,
     "own_cr": 1119,
     "loans_at": "2026-09-30",
     "lender": false,
-    "price_times": 7.4,
+    "price_times": 7.3,
     "price_why": null,
     "few": "ok",
     "debt": "ok",
@@ -4056,13 +4203,13 @@
    },
    "checked_at": "2026-12-28T18:50",
    "checks": {
-    "company_cr": 3539,
+    "company_cr": 3597,
     "traded_cr": 23.21,
     "loans_cr": 957,
     "own_cr": 2168,
     "loans_at": "2026-09-30",
     "lender": false,
-    "price_times": 25.2,
+    "price_times": 25.6,
     "price_why": null,
     "few": "ok",
     "debt": "ok",
@@ -4103,7 +4250,7 @@
    },
    "checked_at": "2026-12-25T15:53",
    "checks": {
-    "company_cr": 30551,
+    "company_cr": 29862,
     "traded_cr": 1040.25,
     "loans_cr": null,
     "own_cr": null,
@@ -4157,13 +4304,13 @@
    },
    "checked_at": "2026-12-25T15:53",
    "checks": {
-    "company_cr": 14953,
+    "company_cr": 15094,
     "traded_cr": 191.66,
     "loans_cr": 654,
     "own_cr": 1510,
     "loans_at": "2026-09-30",
     "lender": false,
-    "price_times": 107.6,
+    "price_times": 108.6,
     "price_why": null,
     "few": "ok",
     "debt": "ok",
@@ -4205,13 +4352,13 @@
     "watch": "टैक्स की अपील में क्या होता है, और क्या अक्टूबर से दिसंबर के नतीजों में मुनाफ़ा बढ़ता रहता है।"
    },
    "checks": {
-    "company_cr": 17695,
+    "company_cr": 17976,
     "traded_cr": 69.26,
     "loans_cr": 183,
     "own_cr": 6019,
     "loans_at": "2026-09-30",
     "lender": false,
-    "price_times": 110.7,
+    "price_times": 112.4,
     "price_why": null,
     "few": "ok",
     "debt": "ok",
@@ -4253,7 +4400,7 @@
     "watch": "क्या ग्राहक बढ़े हुए खर्च का कुछ हिस्सा देता है, और क्या अक्टूबर से दिसंबर के नतीजों में फिर मुनाफ़ा होता है।"
    },
    "checks": {
-    "company_cr": 2854,
+    "company_cr": 2895,
     "traded_cr": 9.38,
     "loans_cr": 46,
     "own_cr": 404,
@@ -4307,13 +4454,13 @@
     "watch": "अक्टूबर से दिसंबर के नतीजे, और क्या SmartSchool और TeamLease Edtech की खरीद पूरी होती है।"
    },
    "checks": {
-    "company_cr": 41679,
+    "company_cr": 41286,
     "traded_cr": 59.4,
     "loans_cr": 12,
     "own_cr": 4709,
     "loans_at": "2026-09-30",
     "lender": false,
-    "price_times": 445.2,
+    "price_times": 441.0,
     "price_why": null,
     "few": "ok",
     "debt": "ok",
@@ -4348,7 +4495,7 @@
     "watch": "शेयर बाज़ार में आने के बाद इसके पहले तिमाही नतीजे, और क्या एक बार की कमाई के बिना भी मुनाफ़ा होता है।"
    },
    "checks": {
-    "company_cr": 9430,
+    "company_cr": 9487,
     "traded_cr": 493.36,
     "loans_cr": null,
     "own_cr": null,
@@ -5304,7 +5451,7 @@
   ]
  },
  "market": {
-  "checked": "2026-12-31T11:52",
+  "checked": "2026-12-31T15:53",
   "days": {
    "2026-12-31": {
     "open": true
