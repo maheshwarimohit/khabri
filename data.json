@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31T00:04",
+ "checked": "2026-12-31T08:50",
  "prices": {
   "AEROFLEX": {
    "price": 488.95,
@@ -607,6 +607,264 @@
   }
  },
  "lists": [
+  {
+   "date": "2026-12-31",
+   "note": "",
+   "note_hi": "",
+   "stocks": [
+    {
+     "symbol": "TEJASNET",
+     "name": "Tejas Networks",
+     "news": "Signs a deal to supply 4G mobile network equipment abroad",
+     "filed": "2026-12-30T18:34",
+     "link": "https://nsearchives.nseindia.in/corporate/TEJAS2000_30122026183400_Covering_Letter.pdf",
+     "prev_close": 386.2,
+     "about": "Makes equipment for mobile and internet networks. It is a Tata group company.",
+     "happened": "It signed an agreement with a customer in another country. It will supply 4G mobile tower equipment, software and related services over three financial years, starting from April 2027.",
+     "how_big": "The deal is worth about 77 million US dollars, or about ₹721 crore at the exchange rate of 30 December. That is about 10% of what the whole company is worth on the stock market, spread over three years.",
+     "catch": "The deal goes ahead only after certain conditions are met, and the company has not said what they are. It has not named the customer or the country. The company is making a loss at present.",
+     "watch": "News that the conditions are met, and the first supplies after April 2027.",
+     "amount": "About ₹721 crore deal",
+     "amount_note": "77 million US dollars. About 10% of what the company is worth, over 3 years",
+     "strength": {
+      "amount_cr": 721,
+      "years": 3,
+      "firm": "done",
+      "money": "2027-04",
+      "label": "medium",
+      "points": [
+       1,
+       2,
+       2
+      ],
+      "missing": []
+     },
+     "order": "signed",
+     "project": false,
+     "strength_why": "The agreement is signed and supply starts within months, but the amount is spread over three years and some conditions must be met first.",
+     "hi": {
+      "news": "विदेश में 4G मोबाइल नेटवर्क के उपकरण देने का समझौता",
+      "amount": "लगभग ₹721 करोड़ का सौदा",
+      "amount_note": "7.7 करोड़ अमेरिकी डॉलर। कंपनी की कुल कीमत का लगभग 10%, 3 साल में",
+      "about": "मोबाइल और इंटरनेट नेटवर्क के उपकरण बनाती है। यह टाटा समूह की कंपनी है।",
+      "happened": "इसने दूसरे देश के एक ग्राहक के साथ समझौता किया है। यह अप्रैल 2027 से शुरू होकर तीन वित्त वर्षों में 4G मोबाइल टावर के उपकरण, सॉफ़्टवेयर और उनसे जुड़ी सेवाएँ देगी।",
+      "how_big": "सौदा लगभग 7.7 करोड़ अमेरिकी डॉलर का है, यानी 30 दिसंबर के भाव से लगभग ₹721 करोड़। यह शेयर बाज़ार में पूरी कंपनी की कीमत का लगभग 10% है, जो तीन साल में बँटा है।",
+      "catch": "सौदा कुछ शर्तें पूरी होने के बाद ही आगे बढ़ेगा, और कंपनी ने नहीं बताया कि वे शर्तें क्या हैं। उसने ग्राहक या देश का नाम भी नहीं बताया। कंपनी अभी घाटे में है।",
+      "watch": "शर्तें पूरी होने की खबर, और अप्रैल 2027 के बाद पहली सप्लाई।",
+      "strength_why": "समझौता हो चुका है और सप्लाई कुछ महीनों में शुरू होगी, पर रकम तीन साल में बँटी है और पहले कुछ शर्तें पूरी होनी हैं।"
+     },
+     "listed_price": 386.2,
+     "listed_at": "2026-12-31T08:50",
+     "checks": {
+      "company_cr": 6885,
+      "traded_cr": 32.0,
+      "loans_cr": 4835,
+      "own_cr": 2528,
+      "loans_at": "2026-09-30",
+      "lender": false,
+      "price_times": null,
+      "price_why": "loss",
+      "few": "ok",
+      "debt": "warn",
+      "cost": "warn"
+     }
+    },
+    {
+     "symbol": "HGINFRA",
+     "name": "H.G. Infra Engineering",
+     "news": "Takes charge of a big power line project in Rajasthan",
+     "filed": "2026-12-30T16:55",
+     "link": "https://nsearchives.nseindia.in/corporate/HGINFRA_30122026165440_FinalIntimationBikaner.pdf",
+     "prev_close": 345.3,
+     "about": "Builds roads, and also railway and power projects.",
+     "happened": "It took over the company set up for a power line project near Bikaner, which is a needed step after winning it. The lines will carry electricity from Rajasthan's renewable energy areas. It must build the project, own it and run it.",
+     "how_big": "Once the lines are running, the project should bring in ₹747 crore a year. That is about a third of what the whole company is worth on the stock market.",
+     "catch": "It must first build the project within 36 months, so this money is about three years away. It has not said how much the building will cost. The win is not new: it announced on 15 December that its bid was the lowest.",
+     "watch": "The cost of the project, and how it arranges the money to build it.",
+     "amount": "₹747 crore a year",
+     "amount_note": "About a third of what the company is worth, but only after it builds the project",
+     "strength": {
+      "amount_cr": 747,
+      "firm": "done",
+      "money": "2029-12",
+      "label": "medium",
+      "points": [
+       2,
+       2,
+       0
+      ],
+      "missing": []
+     },
+     "order": null,
+     "project": false,
+     "strength_why": "The project is very large for the company and is now in its hands, but the money comes only after about three years of building.",
+     "hi": {
+      "news": "राजस्थान में बिजली लाइन का बड़ा प्रोजेक्ट हाथ में लिया",
+      "amount": "₹747 करोड़ हर साल",
+      "amount_note": "कंपनी की कुल कीमत का लगभग एक तिहाई, पर प्रोजेक्ट बनाने के बाद ही",
+      "about": "सड़कें बनाती है, और रेलवे और बिजली के प्रोजेक्ट भी करती है।",
+      "happened": "इसने बीकानेर के पास बिजली लाइन के प्रोजेक्ट के लिए बनी कंपनी को अपने हाथ में ले लिया है। प्रोजेक्ट जीतने के बाद यह ज़रूरी कदम था। ये लाइनें राजस्थान के सौर और पवन ऊर्जा जैसे इलाकों से बिजली ले जाएँगी। इसे प्रोजेक्ट बनाना, अपने पास रखना और चलाना है।",
+      "how_big": "लाइनें चालू होने के बाद प्रोजेक्ट से हर साल ₹747 करोड़ आने चाहिए। यह शेयर बाज़ार में पूरी कंपनी की कीमत का लगभग एक तिहाई है।",
+      "catch": "पहले इसे 36 महीनों में प्रोजेक्ट बनाना है, इसलिए यह पैसा लगभग तीन साल दूर है। कंपनी ने नहीं बताया कि बनाने में कितना खर्च आएगा। यह जीत नई नहीं है: उसने 15 दिसंबर को बताया था कि उसकी बोली सबसे कम है।",
+      "watch": "प्रोजेक्ट का खर्च, और उसे बनाने के लिए पैसा कहाँ से आता है।",
+      "strength_why": "प्रोजेक्ट कंपनी के हिसाब से बहुत बड़ा है और अब उसके हाथ में है, पर पैसा लगभग तीन साल के निर्माण के बाद ही आएगा।"
+     },
+     "listed_price": 345.3,
+     "listed_at": "2026-12-31T08:50",
+     "checks": {
+      "company_cr": 2250,
+      "traded_cr": 6.34,
+      "loans_cr": 4881,
+      "own_cr": 3305,
+      "loans_at": "2026-09-30",
+      "lender": false,
+      "price_times": 10.5,
+      "price_why": null,
+      "few": "ok",
+      "debt": "warn",
+      "cost": "ok"
+     }
+    },
+    {
+     "symbol": "UJINPHARMA",
+     "name": "Ujin Pharma",
+     "news": "Profit more than doubled in its first results since listing",
+     "filed": "2026-12-30T17:22",
+     "link": "https://nsearchives.nseindia.in/corporate/UJINPHARMA_30122026172103_BM_Outcome.pdf",
+     "prev_close": 203.66,
+     "about": "Buys and sells chemicals and raw materials for medicines.",
+     "happened": "It announced its results for July to September 2026. Sales grew about 67% to ₹1,178 crore.",
+     "how_big": "Profit was ₹30.3 crore, against ₹11.6 crore in the same months last year. The whole company is worth about ₹1,560 crore on the stock market.",
+     "catch": "The share had already jumped 20% on 30 December, before the results came out. It has been on the stock market only since 24 December. It keeps only about ₹2.60 as profit from every ₹100 of sales. Money that customers still owe it rose from ₹372 crore to ₹678 crore in six months.",
+     "watch": "Whether customers pay what they owe, and whether profit keeps growing in the October to December results.",
+     "amount": "₹30.3 crore profit",
+     "amount_note": "For July to September, against ₹11.6 crore a year ago",
+     "strength": {
+      "profit_cr": 30.3,
+      "profit_before_cr": 11.6,
+      "sales_growth": 66.7,
+      "firm": "done",
+      "money": "now",
+      "label": "strong",
+      "points": [
+       2,
+       2,
+       2
+      ],
+      "missing": []
+     },
+     "order": null,
+     "project": false,
+     "strength_why": "Profit more than doubled and sales grew by about two-thirds, and these results are already in.",
+     "hi": {
+      "news": "शेयर बाज़ार में आने के बाद पहले नतीजे, मुनाफ़ा दोगुने से ज़्यादा",
+      "amount": "₹30.3 करोड़ का मुनाफ़ा",
+      "amount_note": "जुलाई से सितंबर का, एक साल पहले ₹11.6 करोड़ था",
+      "about": "केमिकल और दवाओं का कच्चा माल खरीदती और बेचती है।",
+      "happened": "इसने जुलाई से सितंबर 2026 के नतीजे बताए। बिक्री लगभग 67% बढ़कर ₹1,178 करोड़ हुई।",
+      "how_big": "मुनाफ़ा ₹30.3 करोड़ रहा, जो पिछले साल इन्हीं महीनों में ₹11.6 करोड़ था। शेयर बाज़ार में पूरी कंपनी की कीमत लगभग ₹1,560 करोड़ है।",
+      "catch": "नतीजे आने से पहले ही शेयर 30 दिसंबर को 20% बढ़ चुका था। यह शेयर बाज़ार में 24 दिसंबर से ही है। हर ₹100 की बिक्री पर इसे सिर्फ़ लगभग ₹2.60 मुनाफ़ा बचता है। ग्राहकों पर इसका बकाया छह महीनों में ₹372 करोड़ से बढ़कर ₹678 करोड़ हो गया।",
+      "watch": "ग्राहक बकाया चुकाते हैं या नहीं, और अक्टूबर से दिसंबर के नतीजों में मुनाफ़ा बढ़ता रहता है या नहीं।",
+      "strength_why": "मुनाफ़ा दोगुने से ज़्यादा हुआ और बिक्री लगभग दो तिहाई बढ़ी, और ये नतीजे आ चुके हैं।"
+     },
+     "listed_price": 203.66,
+     "listed_at": "2026-12-31T08:50",
+     "checks": {
+      "company_cr": 1560,
+      "traded_cr": null,
+      "loans_cr": 317,
+      "own_cr": 228,
+      "loans_at": "2026-09-30",
+      "lender": false,
+      "price_times": null,
+      "price_why": "no_year",
+      "few": "unknown",
+      "debt": "warn",
+      "cost": "unknown"
+     }
+    },
+    {
+     "symbol": "JSWENERGY",
+     "name": "JSW Energy",
+     "news": "Joins Karnataka's power company to build a big coal power plant",
+     "filed": "2026-12-30T18:55",
+     "link": "https://nsearchives.nseindia.in/corporate/AJAYJSWEL_30122026185513_Lettertobsense_JSWEL_KCPL_JV_Signingsd.pdf",
+     "prev_close": 477.8,
+     "listed_price": 477.8,
+     "listed_at": "2026-12-31T08:50",
+     "about": "Makes and sells electricity from coal, wind, solar and water.",
+     "happened": "It signed an agreement with Karnataka's state power company, KPCL, to build and run a 1,600 megawatt coal power plant in Chhattisgarh. They will set up a new company for it. JSW Energy will own 74% and KPCL 26%.",
+     "how_big": "The company gave no cost. News reports say about ₹19,200 crore. JSW Energy's 74% of that would be about ₹14,200 crore, or 16% of what the whole company is worth on the stock market. The plant would add about a tenth to the 15,300 megawatts it can make now.",
+     "catch": "This is money to be spent, not received, and reports say about 70% of it would be borrowed. The plant still needs environmental and other approvals. Reports say it should start only in 2030-31. Karnataka's government had already approved the plan on 19 November.",
+     "watch": "The environmental approval, the cost announced by the company, and when building starts.",
+     "amount": "About ₹19,200 crore plant (from news reports, shared with KPCL)",
+     "amount_note": "JSW Energy's 74% would be about 16% of what it is worth. The company has not announced the cost yet.",
+     "strength": {
+      "amount_cr": null,
+      "firm": "pending",
+      "money": null,
+      "label": "weak",
+      "points": [
+       0,
+       0,
+       0
+      ],
+      "missing": [
+       "money"
+      ]
+     },
+     "order": null,
+     "project": true,
+     "strength_why": "The agreement is signed, but approvals are still needed, and the company has not given the cost or the start date.",
+     "hi": {
+      "news": "कर्नाटक की बिजली कंपनी के साथ कोयले का बड़ा बिजली घर बनाएगी",
+      "amount": "लगभग ₹19,200 करोड़ का बिजली घर (खबरों के मुताबिक, KPCL के साथ साझा)",
+      "amount_note": "इसमें JSW Energy का 74% हिस्सा उसकी कीमत का लगभग 16% होगा। कंपनी ने खर्च अभी नहीं बताया है।",
+      "about": "कोयले, हवा, सूरज और पानी से बिजली बनाती और बेचती है।",
+      "happened": "इसने कर्नाटक की सरकारी बिजली कंपनी KPCL के साथ छत्तीसगढ़ में 1,600 मेगावॉट का कोयले का बिजली घर बनाने और चलाने का समझौता किया है। इसके लिए दोनों एक नई कंपनी बनाएँगी। उसमें JSW Energy का हिस्सा 74% और KPCL का 26% होगा।",
+      "how_big": "कंपनी ने खर्च नहीं बताया। खबरों के मुताबिक यह लगभग ₹19,200 करोड़ है। इसमें JSW Energy का 74% हिस्सा लगभग ₹14,200 करोड़ बनता है, यानी शेयर बाज़ार में पूरी कंपनी की कीमत का 16%। कंपनी अभी 15,300 मेगावॉट बिजली बना सकती है, इससे लगभग दसवाँ हिस्सा और जुड़ेगा।",
+      "catch": "यह खर्च होने वाला पैसा है, कमाई नहीं, और खबरों के मुताबिक इसका लगभग 70% कर्ज़ से आएगा। पर्यावरण और दूसरी मंज़ूरियाँ अभी बाकी हैं। खबरों के मुताबिक यह 2030-31 में ही शुरू होगा। कर्नाटक सरकार ने 19 नवंबर को ही इसे मंज़ूरी दे दी थी।",
+      "watch": "पर्यावरण की मंज़ूरी, कंपनी का बताया खर्च, और निर्माण कब शुरू होता है।",
+      "strength_why": "समझौता हो गया है, पर मंज़ूरियाँ अभी बाकी हैं, और कंपनी ने खर्च या शुरू होने की तारीख नहीं बताई है।"
+     },
+     "checks": {
+      "company_cr": 87604,
+      "traded_cr": 63.74,
+      "loans_cr": 81274,
+      "own_cr": 39795,
+      "loans_at": "2026-09-30",
+      "lender": false,
+      "price_times": null,
+      "price_why": "one_time",
+      "few": "ok",
+      "debt": "warn",
+      "cost": "unknown"
+     }
+    }
+   ],
+   "left_out": [
+    {
+     "name": "NDL Ventures",
+     "why": "Hinduja Leyland Finance has merged into it, but under ₹1 crore of its shares trade on a usual day, so they are hard to sell.",
+     "why_hi": "Hinduja Leyland Finance का इसमें विलय हो गया है, पर इसके ₹1 करोड़ से भी कम के शेयर रोज़ बिकते हैं, इसलिए इन्हें बेचना मुश्किल है।"
+    },
+    {
+     "name": "BHEL",
+     "why": "It can start early work on a power plant in Odisha, worth ₹100 to 150 crore now. The main order of ₹8,000 to 10,000 crore, about 5% to 6% of what BHEL is worth, is still to be given.",
+     "why_hi": "इसे ओडिशा के एक बिजली घर का शुरुआती काम मिला है, जो अभी ₹100 से 150 करोड़ का है। ₹8,000 से 10,000 करोड़ का मुख्य ऑर्डर, जो BHEL की कुल कीमत का लगभग 5% से 6% है, अभी मिलना बाकी है।"
+    },
+    {
+     "name": "Gallantt Ispat",
+     "why": "The coal ministry chose its planned iron plant for a government incentive, but no amount was given.",
+     "why_hi": "कोयला मंत्रालय ने इसके प्रस्तावित लोहे के कारखाने को सरकारी मदद के लिए चुना है, पर रकम नहीं बताई गई।"
+    },
+    {
+     "name": "Zydus Lifesciences",
+     "why": "It will sell a partner's cancer medicine in 21 European countries, but no amount was given and the medicine is not approved yet.",
+     "why_hi": "यह एक साझेदार की कैंसर की दवा यूरोप के 21 देशों में बेचेगी, पर रकम नहीं बताई गई और दवा को अभी मंज़ूरी नहीं मिली है।"
+    }
+   ]
+  },
   {
    "date": "2026-12-30",
    "note": "",
@@ -3985,7 +4243,7 @@
     "watch": "क्या ग्राहक बढ़े हुए खर्च का कुछ हिस्सा देता है, और क्या अक्टूबर से दिसंबर के नतीजों में फिर मुनाफ़ा होता है।"
    },
    "checks": {
-    "company_cr": 2869,
+    "company_cr": 2870,
     "traded_cr": 9.38,
     "loans_cr": 46,
     "own_cr": 404,
@@ -5036,7 +5294,7 @@
   ]
  },
  "market": {
-  "checked": "2026-12-31T00:07",
+  "checked": "2026-12-31T08:52",
   "days": {
    "2026-12-31": {
     "open": true
