@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31T20:50",
+ "checked": "2027-01-01T00:04",
  "prices": {
   "AEROFLEX": {
    "price": 499.4,
@@ -1314,6 +1314,11 @@
      "name": "GK Energy",
      "why": "It got a letter for a battery storage project worth ₹188 crore, but that money comes over 15 years, so it is small for each year.",
      "why_hi": "इसे ₹188 करोड़ के बैटरी स्टोरेज प्रोजेक्ट का पत्र मिला है, पर यह पैसा 15 साल में आएगा, इसलिए हर साल के हिसाब से छोटा है।"
+    },
+    {
+     "name": "HUDCO",
+     "why": "It gave out 31% more loan money in April to December than a year before. This is an early figure, not its profit, so its results are the thing to wait for.",
+     "why_hi": "इसने अप्रैल से दिसंबर में एक साल पहले से 31% ज़्यादा कर्ज़ बाँटा। यह शुरुआती आँकड़ा है, मुनाफ़ा नहीं, इसलिए इसके नतीजों का इंतज़ार करना चाहिए।"
     }
    ]
   },
@@ -5735,11 +5740,8 @@
   "quiet": []
  },
  "market": {
-  "checked": "2026-12-31T20:53",
+  "checked": "2027-01-01T00:06",
   "days": {
-   "2026-12-31": {
-    "open": true
-   },
    "2027-01-01": {
     "open": true
    },
@@ -5784,6 +5786,9 @@
    },
    "2027-01-15": {
     "open": true
+   },
+   "2027-01-16": {
+    "open": false
    }
   }
  }
