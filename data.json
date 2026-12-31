@@ -1,225 +1,225 @@
 {
- "checked": "2026-12-31T08:50",
+ "checked": "2026-12-31T11:50",
  "prices": {
   "AEROFLEX": {
-   "price": 488.95,
-   "prev": 507.65,
-   "at": "2026-12-30T16:00"
+   "price": 492.25,
+   "prev": 488.95,
+   "at": "2026-12-31T11:51"
   },
   "BONDADA": {
-   "price": 250.15,
-   "prev": 264.75,
-   "at": "2026-12-30T16:00"
+   "price": 256.7,
+   "prev": 250.15,
+   "at": "2026-12-31T11:51"
   },
   "INTEGRIS": {
-   "price": 562.9,
-   "prev": 584.95,
-   "at": "2026-12-30T16:00"
+   "price": 571.45,
+   "prev": 562.9,
+   "at": "2026-12-31T11:51"
   },
   "JUBLINGREA": {
-   "price": 610.5,
-   "prev": 643.3,
-   "at": "2026-12-30T16:00"
+   "price": 615.55,
+   "prev": 610.5,
+   "at": "2026-12-31T11:51"
   },
   "MUKANDLTD": {
-   "price": 127.42,
-   "prev": 131.79,
-   "at": "2026-12-30T16:00"
+   "price": 126.19,
+   "prev": 127.42,
+   "at": "2026-12-31T11:51"
   },
   "VINATIORGA": {
-   "price": 1149.9,
-   "prev": 1192.2,
-   "at": "2026-12-30T16:00"
+   "price": 1115,
+   "prev": 1149.9,
+   "at": "2026-12-31T11:52"
   },
   "PACEDIGITK": {
-   "price": 160.21,
-   "prev": 164.94,
-   "at": "2026-12-30T16:00"
+   "price": 153.67,
+   "prev": 160.21,
+   "at": "2026-12-31T11:51"
   },
   "PANACEABIO": {
-   "price": 356.2,
-   "prev": 369.05,
-   "at": "2026-12-30T16:00"
+   "price": 351.5,
+   "prev": 356.2,
+   "at": "2026-12-31T11:51"
   },
   "SWANDEF": {
-   "price": 2379.4,
-   "prev": 2409.9,
-   "at": "2026-12-30T16:00"
+   "price": 2331.1,
+   "prev": 2379.4,
+   "at": "2026-12-31T11:51"
   },
   "PANACHE": {
-   "price": 883.25,
-   "prev": 912.95,
-   "at": "2026-12-30T16:00"
+   "price": 875,
+   "prev": 883.25,
+   "at": "2026-12-31T11:51"
   },
   "KAYNES": {
-   "price": 2328,
-   "prev": 2584.9,
-   "at": "2026-12-30T16:00"
+   "price": 2328.6,
+   "prev": 2328,
+   "at": "2026-12-31T11:51"
   },
   "STLTECH": {
-   "price": 583.1,
-   "prev": 587.6,
-   "at": "2026-12-30T16:00"
+   "price": 571,
+   "prev": 583.1,
+   "at": "2026-12-31T11:51"
   },
   "RAMKY": {
-   "price": 303,
-   "prev": 313.45,
-   "at": "2026-12-30T16:00"
+   "price": 296.3,
+   "prev": 303,
+   "at": "2026-12-31T11:51"
   },
   "ATOMBERG": {
-   "price": 170.44,
-   "prev": 172.22,
-   "at": "2026-12-30T16:00"
+   "price": 171.85,
+   "prev": 170.44,
+   "at": "2026-12-31T11:51"
   },
   "PWL": {
-   "price": 142.2,
-   "prev": 141.74,
-   "at": "2026-12-30T16:00"
+   "price": 143.21,
+   "prev": 142.2,
+   "at": "2026-12-31T11:51"
   },
   "HCC": {
-   "price": 13.76,
-   "prev": 14.27,
-   "at": "2026-12-30T16:00"
+   "price": 13.51,
+   "prev": 13.76,
+   "at": "2026-12-31T11:51"
   },
   "MOSCHIP": {
-   "price": 146.5,
-   "prev": 151.6,
-   "at": "2026-12-30T16:00"
+   "price": 145.67,
+   "prev": 146.5,
+   "at": "2026-12-31T11:51"
   },
   "PINELABS": {
-   "price": 156.07,
-   "prev": 155.84,
-   "at": "2026-12-30T16:00"
+   "price": 153.13,
+   "prev": 156.07,
+   "at": "2026-12-31T11:51"
   },
   "APOLLO": {
-   "price": 405.5,
-   "prev": 410.85,
-   "at": "2026-12-30T16:00"
+   "price": 402.4,
+   "prev": 405.5,
+   "at": "2026-12-31T11:50"
   },
   "BHARATFORG": {
-   "price": 1770,
-   "prev": 1842.5,
-   "at": "2026-12-30T16:00"
+   "price": 1799.4,
+   "prev": 1770,
+   "at": "2026-12-31T11:51"
   },
   "PRISMOYO": {
-   "price": 16.4,
-   "prev": 16.11,
-   "at": "2026-12-30T16:00"
+   "price": 17.3,
+   "prev": 16.4,
+   "at": "2026-12-31T11:51"
   },
   "BEML": {
-   "price": 2395.6,
-   "prev": 2422.2,
-   "at": "2026-12-30T16:00"
+   "price": 2325.2,
+   "prev": 2395.6,
+   "at": "2026-12-31T11:51"
   },
   "HMAAGRO": {
-   "price": 34.22,
-   "prev": 38.02,
-   "at": "2026-12-30T16:00"
+   "price": 33.93,
+   "prev": 34.22,
+   "at": "2026-12-31T11:51"
   },
   "SWIGGY": {
-   "price": 202.46,
-   "prev": 207.6,
-   "at": "2026-12-30T16:00"
+   "price": 196.39,
+   "prev": 202.46,
+   "at": "2026-12-31T11:52"
   },
   "WEWORK": {
-   "price": 625.85,
-   "prev": 650.55,
-   "at": "2026-12-30T16:00"
+   "price": 619.95,
+   "prev": 625.85,
+   "at": "2026-12-31T11:51"
   },
   "DATAPATTNS": {
-   "price": 5043.4,
-   "prev": 5074.4,
-   "at": "2026-12-30T16:00"
+   "price": 4930,
+   "prev": 5043.4,
+   "at": "2026-12-31T11:51"
   },
   "MKJEWELS": {
-   "price": 196.9,
-   "prev": 201.48,
-   "at": "2026-12-30T16:00"
+   "price": 201.22,
+   "prev": 196.9,
+   "at": "2026-12-31T11:51"
   },
   "OLAELEC": {
-   "price": 27.24,
-   "prev": 28.92,
-   "at": "2026-12-30T16:00"
+   "price": 26.65,
+   "prev": 27.24,
+   "at": "2026-12-31T11:51"
   },
   "MATANGI": {
-   "price": 132.45,
-   "prev": 140.13,
-   "at": "2026-12-30T16:00"
+   "price": 127.1,
+   "prev": 132.45,
+   "at": "2026-12-31T11:51"
   },
   "OLECTRA": {
-   "price": 962.5,
-   "prev": 999.35,
-   "at": "2026-12-30T16:00"
+   "price": 951.5,
+   "prev": 962.5,
+   "at": "2026-12-31T11:51"
   },
   "PGEL": {
-   "price": 521.15,
-   "prev": 545,
-   "at": "2026-12-30T16:00"
+   "price": 504.15,
+   "prev": 521.15,
+   "at": "2026-12-31T11:51"
   },
   "TANFACIND": {
-   "price": 3181.6,
-   "prev": 3392.3,
-   "at": "2026-12-30T16:00"
+   "price": 3147,
+   "prev": 3181.6,
+   "at": "2026-12-31T11:52"
   },
   "MANAKCOAT": {
-   "price": 127.17,
-   "prev": 131.1,
-   "at": "2026-12-30T16:00"
+   "price": 128.74,
+   "prev": 127.17,
+   "at": "2026-12-31T11:51"
   },
   "SUDEEPPHRM": {
-   "price": 1543,
-   "prev": 1522.8,
-   "at": "2026-12-30T16:00"
+   "price": 1556.8,
+   "prev": 1543,
+   "at": "2026-12-31T11:52"
   },
   "PREMEXPLN": {
-   "price": 555.6,
-   "prev": 574.55,
-   "at": "2026-12-30T16:00"
+   "price": 539.4,
+   "prev": 555.6,
+   "at": "2026-12-31T11:51"
   },
   "SPMLINFRA": {
-   "price": 137.83,
-   "prev": 138.28,
-   "at": "2026-12-30T16:00"
+   "price": 136.31,
+   "prev": 137.83,
+   "at": "2026-12-31T11:51"
   },
   "ASHOKA": {
-   "price": 105.31,
-   "prev": 101.76,
-   "at": "2026-12-30T16:00"
+   "price": 103.36,
+   "prev": 105.31,
+   "at": "2026-12-31T11:51"
   },
   "SAATVIKGL": {
-   "price": 400.75,
-   "prev": 392.85,
-   "at": "2026-12-30T16:00"
+   "price": 395.65,
+   "prev": 400.75,
+   "at": "2026-12-31T11:51"
   },
   "MILEGEARS": {
-   "price": 248.76,
-   "prev": 260.33,
-   "at": "2026-12-30T16:00"
+   "price": 253.79,
+   "prev": 248.76,
+   "at": "2026-12-31T11:51"
   },
   "YESBANK": {
-   "price": 22.02,
-   "prev": 21.21,
-   "at": "2026-12-30T16:00"
+   "price": 20.91,
+   "prev": 22.02,
+   "at": "2026-12-31T11:51"
   },
   "HGINFRA": {
-   "price": 345.3,
-   "prev": 355.35,
-   "at": "2026-12-30T16:00"
+   "price": 337.7,
+   "prev": 345.3,
+   "at": "2026-12-31T11:51"
   },
   "TEJASNET": {
-   "price": 386.2,
-   "prev": 399.3,
-   "at": "2026-12-30T16:00"
+   "price": 392.45,
+   "prev": 386.2,
+   "at": "2026-12-31T11:51"
   },
   "UJINPHARMA": {
-   "price": 203.66,
-   "prev": 170.68,
-   "at": "2026-12-30T16:00"
+   "price": 190.93,
+   "prev": 203.66,
+   "at": "2026-12-31T11:52"
   },
   "JSWENERGY": {
-   "price": 477.8,
-   "prev": 482.25,
-   "at": "2026-12-30T16:00"
+   "price": 483.05,
+   "prev": 477.8,
+   "at": "2026-12-31T11:51"
   }
  },
  "tags": {
@@ -862,6 +862,16 @@
      "name": "Zydus Lifesciences",
      "why": "It will sell a partner's cancer medicine in 21 European countries, but no amount was given and the medicine is not approved yet.",
      "why_hi": "यह एक साझेदार की कैंसर की दवा यूरोप के 21 देशों में बेचेगी, पर रकम नहीं बताई गई और दवा को अभी मंज़ूरी नहीं मिली है।"
+    },
+    {
+     "name": "Enviro Infra Engineers",
+     "why": "A ₹170 crore sewage plant order in Amritsar. It includes running the plant for 10 years, so the amount for each year is small for the company.",
+     "why_hi": "अमृतसर में सीवेज प्लांट का ₹170 करोड़ का ऑर्डर। इसमें प्लांट को 10 साल चलाना भी शामिल है, इसलिए कंपनी के हिसाब से हर साल की रकम छोटी है।"
+    },
+    {
+     "name": "Raymond",
+     "why": "It is buying a German maker of aircraft parts for about 10 million euros, which is small for the company.",
+     "why_hi": "यह विमान के पुर्ज़े बनाने वाली एक जर्मन कंपनी को लगभग 1 करोड़ यूरो में खरीद रही है, जो इसके हिसाब से छोटा सौदा है।"
     }
    ]
   },
@@ -3836,7 +3846,7 @@
    },
    "checked_at": "2026-12-26T11:52",
    "checks": {
-    "company_cr": 1108,
+    "company_cr": 1133,
     "traded_cr": 17.45,
     "loans_cr": 74,
     "own_cr": 199,
@@ -3890,7 +3900,7 @@
    },
    "checked_at": "2026-12-26T11:52",
    "checks": {
-    "company_cr": 12608,
+    "company_cr": 12335,
     "traded_cr": 272.59,
     "loans_cr": 1819,
     "own_cr": 3428,
@@ -3938,7 +3948,7 @@
    },
    "checked_at": "2026-12-25T18:53",
    "checks": {
-    "company_cr": 55885,
+    "company_cr": 54210,
     "traded_cr": 737.54,
     "loans_cr": 0,
     "own_cr": 16970,
@@ -3992,13 +4002,13 @@
    },
    "checked_at": "2026-12-25T18:53",
    "checks": {
-    "company_cr": 1714,
+    "company_cr": 1699,
     "traded_cr": 12.03,
     "loans_cr": 1083,
     "own_cr": 1119,
     "loans_at": "2026-09-30",
     "lender": false,
-    "price_times": 7.5,
+    "price_times": 7.4,
     "price_why": null,
     "few": "ok",
     "debt": "ok",
@@ -4046,13 +4056,13 @@
    },
    "checked_at": "2026-12-28T18:50",
    "checks": {
-    "company_cr": 3604,
+    "company_cr": 3539,
     "traded_cr": 23.21,
     "loans_cr": 957,
     "own_cr": 2168,
     "loans_at": "2026-09-30",
     "lender": false,
-    "price_times": 25.6,
+    "price_times": 25.2,
     "price_why": null,
     "few": "ok",
     "debt": "ok",
@@ -4093,7 +4103,7 @@
    },
    "checked_at": "2026-12-25T15:53",
    "checks": {
-    "company_cr": 28961,
+    "company_cr": 30551,
     "traded_cr": 1040.25,
     "loans_cr": null,
     "own_cr": null,
@@ -4147,13 +4157,13 @@
    },
    "checked_at": "2026-12-25T15:53",
    "checks": {
-    "company_cr": 15068,
+    "company_cr": 14953,
     "traded_cr": 191.66,
     "loans_cr": 654,
     "own_cr": 1510,
     "loans_at": "2026-09-30",
     "lender": false,
-    "price_times": 108.4,
+    "price_times": 107.6,
     "price_why": null,
     "few": "ok",
     "debt": "ok",
@@ -4195,13 +4205,13 @@
     "watch": "टैक्स की अपील में क्या होता है, और क्या अक्टूबर से दिसंबर के नतीजों में मुनाफ़ा बढ़ता रहता है।"
    },
    "checks": {
-    "company_cr": 18035,
+    "company_cr": 17695,
     "traded_cr": 69.26,
     "loans_cr": 183,
     "own_cr": 6019,
     "loans_at": "2026-09-30",
     "lender": false,
-    "price_times": 112.8,
+    "price_times": 110.7,
     "price_why": null,
     "few": "ok",
     "debt": "ok",
@@ -4243,7 +4253,7 @@
     "watch": "क्या ग्राहक बढ़े हुए खर्च का कुछ हिस्सा देता है, और क्या अक्टूबर से दिसंबर के नतीजों में फिर मुनाफ़ा होता है।"
    },
    "checks": {
-    "company_cr": 2870,
+    "company_cr": 2854,
     "traded_cr": 9.38,
     "loans_cr": 46,
     "own_cr": 404,
@@ -4297,13 +4307,13 @@
     "watch": "अक्टूबर से दिसंबर के नतीजे, और क्या SmartSchool और TeamLease Edtech की खरीद पूरी होती है।"
    },
    "checks": {
-    "company_cr": 41385,
+    "company_cr": 41679,
     "traded_cr": 59.4,
     "loans_cr": 12,
     "own_cr": 4709,
     "loans_at": "2026-09-30",
     "lender": false,
-    "price_times": 442.0,
+    "price_times": 445.2,
     "price_why": null,
     "few": "ok",
     "debt": "ok",
@@ -4338,7 +4348,7 @@
     "watch": "शेयर बाज़ार में आने के बाद इसके पहले तिमाही नतीजे, और क्या एक बार की कमाई के बिना भी मुनाफ़ा होता है।"
    },
    "checks": {
-    "company_cr": 9352,
+    "company_cr": 9430,
     "traded_cr": 493.36,
     "loans_cr": null,
     "own_cr": null,
@@ -5294,7 +5304,7 @@
   ]
  },
  "market": {
-  "checked": "2026-12-31T08:52",
+  "checked": "2026-12-31T11:52",
   "days": {
    "2026-12-31": {
     "open": true
