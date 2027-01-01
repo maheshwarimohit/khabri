@@ -1,275 +1,275 @@
 {
- "checked": "2027-01-01T15:50",
+ "checked": "2027-01-01T18:50",
  "prices": {
   "AEROFLEX": {
    "price": 508.15,
    "prev": 499.4,
-   "at": "2027-01-01T15:52"
+   "at": "2027-01-01T16:00"
   },
   "BONDADA": {
    "price": 253.3,
    "prev": 253.1,
-   "at": "2027-01-01T15:52"
+   "at": "2027-01-01T16:00"
   },
   "INTEGRIS": {
    "price": 602.75,
    "prev": 567.35,
-   "at": "2027-01-01T15:52"
+   "at": "2027-01-01T16:00"
   },
   "JUBLINGREA": {
    "price": 629.15,
    "prev": 625.05,
-   "at": "2027-01-01T15:51"
+   "at": "2027-01-01T16:00"
   },
   "MUKANDLTD": {
    "price": 130.26,
    "prev": 129.18,
-   "at": "2027-01-01T15:52"
+   "at": "2027-01-01T16:00"
   },
   "VINATIORGA": {
    "price": 1136.1,
    "prev": 1141,
-   "at": "2027-01-01T15:52"
+   "at": "2027-01-01T16:00"
   },
   "PACEDIGITK": {
    "price": 157.89,
    "prev": 155.57,
-   "at": "2027-01-01T15:52"
+   "at": "2027-01-01T16:00"
   },
   "PANACEABIO": {
    "price": 357.65,
    "prev": 357.5,
-   "at": "2027-01-01T15:52"
+   "at": "2027-01-01T16:00"
   },
   "SWANDEF": {
    "price": 2338.2,
    "prev": 2360.5,
-   "at": "2027-01-01T15:52"
+   "at": "2027-01-01T16:00"
   },
   "PANACHE": {
    "price": 909.6,
    "prev": 910.15,
-   "at": "2027-01-01T15:52"
+   "at": "2027-01-01T16:00"
   },
   "KAYNES": {
    "price": 2363,
    "prev": 2311,
-   "at": "2027-01-01T15:52"
+   "at": "2027-01-01T16:00"
   },
   "STLTECH": {
    "price": 578.85,
    "prev": 588.7,
-   "at": "2027-01-01T15:52"
+   "at": "2027-01-01T16:00"
   },
   "RAMKY": {
    "price": 296,
    "prev": 299.85,
-   "at": "2027-01-01T15:52"
+   "at": "2027-01-01T16:00"
   },
   "ATOMBERG": {
    "price": 173.52,
    "prev": 172.9,
-   "at": "2027-01-01T15:52"
+   "at": "2027-01-01T16:00"
   },
   "PWL": {
    "price": 143.97,
    "prev": 141.86,
-   "at": "2027-01-01T15:52"
+   "at": "2027-01-01T16:00"
   },
   "HCC": {
    "price": 13.87,
    "prev": 13.73,
-   "at": "2027-01-01T15:52"
+   "at": "2027-01-01T16:00"
   },
   "MOSCHIP": {
    "price": 147.3,
    "prev": 147.74,
-   "at": "2027-01-01T15:52"
+   "at": "2027-01-01T16:00"
   },
   "PINELABS": {
    "price": 157.04,
    "prev": 155.56,
-   "at": "2027-01-01T15:52"
+   "at": "2027-01-01T16:00"
   },
   "APOLLO": {
    "price": 400.9,
    "prev": 406.2,
-   "at": "2027-01-01T15:52"
+   "at": "2027-01-01T16:00"
   },
   "BHARATFORG": {
    "price": 1833.3,
    "prev": 1829.4,
-   "at": "2027-01-01T15:51"
+   "at": "2027-01-01T16:00"
   },
   "PRISMOYO": {
    "price": 16.9,
    "prev": 16.91,
-   "at": "2027-01-01T15:52"
+   "at": "2027-01-01T16:00"
   },
   "BEML": {
    "price": 2528.5,
    "prev": 2382,
-   "at": "2027-01-01T15:52"
+   "at": "2027-01-01T16:00"
   },
   "HMAAGRO": {
    "price": 35.48,
    "prev": 33.19,
-   "at": "2027-01-01T15:52"
+   "at": "2027-01-01T16:00"
   },
   "SWIGGY": {
    "price": 188.13,
    "prev": 202,
-   "at": "2027-01-01T15:52"
+   "at": "2027-01-01T16:00"
   },
   "WEWORK": {
    "price": 625.5,
    "prev": 637.25,
-   "at": "2027-01-01T15:53"
+   "at": "2027-01-01T16:00"
   },
   "DATAPATTNS": {
    "price": 5065,
    "prev": 5075,
-   "at": "2027-01-01T15:52"
+   "at": "2027-01-01T16:00"
   },
   "MKJEWELS": {
    "price": 207.24,
    "prev": 206.83,
-   "at": "2027-01-01T15:52"
+   "at": "2027-01-01T16:00"
   },
   "OLAELEC": {
    "price": 27.08,
    "prev": 27.14,
-   "at": "2027-01-01T15:52"
+   "at": "2027-01-01T16:00"
   },
   "MATANGI": {
    "price": 133.63,
    "prev": 129.6,
-   "at": "2027-01-01T15:52"
+   "at": "2027-01-01T16:00"
   },
   "OLECTRA": {
    "price": 980.35,
    "prev": 955.1,
-   "at": "2027-01-01T15:52"
+   "at": "2027-01-01T16:00"
   },
   "PGEL": {
    "price": 511.2,
    "prev": 517.95,
-   "at": "2027-01-01T15:52"
+   "at": "2027-01-01T16:00"
   },
   "TANFACIND": {
    "price": 3442.1,
    "prev": 3310.8,
-   "at": "2027-01-01T15:52"
+   "at": "2027-01-01T16:00"
   },
   "MANAKCOAT": {
    "price": 130.38,
    "prev": 128.5,
-   "at": "2027-01-01T15:52"
+   "at": "2027-01-01T16:00"
   },
   "SUDEEPPHRM": {
    "price": 1598.3,
    "prev": 1549,
-   "at": "2027-01-01T15:52"
+   "at": "2027-01-01T16:00"
   },
   "PREMEXPLN": {
    "price": 562.2,
    "prev": 555.2,
-   "at": "2027-01-01T15:52"
+   "at": "2027-01-01T16:00"
   },
   "SPMLINFRA": {
    "price": 137.45,
    "prev": 136.76,
-   "at": "2027-01-01T15:52"
+   "at": "2027-01-01T16:00"
   },
   "ASHOKA": {
    "price": 103.77,
    "prev": 104.16,
-   "at": "2027-01-01T15:52"
+   "at": "2027-01-01T16:00"
   },
   "SAATVIKGL": {
    "price": 396.6,
    "prev": 392.85,
-   "at": "2027-01-01T15:52"
+   "at": "2027-01-01T16:00"
   },
   "MILEGEARS": {
    "price": 260.7,
    "prev": 267.16,
-   "at": "2027-01-01T15:52"
+   "at": "2027-01-01T16:00"
   },
   "YESBANK": {
    "price": 21.1,
    "prev": 21.02,
-   "at": "2027-01-01T15:52"
+   "at": "2027-01-01T16:00"
   },
   "HGINFRA": {
    "price": 341.55,
    "prev": 341.05,
-   "at": "2027-01-01T15:52"
+   "at": "2027-01-01T16:00"
   },
   "TEJASNET": {
    "price": 398.35,
    "prev": 402.3,
-   "at": "2027-01-01T15:53"
+   "at": "2027-01-01T16:00"
   },
   "UJINPHARMA": {
    "price": 220,
    "prev": 190.45,
-   "at": "2027-01-01T15:53"
+   "at": "2027-01-01T16:00"
   },
   "JSWENERGY": {
    "price": 485.55,
    "prev": 487.6,
-   "at": "2027-01-01T15:52"
+   "at": "2027-01-01T16:00"
   },
   "SIMPLEXINF": {
    "price": 250.67,
    "prev": 241.75,
-   "at": "2027-01-01T15:52"
+   "at": "2027-01-01T16:00"
   },
   "TRANSRAILL": {
    "price": 371.15,
    "prev": 376.2,
-   "at": "2027-01-01T15:52"
+   "at": "2027-01-01T16:00"
   },
   "NCC": {
    "price": 105.2,
    "prev": 106.28,
-   "at": "2027-01-01T15:51"
+   "at": "2027-01-01T16:00"
   },
   "NITCO": {
    "price": 74.51,
    "prev": 77.13,
-   "at": "2027-01-01T15:52"
+   "at": "2027-01-01T16:00"
   },
   "NITINSPIN": {
    "price": 760.55,
    "prev": 725.5,
-   "at": "2027-01-01T15:52"
+   "at": "2027-01-01T16:00"
   },
   "BAJEL": {
    "price": 140.38,
    "prev": 126.26,
-   "at": "2027-01-01T15:52"
+   "at": "2027-01-01T16:00"
   },
   "ESDS": {
    "price": 1079.8,
    "prev": 1028.4,
-   "at": "2027-01-01T15:52"
+   "at": "2027-01-01T16:00"
   },
   "KPIL": {
    "price": 1251.1,
    "prev": 1275.9,
-   "at": "2027-01-01T15:51"
+   "at": "2027-01-01T16:00"
   },
   "TITAGARH": {
    "price": 725.55,
    "prev": 722,
-   "at": "2027-01-01T15:53"
+   "at": "2027-01-01T16:00"
   },
   "KPIGREEN": {
    "price": 264.9,
    "prev": 255.15,
-   "at": "2027-01-01T15:52"
+   "at": "2027-01-01T16:00"
   }
  },
  "tags": {
@@ -1241,6 +1241,21 @@
      "name": "Sai Silks (Kalamandir)",
      "why": "Its October to December sales rose 42% to ₹586 crore. The share already jumped about 15% today, and it has not told its profit yet.",
      "why_hi": "अक्टूबर से दिसंबर में इसकी बिक्री 42% बढ़कर ₹586 करोड़ हुई। शेयर आज पहले ही लगभग 15% उछल चुका है, और इसने अभी मुनाफ़ा नहीं बताया है।"
+    },
+    {
+     "name": "Ircon",
+     "why": "Its share of a new Ahmedabad metro order is ₹469 crore, a little under 5% of what the company is worth.",
+     "why_hi": "अहमदाबाद मेट्रो के नए ऑर्डर में इसका हिस्सा ₹469 करोड़ है, जो कंपनी की कुल कीमत के 5% से थोड़ा कम है।"
+    },
+    {
+     "name": "V-Mart",
+     "why": "Its October to December sales rose 27% to ₹1,427 crore, partly because the festivals came later this year. It has not told its profit yet.",
+     "why_hi": "अक्टूबर से दिसंबर में इसकी बिक्री 27% बढ़कर ₹1,427 करोड़ हुई, कुछ हद तक इसलिए कि इस साल त्योहार देर से आए। इसने अभी मुनाफ़ा नहीं बताया है।"
+    },
+    {
+     "name": "Rail Vikas Nigam",
+     "why": "It got a ₹614 crore railway workshop order, but that is under 2% of what the company is worth.",
+     "why_hi": "इसे ₹614 करोड़ का रेलवे वर्कशॉप का ऑर्डर मिला है, पर यह कंपनी की कुल कीमत के 2% से कम है।"
     }
    ]
   },
@@ -4853,7 +4868,7 @@
    "checked_at": "2026-12-26T11:52",
    "checks": {
     "company_cr": 1167,
-    "traded_cr": 17.45,
+    "traded_cr": 15.93,
     "loans_cr": 74,
     "own_cr": 199,
     "loans_at": "2026-09-30",
@@ -4955,7 +4970,7 @@
    "checked_at": "2026-12-25T18:53",
    "checks": {
     "company_cr": 51930,
-    "traded_cr": 792.03,
+    "traded_cr": 855.03,
     "loans_cr": 0,
     "own_cr": 16970,
     "loans_at": "2026-09-30",
@@ -5009,7 +5024,7 @@
    "checked_at": "2026-12-25T18:53",
    "checks": {
     "company_cr": 1777,
-    "traded_cr": 12.03,
+    "traded_cr": 11.29,
     "loans_cr": 1083,
     "own_cr": 1119,
     "loans_at": "2026-09-30",
@@ -5063,7 +5078,7 @@
    "checked_at": "2026-12-28T18:50",
    "checks": {
     "company_cr": 3633,
-    "traded_cr": 22.44,
+    "traded_cr": 21.46,
     "loans_cr": 957,
     "own_cr": 2168,
     "loans_at": "2026-09-30",
@@ -5110,7 +5125,7 @@
    "checked_at": "2026-12-25T15:53",
    "checks": {
     "company_cr": 29844,
-    "traded_cr": 1112.39,
+    "traded_cr": 1040.25,
     "loans_cr": null,
     "own_cr": null,
     "loans_at": null,
@@ -5164,7 +5179,7 @@
    "checked_at": "2026-12-25T15:53",
    "checks": {
     "company_cr": 14897,
-    "traded_cr": 185.57,
+    "traded_cr": 168.85,
     "loans_cr": 654,
     "own_cr": 1510,
     "loans_at": "2026-09-30",
@@ -5212,7 +5227,7 @@
    },
    "checks": {
     "company_cr": 18147,
-    "traded_cr": 62.47,
+    "traded_cr": 60.33,
     "loans_cr": 183,
     "own_cr": 6019,
     "loans_at": "2026-09-30",
@@ -5260,7 +5275,7 @@
    },
    "checks": {
     "company_cr": 2886,
-    "traded_cr": 8.91,
+    "traded_cr": 8.78,
     "loans_cr": 46,
     "own_cr": 404,
     "loans_at": "2026-09-30",
@@ -5314,7 +5329,7 @@
    },
    "checks": {
     "company_cr": 41900,
-    "traded_cr": 59.4,
+    "traded_cr": 61.82,
     "loans_cr": 12,
     "own_cr": 4709,
     "loans_at": "2026-09-30",
@@ -5355,7 +5370,7 @@
    },
    "checks": {
     "company_cr": 9521,
-    "traded_cr": 481.65,
+    "traded_cr": 419.37,
     "loans_cr": null,
     "own_cr": null,
     "loans_at": null,
@@ -5371,6 +5386,38 @@
  "funds": {
   "through": "2026-12-31",
   "deals": [
+   {
+    "date": "2027-01-01",
+    "symbol": "BLUESTONE",
+    "name": "BlueStone Jewellery and Lifestyle",
+    "cr": 232.8,
+    "price": 760.0,
+    "part": 2.0,
+    "funds": [
+     [
+      "Franklin Templeton",
+      207.8
+     ],
+     [
+      "Motilal Oswal",
+      25.0
+     ]
+    ]
+   },
+   {
+    "date": "2027-01-01",
+    "symbol": "AONESTEELS",
+    "name": "A-One Steels India",
+    "cr": 32.2,
+    "price": 322.45,
+    "part": 1.29,
+    "funds": [
+     [
+      "HDFC",
+      32.2
+     ]
+    ]
+   },
    {
     "date": "2026-12-31",
     "symbol": "SHADOWFAX",
@@ -6299,7 +6346,7 @@
   "quiet": []
  },
  "market": {
-  "checked": "2027-01-01T15:53",
+  "checked": "2027-01-01T18:53",
   "days": {
    "2027-01-01": {
     "open": true
