@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T20:50",
+ "checked": "2027-01-02T00:04",
  "prices": {
   "AEROFLEX": {
    "price": 508.15,
@@ -112,9 +112,9 @@
    "at": "2027-01-01T16:00"
   },
   "HMAAGRO": {
-   "price": 35,
+   "price": 35.48,
    "prev": 33.19,
-   "at": "2027-01-01T14:45"
+   "at": "2027-01-01T16:00"
   },
   "SWIGGY": {
    "price": 188.13,
@@ -154,7 +154,7 @@
   "PGEL": {
    "price": 511.2,
    "prev": 517.95,
-   "at": "2027-01-01T15:51"
+   "at": "2027-01-01T16:00"
   },
   "TANFACIND": {
    "price": 3442.1,
@@ -177,14 +177,14 @@
    "at": "2027-01-01T16:00"
   },
   "SPMLINFRA": {
-   "price": 137.5,
+   "price": 137.45,
    "prev": 136.76,
-   "at": "2027-01-01T14:40"
+   "at": "2027-01-01T16:00"
   },
   "ASHOKA": {
    "price": 103.77,
    "prev": 104.16,
-   "at": "2027-01-01T15:49"
+   "at": "2027-01-01T16:00"
   },
   "SAATVIKGL": {
    "price": 396.6,
@@ -204,7 +204,7 @@
   "HGINFRA": {
    "price": 341.55,
    "prev": 341.05,
-   "at": "2027-01-01T11:43"
+   "at": "2027-01-01T16:00"
   },
   "TEJASNET": {
    "price": 398.35,
@@ -229,7 +229,7 @@
   "TRANSRAILL": {
    "price": 371.15,
    "prev": 376.2,
-   "at": "2027-01-01T15:54"
+   "at": "2027-01-01T16:00"
   },
   "NCC": {
    "price": 105.2,
@@ -237,9 +237,9 @@
    "at": "2027-01-01T16:00"
   },
   "NITCO": {
-   "price": 73.74,
+   "price": 74.51,
    "prev": 77.13,
-   "at": "2027-01-01T15:24"
+   "at": "2027-01-01T16:00"
   },
   "NITINSPIN": {
    "price": 760.55,
@@ -259,7 +259,7 @@
   "KPIL": {
    "price": 1251.1,
    "prev": 1275.9,
-   "at": "2027-01-01T15:51"
+   "at": "2027-01-01T16:00"
   },
   "TITAGARH": {
    "price": 725.55,
@@ -4868,7 +4868,7 @@
    "checked_at": "2026-12-26T11:52",
    "checks": {
     "company_cr": 1167,
-    "traded_cr": 17.45,
+    "traded_cr": 15.93,
     "loans_cr": 74,
     "own_cr": 199,
     "loans_at": "2026-09-30",
@@ -4970,7 +4970,7 @@
    "checked_at": "2026-12-25T18:53",
    "checks": {
     "company_cr": 51930,
-    "traded_cr": 792.03,
+    "traded_cr": 855.03,
     "loans_cr": 0,
     "own_cr": 16970,
     "loans_at": "2026-09-30",
@@ -5023,13 +5023,13 @@
    },
    "checked_at": "2026-12-25T18:53",
    "checks": {
-    "company_cr": 1753,
+    "company_cr": 1777,
     "traded_cr": 11.29,
     "loans_cr": 1083,
     "own_cr": 1119,
     "loans_at": "2026-09-30",
     "lender": false,
-    "price_times": 7.7,
+    "price_times": 7.8,
     "price_why": null,
     "few": "ok",
     "debt": "ok",
@@ -5078,7 +5078,7 @@
    "checked_at": "2026-12-28T18:50",
    "checks": {
     "company_cr": 3633,
-    "traded_cr": 22.44,
+    "traded_cr": 21.46,
     "loans_cr": 957,
     "own_cr": 2168,
     "loans_at": "2026-09-30",
@@ -5125,7 +5125,7 @@
    "checked_at": "2026-12-25T15:53",
    "checks": {
     "company_cr": 29844,
-    "traded_cr": 1112.39,
+    "traded_cr": 1040.25,
     "loans_cr": null,
     "own_cr": null,
     "loans_at": null,
@@ -5179,7 +5179,7 @@
    "checked_at": "2026-12-25T15:53",
    "checks": {
     "company_cr": 14897,
-    "traded_cr": 185.57,
+    "traded_cr": 168.85,
     "loans_cr": 654,
     "own_cr": 1510,
     "loans_at": "2026-09-30",
@@ -5370,7 +5370,7 @@
    },
    "checks": {
     "company_cr": 9521,
-    "traded_cr": 481.65,
+    "traded_cr": 419.37,
     "loans_cr": null,
     "own_cr": null,
     "loans_at": null,
@@ -6346,11 +6346,8 @@
   "quiet": []
  },
  "market": {
-  "checked": "2027-01-01T20:55",
+  "checked": "2027-01-02T00:05",
   "days": {
-   "2027-01-01": {
-    "open": true
-   },
    "2027-01-02": {
     "open": false
    },
@@ -6394,6 +6391,9 @@
     "open": true
    },
    "2027-01-16": {
+    "open": false
+   },
+   "2027-01-17": {
     "open": false
    }
   }
