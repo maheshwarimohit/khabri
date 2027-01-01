@@ -1,270 +1,275 @@
 {
- "checked": "2027-01-01T11:50",
+ "checked": "2027-01-01T15:50",
  "prices": {
   "AEROFLEX": {
-   "price": 493.95,
+   "price": 508.15,
    "prev": 499.4,
-   "at": "2027-01-01T11:52"
+   "at": "2027-01-01T15:52"
   },
   "BONDADA": {
-   "price": 252.2,
+   "price": 253.3,
    "prev": 253.1,
-   "at": "2027-01-01T11:52"
+   "at": "2027-01-01T15:52"
   },
   "INTEGRIS": {
-   "price": 595.35,
+   "price": 602.75,
    "prev": 567.35,
-   "at": "2027-01-01T11:52"
+   "at": "2027-01-01T15:52"
   },
   "JUBLINGREA": {
-   "price": 627.15,
+   "price": 629.15,
    "prev": 625.05,
-   "at": "2027-01-01T11:52"
+   "at": "2027-01-01T15:51"
   },
   "MUKANDLTD": {
-   "price": 129.09,
+   "price": 130.26,
    "prev": 129.18,
-   "at": "2027-01-01T11:52"
+   "at": "2027-01-01T15:52"
   },
   "VINATIORGA": {
-   "price": 1148.9,
+   "price": 1136.1,
    "prev": 1141,
-   "at": "2027-01-01T11:52"
+   "at": "2027-01-01T15:52"
   },
   "PACEDIGITK": {
-   "price": 157.6,
+   "price": 157.89,
    "prev": 155.57,
-   "at": "2027-01-01T11:52"
+   "at": "2027-01-01T15:52"
   },
   "PANACEABIO": {
-   "price": 355.25,
+   "price": 357.65,
    "prev": 357.5,
-   "at": "2027-01-01T11:52"
+   "at": "2027-01-01T15:52"
   },
   "SWANDEF": {
-   "price": 2331.1,
+   "price": 2338.2,
    "prev": 2360.5,
-   "at": "2027-01-01T11:52"
+   "at": "2027-01-01T15:52"
   },
   "PANACHE": {
-   "price": 919,
+   "price": 909.6,
    "prev": 910.15,
-   "at": "2027-01-01T11:52"
+   "at": "2027-01-01T15:52"
   },
   "KAYNES": {
-   "price": 2341.4,
+   "price": 2363,
    "prev": 2311,
-   "at": "2027-01-01T11:52"
+   "at": "2027-01-01T15:52"
   },
   "STLTECH": {
-   "price": 579.4,
+   "price": 578.85,
    "prev": 588.7,
-   "at": "2027-01-01T11:52"
+   "at": "2027-01-01T15:52"
   },
   "RAMKY": {
-   "price": 304.3,
+   "price": 296,
    "prev": 299.85,
-   "at": "2027-01-01T11:53"
+   "at": "2027-01-01T15:52"
   },
   "ATOMBERG": {
-   "price": 170.01,
+   "price": 173.52,
    "prev": 172.9,
-   "at": "2027-01-01T11:52"
+   "at": "2027-01-01T15:52"
   },
   "PWL": {
-   "price": 141.9,
+   "price": 143.97,
    "prev": 141.86,
-   "at": "2027-01-01T11:53"
+   "at": "2027-01-01T15:52"
   },
   "HCC": {
-   "price": 13.66,
+   "price": 13.87,
    "prev": 13.73,
-   "at": "2027-01-01T11:52"
+   "at": "2027-01-01T15:52"
   },
   "MOSCHIP": {
-   "price": 146.76,
+   "price": 147.3,
    "prev": 147.74,
-   "at": "2027-01-01T11:52"
+   "at": "2027-01-01T15:52"
   },
   "PINELABS": {
-   "price": 155.87,
+   "price": 157.04,
    "prev": 155.56,
-   "at": "2027-01-01T11:52"
+   "at": "2027-01-01T15:52"
   },
   "APOLLO": {
-   "price": 403.7,
+   "price": 400.9,
    "prev": 406.2,
-   "at": "2027-01-01T11:52"
+   "at": "2027-01-01T15:52"
   },
   "BHARATFORG": {
-   "price": 1845,
+   "price": 1833.3,
    "prev": 1829.4,
-   "at": "2027-01-01T11:51"
+   "at": "2027-01-01T15:51"
   },
   "PRISMOYO": {
-   "price": 16.84,
+   "price": 16.9,
    "prev": 16.91,
-   "at": "2027-01-01T11:52"
+   "at": "2027-01-01T15:52"
   },
   "BEML": {
-   "price": 2441.8,
+   "price": 2528.5,
    "prev": 2382,
-   "at": "2027-01-01T11:52"
+   "at": "2027-01-01T15:52"
   },
   "HMAAGRO": {
-   "price": 33.68,
+   "price": 35.48,
    "prev": 33.19,
-   "at": "2027-01-01T11:52"
+   "at": "2027-01-01T15:52"
   },
   "SWIGGY": {
-   "price": 187.29,
+   "price": 188.13,
    "prev": 202,
-   "at": "2027-01-01T11:53"
+   "at": "2027-01-01T15:52"
   },
   "WEWORK": {
-   "price": 631.35,
+   "price": 625.5,
    "prev": 637.25,
-   "at": "2027-01-01T11:53"
+   "at": "2027-01-01T15:53"
   },
   "DATAPATTNS": {
-   "price": 5085,
+   "price": 5065,
    "prev": 5075,
-   "at": "2027-01-01T11:51"
+   "at": "2027-01-01T15:52"
   },
   "MKJEWELS": {
-   "price": 203.6,
+   "price": 207.24,
    "prev": 206.83,
-   "at": "2027-01-01T11:52"
+   "at": "2027-01-01T15:52"
   },
   "OLAELEC": {
-   "price": 26.74,
+   "price": 27.08,
    "prev": 27.14,
-   "at": "2027-01-01T11:52"
+   "at": "2027-01-01T15:52"
   },
   "MATANGI": {
-   "price": 129.46,
+   "price": 133.63,
    "prev": 129.6,
-   "at": "2027-01-01T11:52"
+   "at": "2027-01-01T15:52"
   },
   "OLECTRA": {
-   "price": 970.65,
+   "price": 980.35,
    "prev": 955.1,
-   "at": "2027-01-01T11:52"
+   "at": "2027-01-01T15:52"
   },
   "PGEL": {
-   "price": 515.25,
+   "price": 511.2,
    "prev": 517.95,
-   "at": "2027-01-01T11:52"
+   "at": "2027-01-01T15:52"
   },
   "TANFACIND": {
-   "price": 3311.4,
+   "price": 3442.1,
    "prev": 3310.8,
-   "at": "2027-01-01T11:53"
+   "at": "2027-01-01T15:52"
   },
   "MANAKCOAT": {
-   "price": 129.1,
+   "price": 130.38,
    "prev": 128.5,
-   "at": "2027-01-01T11:52"
+   "at": "2027-01-01T15:52"
   },
   "SUDEEPPHRM": {
-   "price": 1593.7,
+   "price": 1598.3,
    "prev": 1549,
-   "at": "2027-01-01T11:53"
+   "at": "2027-01-01T15:52"
   },
   "PREMEXPLN": {
-   "price": 551,
+   "price": 562.2,
    "prev": 555.2,
-   "at": "2027-01-01T11:53"
+   "at": "2027-01-01T15:52"
   },
   "SPMLINFRA": {
-   "price": 136.76,
+   "price": 137.45,
    "prev": 136.76,
-   "at": "2027-01-01T11:53"
+   "at": "2027-01-01T15:52"
   },
   "ASHOKA": {
-   "price": 103.19,
+   "price": 103.77,
    "prev": 104.16,
-   "at": "2027-01-01T11:52"
+   "at": "2027-01-01T15:52"
   },
   "SAATVIKGL": {
-   "price": 392.6,
+   "price": 396.6,
    "prev": 392.85,
-   "at": "2027-01-01T11:53"
+   "at": "2027-01-01T15:52"
   },
   "MILEGEARS": {
-   "price": 261.7,
+   "price": 260.7,
    "prev": 267.16,
-   "at": "2027-01-01T11:52"
+   "at": "2027-01-01T15:52"
   },
   "YESBANK": {
-   "price": 21.13,
+   "price": 21.1,
    "prev": 21.02,
-   "at": "2027-01-01T11:52"
+   "at": "2027-01-01T15:52"
   },
   "HGINFRA": {
-   "price": 341.45,
+   "price": 341.55,
    "prev": 341.05,
-   "at": "2027-01-01T11:51"
+   "at": "2027-01-01T15:52"
   },
   "TEJASNET": {
-   "price": 397.1,
+   "price": 398.35,
    "prev": 402.3,
-   "at": "2027-01-01T11:53"
+   "at": "2027-01-01T15:53"
   },
   "UJINPHARMA": {
-   "price": 215.2,
+   "price": 220,
    "prev": 190.45,
-   "at": "2027-01-01T11:52"
+   "at": "2027-01-01T15:53"
   },
   "JSWENERGY": {
-   "price": 490.4,
+   "price": 485.55,
    "prev": 487.6,
-   "at": "2027-01-01T11:52"
+   "at": "2027-01-01T15:52"
   },
   "SIMPLEXINF": {
-   "price": 239,
+   "price": 250.67,
    "prev": 241.75,
-   "at": "2027-01-01T11:53"
+   "at": "2027-01-01T15:52"
   },
   "TRANSRAILL": {
-   "price": 369.5,
+   "price": 371.15,
    "prev": 376.2,
-   "at": "2027-01-01T11:53"
+   "at": "2027-01-01T15:52"
   },
   "NCC": {
-   "price": 106.28,
+   "price": 105.2,
    "prev": 106.28,
-   "at": "2027-01-01T11:52"
+   "at": "2027-01-01T15:51"
   },
   "NITCO": {
-   "price": 74.31,
+   "price": 74.51,
    "prev": 77.13,
-   "at": "2027-01-01T11:52"
+   "at": "2027-01-01T15:52"
   },
   "NITINSPIN": {
-   "price": 738.65,
+   "price": 760.55,
    "prev": 725.5,
-   "at": "2027-01-01T11:52"
+   "at": "2027-01-01T15:52"
   },
   "BAJEL": {
-   "price": 144.38,
+   "price": 140.38,
    "prev": 126.26,
-   "at": "2027-01-01T11:52"
+   "at": "2027-01-01T15:52"
   },
   "ESDS": {
    "price": 1079.8,
    "prev": 1028.4,
-   "at": "2027-01-01T11:52"
+   "at": "2027-01-01T15:52"
   },
   "KPIL": {
-   "price": 1260.2,
+   "price": 1251.1,
    "prev": 1275.9,
-   "at": "2027-01-01T11:52"
+   "at": "2027-01-01T15:51"
   },
   "TITAGARH": {
-   "price": 723.05,
+   "price": 725.55,
    "prev": 722,
-   "at": "2027-01-01T11:52"
+   "at": "2027-01-01T15:53"
+  },
+  "KPIGREEN": {
+   "price": 264.9,
+   "prev": 255.15,
+   "at": "2027-01-01T15:52"
   }
  },
  "tags": {
@@ -721,6 +726,14 @@
    "tight": false,
    "suspended": false,
    "watch": []
+  },
+  "KPIGREEN": {
+   "at": "2026-12-31",
+   "series": "EQ",
+   "limit": "20",
+   "tight": false,
+   "suspended": false,
+   "watch": []
   }
  },
  "lists": [
@@ -1128,6 +1141,64 @@
       "debt": "ok",
       "cost": "ok"
      }
+    },
+    {
+     "symbol": "KPIGREEN",
+     "name": "KPI Green Energy",
+     "news": "Chosen for two solar power projects by NTPC and Bharat Coking",
+     "filed": "2027-01-01T12:41",
+     "link": "https://nsearchives.nseindia.in/corporate/KPIGLOBAL_01012027124003_13_KPI_NTPC_01012027_Signed.pdf",
+     "prev_close": 255.15,
+     "listed_price": 264.9,
+     "listed_at": "2027-01-01T15:50",
+     "about": "Builds solar and wind power plants, for itself and for other companies.",
+     "happened": "NTPC, the government's power company, chose it to build a large 500 megawatt solar plant at Bikaner in Rajasthan, without the solar panels. Bharat Coking Coal chose it to build a smaller 25 megawatt solar plant at Dhanbad in Jharkhand.",
+     "how_big": "The company did not say how much money the orders are worth. To compare: an earlier job of the same size and kind in Rajasthan, also from the NTPC group, was worth ₹621 crore. That would be about 12% of what the whole company is worth on the stock market, but this order may be larger or smaller.",
+     "catch": "The amount and the finish dates are not given. These are letters saying it was chosen. The share had already risen about 4% by the end of today, and on Thursday it was near its lowest price in a year.",
+     "watch": "The company telling how much the orders are worth.",
+     "amount": "No amount given",
+     "amount_note": "The company has not said what the orders are worth",
+     "strength": {
+      "amount_cr": null,
+      "firm": "chosen",
+      "money": null,
+      "label": "weak",
+      "points": [
+       0,
+       1,
+       0
+      ],
+      "missing": [
+       "money"
+      ]
+     },
+     "order": "letter",
+     "project": false,
+     "strength_why": "It has been chosen for the work, but it has not said how much money it is or when the money will come.",
+     "hi": {
+      "news": "NTPC और Bharat Coking ने दो सौर बिजली प्रोजेक्ट के लिए चुना",
+      "amount": "रकम नहीं बताई गई",
+      "amount_note": "कंपनी ने नहीं बताया कि ऑर्डर कितने के हैं",
+      "about": "सौर और पवन बिजली के प्लांट बनाती है, अपने लिए भी और दूसरी कंपनियों के लिए भी।",
+      "happened": "बिजली की सरकारी कंपनी NTPC ने इसे राजस्थान के बीकानेर में 500 मेगावाट का एक बड़ा सौर प्लांट बनाने के लिए चुना है, जिसमें सोलर पैनल शामिल नहीं हैं। Bharat Coking Coal ने इसे झारखंड के धनबाद में 25 मेगावाट का एक छोटा सौर प्लांट बनाने के लिए चुना है।",
+      "how_big": "कंपनी ने नहीं बताया कि ऑर्डर कितने रुपये के हैं। तुलना के लिए: राजस्थान में इतने ही बड़े और ऐसे ही एक पिछले काम की रकम ₹621 करोड़ थी, जो NTPC समूह से ही मिला था। वह शेयर बाज़ार में पूरी कंपनी की कीमत का लगभग 12% होता, पर यह ऑर्डर उससे बड़ा या छोटा हो सकता है।",
+      "catch": "रकम और काम पूरा करने की तारीखें नहीं बताई गई हैं। ये सिर्फ़ चुने जाने के पत्र हैं। आज के अंत तक शेयर लगभग 4% बढ़ चुका था, और गुरुवार को यह एक साल की सबसे कम कीमत के पास था।",
+      "watch": "कंपनी कब बताती है कि ऑर्डर कितने के हैं।",
+      "strength_why": "इसे काम के लिए चुना गया है, पर इसने नहीं बताया कि रकम कितनी है या पैसा कब आएगा।"
+     },
+     "checks": {
+      "company_cr": 5044,
+      "traded_cr": 13.58,
+      "loans_cr": 5961,
+      "own_cr": 3525,
+      "loans_at": "2026-09-30",
+      "lender": false,
+      "price_times": 11.4,
+      "price_why": null,
+      "few": "ok",
+      "debt": "warn",
+      "cost": "ok"
+     }
     }
    ],
    "left_out": [
@@ -1160,6 +1231,16 @@
      "name": "Adani Green",
      "why": "TotalEnergies will put ₹1,550 crore into a shared company, which is under 1% of what Adani Green is worth.",
      "why_hi": "TotalEnergies एक साझा कंपनी में ₹1,550 करोड़ लगाएगी, जो Adani Green की कुल कीमत के 1% से कम है।"
+    },
+    {
+     "name": "LCC Projects",
+     "why": "Its group won an Ahmedabad metro order, and its share is about ₹307 crore. Left out because too few of its shares are traded in a day, so it can be hard to sell.",
+     "why_hi": "इसके समूह को अहमदाबाद मेट्रो का ऑर्डर मिला है, जिसमें इसका हिस्सा लगभग ₹307 करोड़ है। इसे छोड़ा गया क्योंकि दिन में इसके बहुत कम शेयर बिकते हैं, इसलिए बेचना मुश्किल हो सकता है।"
+    },
+    {
+     "name": "Sai Silks (Kalamandir)",
+     "why": "Its October to December sales rose 42% to ₹586 crore. The share already jumped about 15% today, and it has not told its profit yet.",
+     "why_hi": "अक्टूबर से दिसंबर में इसकी बिक्री 42% बढ़कर ₹586 करोड़ हुई। शेयर आज पहले ही लगभग 15% उछल चुका है, और इसने अभी मुनाफ़ा नहीं बताया है।"
     }
    ]
   },
@@ -4771,7 +4852,7 @@
    },
    "checked_at": "2026-12-26T11:52",
    "checks": {
-    "company_cr": 1146,
+    "company_cr": 1167,
     "traded_cr": 17.45,
     "loans_cr": 74,
     "own_cr": 199,
@@ -4825,7 +4906,7 @@
    },
    "checked_at": "2026-12-26T11:52",
    "checks": {
-    "company_cr": 12376,
+    "company_cr": 12534,
     "traded_cr": 272.59,
     "loans_cr": 1819,
     "own_cr": 3428,
@@ -4873,7 +4954,7 @@
    },
    "checked_at": "2026-12-25T18:53",
    "checks": {
-    "company_cr": 51698,
+    "company_cr": 51930,
     "traded_cr": 792.03,
     "loans_cr": 0,
     "own_cr": 16970,
@@ -4927,13 +5008,13 @@
    },
    "checked_at": "2026-12-25T18:53",
    "checks": {
-    "company_cr": 1687,
+    "company_cr": 1777,
     "traded_cr": 12.03,
     "loans_cr": 1083,
     "own_cr": 1119,
     "loans_at": "2026-09-30",
     "lender": false,
-    "price_times": 7.4,
+    "price_times": 7.8,
     "price_why": null,
     "few": "ok",
     "debt": "ok",
@@ -4981,13 +5062,13 @@
    },
    "checked_at": "2026-12-28T18:50",
    "checks": {
-    "company_cr": 3578,
+    "company_cr": 3633,
     "traded_cr": 22.44,
     "loans_cr": 957,
     "own_cr": 2168,
     "loans_at": "2026-09-30",
     "lender": false,
-    "price_times": 25.4,
+    "price_times": 25.8,
     "price_why": null,
     "few": "ok",
     "debt": "ok",
@@ -5028,7 +5109,7 @@
    },
    "checked_at": "2026-12-25T15:53",
    "checks": {
-    "company_cr": 29738,
+    "company_cr": 29844,
     "traded_cr": 1112.39,
     "loans_cr": null,
     "own_cr": null,
@@ -5082,13 +5163,13 @@
    },
    "checked_at": "2026-12-25T15:53",
    "checks": {
-    "company_cr": 15001,
+    "company_cr": 14897,
     "traded_cr": 185.57,
     "loans_cr": 654,
     "own_cr": 1510,
     "loans_at": "2026-09-30",
     "lender": false,
-    "price_times": 108.0,
+    "price_times": 107.2,
     "price_why": null,
     "few": "ok",
     "debt": "ok",
@@ -5130,13 +5211,13 @@
     "watch": "टैक्स की अपील में क्या होता है, और क्या अक्टूबर से दिसंबर के नतीजों में मुनाफ़ा बढ़ता रहता है।"
    },
    "checks": {
-    "company_cr": 18012,
+    "company_cr": 18147,
     "traded_cr": 62.47,
     "loans_cr": 183,
     "own_cr": 6019,
     "loans_at": "2026-09-30",
     "lender": false,
-    "price_times": 112.7,
+    "price_times": 113.5,
     "price_why": null,
     "few": "ok",
     "debt": "ok",
@@ -5178,7 +5259,7 @@
     "watch": "क्या ग्राहक बढ़े हुए खर्च का कुछ हिस्सा देता है, और क्या अक्टूबर से दिसंबर के नतीजों में फिर मुनाफ़ा होता है।"
    },
    "checks": {
-    "company_cr": 2875,
+    "company_cr": 2886,
     "traded_cr": 8.91,
     "loans_cr": 46,
     "own_cr": 404,
@@ -5232,13 +5313,13 @@
     "watch": "अक्टूबर से दिसंबर के नतीजे, और क्या SmartSchool और TeamLease Edtech की खरीद पूरी होती है।"
    },
    "checks": {
-    "company_cr": 41298,
+    "company_cr": 41900,
     "traded_cr": 59.4,
     "loans_cr": 12,
     "own_cr": 4709,
     "loans_at": "2026-09-30",
     "lender": false,
-    "price_times": 441.1,
+    "price_times": 447.5,
     "price_why": null,
     "few": "ok",
     "debt": "ok",
@@ -5273,7 +5354,7 @@
     "watch": "शेयर बाज़ार में आने के बाद इसके पहले तिमाही नतीजे, और क्या एक बार की कमाई के बिना भी मुनाफ़ा होता है।"
    },
    "checks": {
-    "company_cr": 9329,
+    "company_cr": 9521,
     "traded_cr": 481.65,
     "loans_cr": null,
     "own_cr": null,
@@ -6218,7 +6299,7 @@
   "quiet": []
  },
  "market": {
-  "checked": "2027-01-01T11:53",
+  "checked": "2027-01-01T15:53",
   "days": {
    "2027-01-01": {
     "open": true
