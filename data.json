@@ -1,265 +1,270 @@
 {
- "checked": "2027-01-01T08:50",
+ "checked": "2027-01-01T11:50",
  "prices": {
   "AEROFLEX": {
-   "price": 499.4,
-   "prev": 488.95,
-   "at": "2026-12-31T16:00"
+   "price": 493.95,
+   "prev": 499.4,
+   "at": "2027-01-01T11:52"
   },
   "BONDADA": {
-   "price": 253.1,
-   "prev": 250.15,
-   "at": "2026-12-31T16:00"
+   "price": 252.2,
+   "prev": 253.1,
+   "at": "2027-01-01T11:52"
   },
   "INTEGRIS": {
-   "price": 567.35,
-   "prev": 562.9,
-   "at": "2026-12-31T16:00"
+   "price": 595.35,
+   "prev": 567.35,
+   "at": "2027-01-01T11:52"
   },
   "JUBLINGREA": {
-   "price": 625.05,
-   "prev": 610.5,
-   "at": "2026-12-31T16:00"
+   "price": 627.15,
+   "prev": 625.05,
+   "at": "2027-01-01T11:52"
   },
   "MUKANDLTD": {
-   "price": 129.18,
-   "prev": 127.42,
-   "at": "2026-12-31T16:00"
+   "price": 129.09,
+   "prev": 129.18,
+   "at": "2027-01-01T11:52"
   },
   "VINATIORGA": {
-   "price": 1141,
-   "prev": 1149.9,
-   "at": "2026-12-31T16:00"
+   "price": 1148.9,
+   "prev": 1141,
+   "at": "2027-01-01T11:52"
   },
   "PACEDIGITK": {
-   "price": 155.57,
-   "prev": 160.21,
-   "at": "2026-12-31T16:00"
+   "price": 157.6,
+   "prev": 155.57,
+   "at": "2027-01-01T11:52"
   },
   "PANACEABIO": {
-   "price": 357.5,
-   "prev": 356.2,
-   "at": "2026-12-31T16:00"
+   "price": 355.25,
+   "prev": 357.5,
+   "at": "2027-01-01T11:52"
   },
   "SWANDEF": {
-   "price": 2360.5,
-   "prev": 2379.4,
-   "at": "2026-12-31T16:00"
+   "price": 2331.1,
+   "prev": 2360.5,
+   "at": "2027-01-01T11:52"
   },
   "PANACHE": {
-   "price": 910.15,
-   "prev": 883.25,
-   "at": "2026-12-31T16:00"
+   "price": 919,
+   "prev": 910.15,
+   "at": "2027-01-01T11:52"
   },
   "KAYNES": {
-   "price": 2311,
-   "prev": 2328,
-   "at": "2026-12-31T16:00"
+   "price": 2341.4,
+   "prev": 2311,
+   "at": "2027-01-01T11:52"
   },
   "STLTECH": {
-   "price": 588.7,
-   "prev": 583.1,
-   "at": "2026-12-31T16:00"
+   "price": 579.4,
+   "prev": 588.7,
+   "at": "2027-01-01T11:52"
   },
   "RAMKY": {
-   "price": 299.85,
-   "prev": 303,
-   "at": "2026-12-31T16:00"
+   "price": 304.3,
+   "prev": 299.85,
+   "at": "2027-01-01T11:53"
   },
   "ATOMBERG": {
-   "price": 172.9,
-   "prev": 170.44,
-   "at": "2026-12-31T16:00"
+   "price": 170.01,
+   "prev": 172.9,
+   "at": "2027-01-01T11:52"
   },
   "PWL": {
-   "price": 141.86,
-   "prev": 142.2,
-   "at": "2026-12-31T16:00"
+   "price": 141.9,
+   "prev": 141.86,
+   "at": "2027-01-01T11:53"
   },
   "HCC": {
-   "price": 13.73,
-   "prev": 13.76,
-   "at": "2026-12-31T16:00"
+   "price": 13.66,
+   "prev": 13.73,
+   "at": "2027-01-01T11:52"
   },
   "MOSCHIP": {
-   "price": 147.74,
-   "prev": 146.5,
-   "at": "2026-12-31T16:00"
+   "price": 146.76,
+   "prev": 147.74,
+   "at": "2027-01-01T11:52"
   },
   "PINELABS": {
-   "price": 155.56,
-   "prev": 156.07,
-   "at": "2026-12-31T16:00"
+   "price": 155.87,
+   "prev": 155.56,
+   "at": "2027-01-01T11:52"
   },
   "APOLLO": {
-   "price": 406.2,
-   "prev": 405.5,
-   "at": "2026-12-31T16:00"
+   "price": 403.7,
+   "prev": 406.2,
+   "at": "2027-01-01T11:52"
   },
   "BHARATFORG": {
-   "price": 1829.4,
-   "prev": 1770,
-   "at": "2026-12-31T16:00"
+   "price": 1845,
+   "prev": 1829.4,
+   "at": "2027-01-01T11:51"
   },
   "PRISMOYO": {
-   "price": 16.91,
-   "prev": 16.4,
-   "at": "2026-12-31T16:00"
+   "price": 16.84,
+   "prev": 16.91,
+   "at": "2027-01-01T11:52"
   },
   "BEML": {
-   "price": 2382,
-   "prev": 2395.6,
-   "at": "2026-12-31T16:00"
+   "price": 2441.8,
+   "prev": 2382,
+   "at": "2027-01-01T11:52"
   },
   "HMAAGRO": {
-   "price": 33.19,
-   "prev": 34.22,
-   "at": "2026-12-31T16:00"
+   "price": 33.68,
+   "prev": 33.19,
+   "at": "2027-01-01T11:52"
   },
   "SWIGGY": {
-   "price": 202,
-   "prev": 202.46,
-   "at": "2026-12-31T16:00"
+   "price": 187.29,
+   "prev": 202,
+   "at": "2027-01-01T11:53"
   },
   "WEWORK": {
-   "price": 637.25,
-   "prev": 625.85,
-   "at": "2026-12-31T16:00"
+   "price": 631.35,
+   "prev": 637.25,
+   "at": "2027-01-01T11:53"
   },
   "DATAPATTNS": {
-   "price": 5075,
-   "prev": 5043.4,
-   "at": "2026-12-31T16:00"
+   "price": 5085,
+   "prev": 5075,
+   "at": "2027-01-01T11:51"
   },
   "MKJEWELS": {
-   "price": 206.83,
-   "prev": 196.9,
-   "at": "2026-12-31T16:00"
+   "price": 203.6,
+   "prev": 206.83,
+   "at": "2027-01-01T11:52"
   },
   "OLAELEC": {
-   "price": 27.14,
-   "prev": 27.24,
-   "at": "2026-12-31T16:00"
+   "price": 26.74,
+   "prev": 27.14,
+   "at": "2027-01-01T11:52"
   },
   "MATANGI": {
-   "price": 129.6,
-   "prev": 132.45,
-   "at": "2026-12-31T16:00"
+   "price": 129.46,
+   "prev": 129.6,
+   "at": "2027-01-01T11:52"
   },
   "OLECTRA": {
-   "price": 955.1,
-   "prev": 962.5,
-   "at": "2026-12-31T16:00"
+   "price": 970.65,
+   "prev": 955.1,
+   "at": "2027-01-01T11:52"
   },
   "PGEL": {
-   "price": 517.95,
-   "prev": 521.15,
-   "at": "2026-12-31T16:00"
+   "price": 515.25,
+   "prev": 517.95,
+   "at": "2027-01-01T11:52"
   },
   "TANFACIND": {
-   "price": 3310.8,
-   "prev": 3181.6,
-   "at": "2026-12-31T16:00"
+   "price": 3311.4,
+   "prev": 3310.8,
+   "at": "2027-01-01T11:53"
   },
   "MANAKCOAT": {
-   "price": 128.5,
-   "prev": 127.17,
-   "at": "2026-12-31T16:00"
+   "price": 129.1,
+   "prev": 128.5,
+   "at": "2027-01-01T11:52"
   },
   "SUDEEPPHRM": {
-   "price": 1549,
-   "prev": 1543,
-   "at": "2026-12-31T16:00"
+   "price": 1593.7,
+   "prev": 1549,
+   "at": "2027-01-01T11:53"
   },
   "PREMEXPLN": {
-   "price": 555.2,
-   "prev": 555.6,
-   "at": "2026-12-31T16:00"
+   "price": 551,
+   "prev": 555.2,
+   "at": "2027-01-01T11:53"
   },
   "SPMLINFRA": {
    "price": 136.76,
-   "prev": 137.83,
-   "at": "2026-12-31T16:00"
+   "prev": 136.76,
+   "at": "2027-01-01T11:53"
   },
   "ASHOKA": {
-   "price": 104.16,
-   "prev": 105.31,
-   "at": "2026-12-31T16:00"
+   "price": 103.19,
+   "prev": 104.16,
+   "at": "2027-01-01T11:52"
   },
   "SAATVIKGL": {
-   "price": 392.85,
-   "prev": 400.75,
-   "at": "2026-12-31T16:00"
+   "price": 392.6,
+   "prev": 392.85,
+   "at": "2027-01-01T11:53"
   },
   "MILEGEARS": {
-   "price": 267.16,
-   "prev": 248.76,
-   "at": "2026-12-31T16:00"
+   "price": 261.7,
+   "prev": 267.16,
+   "at": "2027-01-01T11:52"
   },
   "YESBANK": {
-   "price": 21.02,
-   "prev": 22.02,
-   "at": "2026-12-31T16:00"
+   "price": 21.13,
+   "prev": 21.02,
+   "at": "2027-01-01T11:52"
   },
   "HGINFRA": {
-   "price": 341.05,
-   "prev": 345.3,
-   "at": "2026-12-31T16:00"
+   "price": 341.45,
+   "prev": 341.05,
+   "at": "2027-01-01T11:51"
   },
   "TEJASNET": {
-   "price": 402.3,
-   "prev": 386.2,
-   "at": "2026-12-31T16:00"
+   "price": 397.1,
+   "prev": 402.3,
+   "at": "2027-01-01T11:53"
   },
   "UJINPHARMA": {
-   "price": 190.45,
-   "prev": 203.66,
-   "at": "2026-12-31T16:00"
+   "price": 215.2,
+   "prev": 190.45,
+   "at": "2027-01-01T11:52"
   },
   "JSWENERGY": {
-   "price": 487.6,
-   "prev": 477.8,
-   "at": "2026-12-31T16:00"
+   "price": 490.4,
+   "prev": 487.6,
+   "at": "2027-01-01T11:52"
   },
   "SIMPLEXINF": {
-   "price": 241.75,
-   "prev": 244.9,
-   "at": "2026-12-31T16:00"
+   "price": 239,
+   "prev": 241.75,
+   "at": "2027-01-01T11:53"
   },
   "TRANSRAILL": {
-   "price": 376.2,
-   "prev": 359.3,
-   "at": "2026-12-31T16:00"
+   "price": 369.5,
+   "prev": 376.2,
+   "at": "2027-01-01T11:53"
   },
   "NCC": {
    "price": 106.28,
-   "prev": 106.81,
-   "at": "2026-12-31T16:00"
+   "prev": 106.28,
+   "at": "2027-01-01T11:52"
   },
   "NITCO": {
-   "price": 77.13,
-   "prev": 70.95,
-   "at": "2026-12-31T16:00"
+   "price": 74.31,
+   "prev": 77.13,
+   "at": "2027-01-01T11:52"
   },
   "NITINSPIN": {
-   "price": 725.5,
-   "prev": 722.2,
-   "at": "2026-12-31T16:00"
+   "price": 738.65,
+   "prev": 725.5,
+   "at": "2027-01-01T11:52"
   },
   "BAJEL": {
-   "price": 126.26,
-   "prev": 122.44,
-   "at": "2026-12-31T16:00"
+   "price": 144.38,
+   "prev": 126.26,
+   "at": "2027-01-01T11:52"
   },
   "ESDS": {
-   "price": 1028.4,
-   "prev": 1005.6,
-   "at": "2026-12-31T16:00"
+   "price": 1079.8,
+   "prev": 1028.4,
+   "at": "2027-01-01T11:52"
   },
   "KPIL": {
-   "price": 1275.9,
-   "prev": 1266.6,
-   "at": "2026-12-31T16:00"
+   "price": 1260.2,
+   "prev": 1275.9,
+   "at": "2027-01-01T11:52"
+  },
+  "TITAGARH": {
+   "price": 723.05,
+   "prev": 722,
+   "at": "2027-01-01T11:52"
   }
  },
  "tags": {
@@ -708,6 +713,14 @@
    "tight": false,
    "suspended": false,
    "watch": []
+  },
+  "TITAGARH": {
+   "at": "2026-12-31",
+   "series": "EQ",
+   "limit": "20",
+   "tight": false,
+   "suspended": false,
+   "watch": []
   }
  },
  "lists": [
@@ -1058,6 +1071,63 @@
       "debt": "ok",
       "cost": "ok"
      }
+    },
+    {
+     "symbol": "TITAGARH",
+     "name": "Titagarh Rail Systems",
+     "news": "Its new train wheel factory has started production",
+     "filed": "2027-01-01T11:10",
+     "link": "https://nsearchives.nseindia.in/corporate/TWL_01012027110952_DisclosuretoSE01012027.pdf",
+     "prev_close": 722,
+     "listed_price": 722.9,
+     "listed_at": "2027-01-01T11:50",
+     "about": "Makes railway wagons, metro trains and passenger coaches.",
+     "happened": "A factory near Chennai that makes wheels for trains started regular production today. Titagarh owns 49% of it, and Ramkrishna Forgings owns the rest. It can make 2,28,000 wheels a year. Indian Railways has already ordered wheels from it for 20 years.",
+     "how_big": "Titagarh counts its share of the wheel orders as about ₹6,326 crore. Spread over 20 years, that is about ₹316 crore a year, or about 3% of what the whole company is worth on the stock market.",
+     "catch": "The start was already expected, and it came later than first planned. Production will grow slowly: the partner expects only 20,000 to 25,000 wheels by March. The partner expects the factory to keep good profits only once it runs near full.",
+     "watch": "How many wheels are supplied in January to March.",
+     "amount": "About ₹6,326 crore orders, its share",
+     "amount_note": "Spread over 20 years, about 3% of what the company is worth each year",
+     "strength": {
+      "amount_cr": 6326,
+      "years": 20,
+      "firm": "done",
+      "money": "now",
+      "label": "medium",
+      "points": [
+       1,
+       2,
+       2
+      ],
+      "missing": []
+     },
+     "order": null,
+     "project": false,
+     "strength_why": "Production has started and the railways have already placed the orders, but the amount for each year is not very large for the company.",
+     "hi": {
+      "news": "ट्रेन के पहियों की इसकी नई फैक्ट्री में उत्पादन शुरू",
+      "amount": "लगभग ₹6,326 करोड़ के ऑर्डर, इसका हिस्सा",
+      "amount_note": "20 साल में फैला हुआ, हर साल कंपनी की कुल कीमत का लगभग 3%",
+      "about": "रेल के मालडिब्बे, मेट्रो ट्रेन और यात्री कोच बनाती है।",
+      "happened": "चेन्नई के पास ट्रेन के पहिए बनाने वाली फैक्ट्री में आज नियमित उत्पादन शुरू हुआ। इसमें Titagarh का हिस्सा 49% है और बाकी Ramkrishna Forgings का है। यह साल में 2,28,000 पहिए बना सकती है। भारतीय रेल ने इसे 20 साल के लिए पहियों का ऑर्डर पहले ही दे रखा है।",
+      "how_big": "Titagarh पहियों के ऑर्डर में अपना हिस्सा लगभग ₹6,326 करोड़ बताती है। 20 साल में बाँटें तो यह हर साल लगभग ₹316 करोड़ है, यानी शेयर बाज़ार में पूरी कंपनी की कीमत का लगभग 3%।",
+      "catch": "इसका शुरू होना पहले से अनुमानित था, और यह पहले बताए गए समय से देर से हुआ। उत्पादन धीरे-धीरे बढ़ेगा: साझेदार कंपनी को मार्च तक सिर्फ़ 20,000 से 25,000 पहियों की उम्मीद है। साझेदार के अनुसार अच्छा मुनाफ़ा तभी बचेगा जब फैक्ट्री लगभग पूरी क्षमता पर चलेगी।",
+      "watch": "जनवरी से मार्च में कितने पहिए भेजे जाते हैं।",
+      "strength_why": "उत्पादन शुरू हो चुका है और रेलवे ऑर्डर पहले ही दे चुका है, पर हर साल की रकम कंपनी के हिसाब से बहुत बड़ी नहीं है।"
+     },
+     "checks": {
+      "company_cr": 9723,
+      "traded_cr": 29.97,
+      "loans_cr": 766,
+      "own_cr": 2574,
+      "loans_at": "2026-09-30",
+      "lender": false,
+      "price_times": 44.7,
+      "price_why": null,
+      "few": "ok",
+      "debt": "ok",
+      "cost": "ok"
+     }
     }
    ],
    "left_out": [
@@ -1075,6 +1145,21 @@
      "name": "GK Energy",
      "why": "It got a letter for a battery storage project worth ₹188 crore, but that money comes over 15 years.",
      "why_hi": "इसे ₹188 करोड़ के बैटरी स्टोरेज प्रोजेक्ट का पत्र मिला है, पर यह पैसा 15 साल में आएगा।"
+    },
+    {
+     "name": "Fischer Medical",
+     "why": "It says a US company will order 50 scanning machines worth at least US$25 million. No other information about that buyer could be found, and the order is not placed yet. The share was already up about 13% today.",
+     "why_hi": "इसका कहना है कि एक अमेरिकी कंपनी कम से कम 2.5 करोड़ डॉलर की 50 स्कैनिंग मशीनों का ऑर्डर देगी। उस खरीदार के बारे में और कोई जानकारी नहीं मिली, और ऑर्डर अभी दिया नहीं गया है। शेयर आज पहले ही लगभग 13% बढ़ चुका था।"
+    },
+    {
+     "name": "Ramkrishna Forgings",
+     "why": "It owns 51% of the train wheel factory listed under Titagarh. For its size the news is smaller, and the share is already expensive.",
+     "why_hi": "Titagarh के साथ दी गई पहियों की फैक्ट्री में इसका हिस्सा 51% है। इसके आकार के हिसाब से खबर छोटी है, और शेयर पहले से महँगा है।"
+    },
+    {
+     "name": "Adani Green",
+     "why": "TotalEnergies will put ₹1,550 crore into a shared company, which is under 1% of what Adani Green is worth.",
+     "why_hi": "TotalEnergies एक साझा कंपनी में ₹1,550 करोड़ लगाएगी, जो Adani Green की कुल कीमत के 1% से कम है।"
     }
    ]
   },
@@ -4686,7 +4771,7 @@
    },
    "checked_at": "2026-12-26T11:52",
    "checks": {
-    "company_cr": 1164,
+    "company_cr": 1146,
     "traded_cr": 17.45,
     "loans_cr": 74,
     "own_cr": 199,
@@ -4740,7 +4825,7 @@
    },
    "checked_at": "2026-12-26T11:52",
    "checks": {
-    "company_cr": 12562,
+    "company_cr": 12376,
     "traded_cr": 272.59,
     "loans_cr": 1819,
     "own_cr": 3428,
@@ -4788,7 +4873,7 @@
    },
    "checked_at": "2026-12-25T18:53",
    "checks": {
-    "company_cr": 55758,
+    "company_cr": 51698,
     "traded_cr": 792.03,
     "loans_cr": 0,
     "own_cr": 16970,
@@ -4842,13 +4927,13 @@
    },
    "checked_at": "2026-12-25T18:53",
    "checks": {
-    "company_cr": 1662,
+    "company_cr": 1687,
     "traded_cr": 12.03,
     "loans_cr": 1083,
     "own_cr": 1119,
     "loans_at": "2026-09-30",
     "lender": false,
-    "price_times": 7.3,
+    "price_times": 7.4,
     "price_why": null,
     "few": "ok",
     "debt": "ok",
@@ -4896,13 +4981,13 @@
    },
    "checked_at": "2026-12-28T18:50",
    "checks": {
-    "company_cr": 3597,
+    "company_cr": 3578,
     "traded_cr": 22.44,
     "loans_cr": 957,
     "own_cr": 2168,
     "loans_at": "2026-09-30",
     "lender": false,
-    "price_times": 25.6,
+    "price_times": 25.4,
     "price_why": null,
     "few": "ok",
     "debt": "ok",
@@ -4943,7 +5028,7 @@
    },
    "checked_at": "2026-12-25T15:53",
    "checks": {
-    "company_cr": 29862,
+    "company_cr": 29738,
     "traded_cr": 1112.39,
     "loans_cr": null,
     "own_cr": null,
@@ -4997,13 +5082,13 @@
    },
    "checked_at": "2026-12-25T15:53",
    "checks": {
-    "company_cr": 15094,
+    "company_cr": 15001,
     "traded_cr": 185.57,
     "loans_cr": 654,
     "own_cr": 1510,
     "loans_at": "2026-09-30",
     "lender": false,
-    "price_times": 108.6,
+    "price_times": 108.0,
     "price_why": null,
     "few": "ok",
     "debt": "ok",
@@ -5045,13 +5130,13 @@
     "watch": "टैक्स की अपील में क्या होता है, और क्या अक्टूबर से दिसंबर के नतीजों में मुनाफ़ा बढ़ता रहता है।"
    },
    "checks": {
-    "company_cr": 17976,
+    "company_cr": 18012,
     "traded_cr": 62.47,
     "loans_cr": 183,
     "own_cr": 6019,
     "loans_at": "2026-09-30",
     "lender": false,
-    "price_times": 112.4,
+    "price_times": 112.7,
     "price_why": null,
     "few": "ok",
     "debt": "ok",
@@ -5093,7 +5178,7 @@
     "watch": "क्या ग्राहक बढ़े हुए खर्च का कुछ हिस्सा देता है, और क्या अक्टूबर से दिसंबर के नतीजों में फिर मुनाफ़ा होता है।"
    },
    "checks": {
-    "company_cr": 2895,
+    "company_cr": 2875,
     "traded_cr": 8.91,
     "loans_cr": 46,
     "own_cr": 404,
@@ -5147,13 +5232,13 @@
     "watch": "अक्टूबर से दिसंबर के नतीजे, और क्या SmartSchool और TeamLease Edtech की खरीद पूरी होती है।"
    },
    "checks": {
-    "company_cr": 41286,
+    "company_cr": 41298,
     "traded_cr": 59.4,
     "loans_cr": 12,
     "own_cr": 4709,
     "loans_at": "2026-09-30",
     "lender": false,
-    "price_times": 441.0,
+    "price_times": 441.1,
     "price_why": null,
     "few": "ok",
     "debt": "ok",
@@ -5188,7 +5273,7 @@
     "watch": "शेयर बाज़ार में आने के बाद इसके पहले तिमाही नतीजे, और क्या एक बार की कमाई के बिना भी मुनाफ़ा होता है।"
    },
    "checks": {
-    "company_cr": 9487,
+    "company_cr": 9329,
     "traded_cr": 481.65,
     "loans_cr": null,
     "own_cr": null,
@@ -6133,7 +6218,7 @@
   "quiet": []
  },
  "market": {
-  "checked": "2027-01-01T08:54",
+  "checked": "2027-01-01T11:53",
   "days": {
    "2027-01-01": {
     "open": true
