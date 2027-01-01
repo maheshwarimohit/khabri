@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T18:50",
+ "checked": "2027-01-01T20:50",
  "prices": {
   "AEROFLEX": {
    "price": 508.15,
@@ -112,9 +112,9 @@
    "at": "2027-01-01T16:00"
   },
   "HMAAGRO": {
-   "price": 35.48,
+   "price": 35,
    "prev": 33.19,
-   "at": "2027-01-01T16:00"
+   "at": "2027-01-01T14:45"
   },
   "SWIGGY": {
    "price": 188.13,
@@ -154,7 +154,7 @@
   "PGEL": {
    "price": 511.2,
    "prev": 517.95,
-   "at": "2027-01-01T16:00"
+   "at": "2027-01-01T15:51"
   },
   "TANFACIND": {
    "price": 3442.1,
@@ -177,14 +177,14 @@
    "at": "2027-01-01T16:00"
   },
   "SPMLINFRA": {
-   "price": 137.45,
+   "price": 137.5,
    "prev": 136.76,
-   "at": "2027-01-01T16:00"
+   "at": "2027-01-01T14:40"
   },
   "ASHOKA": {
    "price": 103.77,
    "prev": 104.16,
-   "at": "2027-01-01T16:00"
+   "at": "2027-01-01T15:49"
   },
   "SAATVIKGL": {
    "price": 396.6,
@@ -204,7 +204,7 @@
   "HGINFRA": {
    "price": 341.55,
    "prev": 341.05,
-   "at": "2027-01-01T16:00"
+   "at": "2027-01-01T11:43"
   },
   "TEJASNET": {
    "price": 398.35,
@@ -229,7 +229,7 @@
   "TRANSRAILL": {
    "price": 371.15,
    "prev": 376.2,
-   "at": "2027-01-01T16:00"
+   "at": "2027-01-01T15:54"
   },
   "NCC": {
    "price": 105.2,
@@ -237,9 +237,9 @@
    "at": "2027-01-01T16:00"
   },
   "NITCO": {
-   "price": 74.51,
+   "price": 73.74,
    "prev": 77.13,
-   "at": "2027-01-01T16:00"
+   "at": "2027-01-01T15:24"
   },
   "NITINSPIN": {
    "price": 760.55,
@@ -259,7 +259,7 @@
   "KPIL": {
    "price": 1251.1,
    "prev": 1275.9,
-   "at": "2027-01-01T16:00"
+   "at": "2027-01-01T15:51"
   },
   "TITAGARH": {
    "price": 725.55,
@@ -274,7 +274,7 @@
  },
  "tags": {
   "AEROFLEX": {
-   "at": "2026-12-31",
+   "at": "2027-01-01",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -282,7 +282,7 @@
    "watch": []
   },
   "BONDADA": {
-   "at": "2026-12-31",
+   "at": "2027-01-01",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -290,7 +290,7 @@
    "watch": []
   },
   "INTEGRIS": {
-   "at": "2026-12-31",
+   "at": "2027-01-01",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -298,7 +298,7 @@
    "watch": []
   },
   "JUBLINGREA": {
-   "at": "2026-12-31",
+   "at": "2027-01-01",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -306,7 +306,7 @@
    "watch": []
   },
   "KAYNES": {
-   "at": "2026-12-31",
+   "at": "2027-01-01",
    "series": "EQ",
    "limit": "No Band",
    "tight": false,
@@ -314,7 +314,7 @@
    "watch": []
   },
   "MUKANDLTD": {
-   "at": "2026-12-31",
+   "at": "2027-01-01",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -322,7 +322,7 @@
    "watch": []
   },
   "PACEDIGITK": {
-   "at": "2026-12-31",
+   "at": "2027-01-01",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -330,7 +330,7 @@
    "watch": []
   },
   "PANACEABIO": {
-   "at": "2026-12-31",
+   "at": "2027-01-01",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -338,20 +338,15 @@
    "watch": []
   },
   "PANACHE": {
-   "at": "2026-12-31",
-   "series": "BE",
-   "limit": "5",
+   "at": "2027-01-01",
+   "series": "EQ",
+   "limit": "10",
    "tight": true,
    "suspended": false,
-   "watch": [
-    {
-     "tag": "esm",
-     "stage": 1
-    }
-   ]
+   "watch": []
   },
   "STLTECH": {
-   "at": "2026-12-31",
+   "at": "2027-01-01",
    "series": "BE",
    "limit": "5",
    "tight": true,
@@ -364,7 +359,7 @@
    ]
   },
   "SWANDEF": {
-   "at": "2026-12-31",
+   "at": "2027-01-01",
    "series": "BE",
    "limit": "5",
    "tight": true,
@@ -377,7 +372,7 @@
    ]
   },
   "VINATIORGA": {
-   "at": "2026-12-31",
+   "at": "2027-01-01",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -385,7 +380,7 @@
    "watch": []
   },
   "RAMKY": {
-   "at": "2026-12-31",
+   "at": "2027-01-01",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -393,7 +388,7 @@
    "watch": []
   },
   "ATOMBERG": {
-   "at": "2026-12-31",
+   "at": "2027-01-01",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -401,7 +396,7 @@
    "watch": []
   },
   "PWL": {
-   "at": "2026-12-31",
+   "at": "2027-01-01",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -409,7 +404,7 @@
    "watch": []
   },
   "HCC": {
-   "at": "2026-12-31",
+   "at": "2027-01-01",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -417,7 +412,7 @@
    "watch": []
   },
   "MOSCHIP": {
-   "at": "2026-12-31",
+   "at": "2027-01-01",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -425,7 +420,7 @@
    "watch": []
   },
   "PINELABS": {
-   "at": "2026-12-31",
+   "at": "2027-01-01",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -433,7 +428,7 @@
    "watch": []
   },
   "APOLLO": {
-   "at": "2026-12-31",
+   "at": "2027-01-01",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -441,7 +436,7 @@
    "watch": []
   },
   "BHARATFORG": {
-   "at": "2026-12-31",
+   "at": "2027-01-01",
    "series": "EQ",
    "limit": "No Band",
    "tight": false,
@@ -449,7 +444,7 @@
    "watch": []
   },
   "PRISMOYO": {
-   "at": "2026-12-31",
+   "at": "2027-01-01",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -457,7 +452,7 @@
    "watch": []
   },
   "BEML": {
-   "at": "2026-12-31",
+   "at": "2027-01-01",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -465,7 +460,7 @@
    "watch": []
   },
   "HMAAGRO": {
-   "at": "2026-12-31",
+   "at": "2027-01-01",
    "series": "EQ",
    "limit": "10",
    "tight": true,
@@ -478,7 +473,7 @@
    ]
   },
   "SWIGGY": {
-   "at": "2026-12-31",
+   "at": "2027-01-01",
    "series": "EQ",
    "limit": "No Band",
    "tight": false,
@@ -486,7 +481,7 @@
    "watch": []
   },
   "WEWORK": {
-   "at": "2026-12-31",
+   "at": "2027-01-01",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -494,7 +489,7 @@
    "watch": []
   },
   "DATAPATTNS": {
-   "at": "2026-12-31",
+   "at": "2027-01-01",
    "series": "EQ",
    "limit": "No Band",
    "tight": false,
@@ -502,7 +497,7 @@
    "watch": []
   },
   "MKJEWELS": {
-   "at": "2026-12-31",
+   "at": "2027-01-01",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -510,7 +505,7 @@
    "watch": []
   },
   "OLAELEC": {
-   "at": "2026-12-31",
+   "at": "2027-01-01",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -518,7 +513,7 @@
    "watch": []
   },
   "MATANGI": {
-   "at": "2026-12-31",
+   "at": "2027-01-01",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -526,7 +521,7 @@
    "watch": []
   },
   "OLECTRA": {
-   "at": "2026-12-31",
+   "at": "2027-01-01",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -534,7 +529,7 @@
    "watch": []
   },
   "PGEL": {
-   "at": "2026-12-31",
+   "at": "2027-01-01",
    "series": "EQ",
    "limit": "No Band",
    "tight": false,
@@ -542,7 +537,7 @@
    "watch": []
   },
   "TANFACIND": {
-   "at": "2026-12-31",
+   "at": "2027-01-01",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -550,7 +545,7 @@
    "watch": []
   },
   "MANAKCOAT": {
-   "at": "2026-12-31",
+   "at": "2027-01-01",
    "series": "EQ",
    "limit": "10",
    "tight": true,
@@ -563,7 +558,7 @@
    ]
   },
   "SUDEEPPHRM": {
-   "at": "2026-12-31",
+   "at": "2027-01-01",
    "series": "EQ",
    "limit": "10",
    "tight": true,
@@ -576,7 +571,7 @@
    ]
   },
   "PREMEXPLN": {
-   "at": "2026-12-31",
+   "at": "2027-01-01",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -584,7 +579,7 @@
    "watch": []
   },
   "SPMLINFRA": {
-   "at": "2026-12-31",
+   "at": "2027-01-01",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -592,7 +587,7 @@
    "watch": []
   },
   "ASHOKA": {
-   "at": "2026-12-31",
+   "at": "2027-01-01",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -600,7 +595,7 @@
    "watch": []
   },
   "SAATVIKGL": {
-   "at": "2026-12-31",
+   "at": "2027-01-01",
    "series": "EQ",
    "limit": "10",
    "tight": true,
@@ -608,7 +603,7 @@
    "watch": []
   },
   "MILEGEARS": {
-   "at": "2026-12-31",
+   "at": "2027-01-01",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -616,7 +611,7 @@
    "watch": []
   },
   "YESBANK": {
-   "at": "2026-12-31",
+   "at": "2027-01-01",
    "series": "EQ",
    "limit": "No Band",
    "tight": false,
@@ -624,7 +619,7 @@
    "watch": []
   },
   "HGINFRA": {
-   "at": "2026-12-31",
+   "at": "2027-01-01",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -632,7 +627,7 @@
    "watch": []
   },
   "TEJASNET": {
-   "at": "2026-12-31",
+   "at": "2027-01-01",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -640,7 +635,7 @@
    "watch": []
   },
   "UJINPHARMA": {
-   "at": "2026-12-31",
+   "at": "2027-01-01",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -648,7 +643,7 @@
    "watch": []
   },
   "JSWENERGY": {
-   "at": "2026-12-31",
+   "at": "2027-01-01",
    "series": "EQ",
    "limit": "No Band",
    "tight": false,
@@ -656,7 +651,7 @@
    "watch": []
   },
   "SIMPLEXINF": {
-   "at": "2026-12-31",
+   "at": "2027-01-01",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -664,7 +659,7 @@
    "watch": []
   },
   "TRANSRAILL": {
-   "at": "2026-12-31",
+   "at": "2027-01-01",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -672,7 +667,7 @@
    "watch": []
   },
   "NCC": {
-   "at": "2026-12-31",
+   "at": "2027-01-01",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -680,7 +675,7 @@
    "watch": []
   },
   "NITCO": {
-   "at": "2026-12-31",
+   "at": "2027-01-01",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -688,7 +683,7 @@
    "watch": []
   },
   "NITINSPIN": {
-   "at": "2026-12-31",
+   "at": "2027-01-01",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -696,7 +691,7 @@
    "watch": []
   },
   "BAJEL": {
-   "at": "2026-12-31",
+   "at": "2027-01-01",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -704,7 +699,7 @@
    "watch": []
   },
   "ESDS": {
-   "at": "2026-12-31",
+   "at": "2027-01-01",
    "series": "EQ",
    "limit": "5",
    "tight": true,
@@ -712,7 +707,7 @@
    "watch": []
   },
   "KPIL": {
-   "at": "2026-12-31",
+   "at": "2027-01-01",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -720,7 +715,7 @@
    "watch": []
   },
   "TITAGARH": {
-   "at": "2026-12-31",
+   "at": "2027-01-01",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -728,7 +723,7 @@
    "watch": []
   },
   "KPIGREEN": {
-   "at": "2026-12-31",
+   "at": "2027-01-01",
    "series": "EQ",
    "limit": "20",
    "tight": false,
@@ -1256,6 +1251,11 @@
      "name": "Rail Vikas Nigam",
      "why": "It got a ₹614 crore railway workshop order, but that is under 2% of what the company is worth.",
      "why_hi": "इसे ₹614 करोड़ का रेलवे वर्कशॉप का ऑर्डर मिला है, पर यह कंपनी की कुल कीमत के 2% से कम है।"
+    },
+    {
+     "name": "PC Jeweller",
+     "why": "It is raising about ₹468 crore by selling new shares to large investors at ₹12.74 each. That brings money in, but it also splits the company into more shares.",
+     "why_hi": "यह बड़े निवेशकों को ₹12.74 प्रति शेयर पर नए शेयर बेचकर लगभग ₹468 करोड़ जुटा रही है। इससे पैसा आता है, पर कंपनी के शेयरों की गिनती भी बढ़ जाती है।"
     }
    ]
   },
@@ -4868,7 +4868,7 @@
    "checked_at": "2026-12-26T11:52",
    "checks": {
     "company_cr": 1167,
-    "traded_cr": 15.93,
+    "traded_cr": 17.45,
     "loans_cr": 74,
     "own_cr": 199,
     "loans_at": "2026-09-30",
@@ -4970,7 +4970,7 @@
    "checked_at": "2026-12-25T18:53",
    "checks": {
     "company_cr": 51930,
-    "traded_cr": 855.03,
+    "traded_cr": 792.03,
     "loans_cr": 0,
     "own_cr": 16970,
     "loans_at": "2026-09-30",
@@ -5023,13 +5023,13 @@
    },
    "checked_at": "2026-12-25T18:53",
    "checks": {
-    "company_cr": 1777,
+    "company_cr": 1753,
     "traded_cr": 11.29,
     "loans_cr": 1083,
     "own_cr": 1119,
     "loans_at": "2026-09-30",
     "lender": false,
-    "price_times": 7.8,
+    "price_times": 7.7,
     "price_why": null,
     "few": "ok",
     "debt": "ok",
@@ -5078,7 +5078,7 @@
    "checked_at": "2026-12-28T18:50",
    "checks": {
     "company_cr": 3633,
-    "traded_cr": 21.46,
+    "traded_cr": 22.44,
     "loans_cr": 957,
     "own_cr": 2168,
     "loans_at": "2026-09-30",
@@ -5125,7 +5125,7 @@
    "checked_at": "2026-12-25T15:53",
    "checks": {
     "company_cr": 29844,
-    "traded_cr": 1040.25,
+    "traded_cr": 1112.39,
     "loans_cr": null,
     "own_cr": null,
     "loans_at": null,
@@ -5179,7 +5179,7 @@
    "checked_at": "2026-12-25T15:53",
    "checks": {
     "company_cr": 14897,
-    "traded_cr": 168.85,
+    "traded_cr": 185.57,
     "loans_cr": 654,
     "own_cr": 1510,
     "loans_at": "2026-09-30",
@@ -5370,7 +5370,7 @@
    },
    "checks": {
     "company_cr": 9521,
-    "traded_cr": 419.37,
+    "traded_cr": 481.65,
     "loans_cr": null,
     "own_cr": null,
     "loans_at": null,
@@ -5384,7 +5384,7 @@
   }
  ],
  "funds": {
-  "through": "2026-12-31",
+  "through": "2027-01-01",
   "deals": [
    {
     "date": "2027-01-01",
@@ -6346,7 +6346,7 @@
   "quiet": []
  },
  "market": {
-  "checked": "2027-01-01T18:53",
+  "checked": "2027-01-01T20:55",
   "days": {
    "2027-01-01": {
     "open": true
