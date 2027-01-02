@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-02T11:50",
+ "checked": "2027-01-02T15:50",
  "prices": {
   "AEROFLEX": {
    "price": 508.15,
@@ -1256,6 +1256,16 @@
      "name": "PC Jeweller",
      "why": "It is raising about ₹468 crore by selling new shares to large investors at ₹12.74 each. That brings money in, but it also splits the company into more shares.",
      "why_hi": "यह बड़े निवेशकों को ₹12.74 प्रति शेयर पर नए शेयर बेचकर लगभग ₹468 करोड़ जुटा रही है। इससे पैसा आता है, पर कंपनी के शेयरों की गिनती भी बढ़ जाती है।"
+    },
+    {
+     "name": "Baazar Style Retail",
+     "why": "It is buying a bag maker for ₹400 crore, about 11% of what it is worth. But it did not say whether the bag maker earns a profit, and the share has fallen about 40% from its highest price in December.",
+     "why_hi": "यह ₹400 करोड़ में बैग बनाने वाली एक कंपनी खरीद रही है, जो इसकी कुल कीमत का लगभग 11% है। पर इसने नहीं बताया कि वह कंपनी मुनाफ़ा कमाती है या नहीं, और इसका शेयर दिसंबर की सबसे ऊँची कीमत से लगभग 40% गिर चुका है।"
+    },
+    {
+     "name": "ARSS Infrastructure",
+     "why": "Its joint venture was chosen for a ₹70.56 crore bridge job in Odisha, but the share shows no trading on its latest day, so it may be hard to buy or sell.",
+     "why_hi": "इसके साझे वाली कंपनी को ओडिशा में ₹70.56 करोड़ के पुल के काम के लिए चुना गया है, पर सबसे ताज़ा दिन इस शेयर में कोई खरीद-बिक्री नहीं दिखी, इसलिए इसे खरीदना या बेचना मुश्किल हो सकता है।"
     }
    ]
   },
@@ -6346,7 +6356,7 @@
   "quiet": []
  },
  "market": {
-  "checked": "2027-01-02T11:52",
+  "checked": "2027-01-02T15:53",
   "days": {
    "2027-01-02": {
     "open": false
