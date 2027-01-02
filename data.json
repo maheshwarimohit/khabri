@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-02T15:50",
+ "checked": "2027-01-02T18:50",
  "prices": {
   "AEROFLEX": {
    "price": 508.15,
@@ -1259,13 +1259,18 @@
     },
     {
      "name": "Baazar Style Retail",
-     "why": "It is buying a bag maker for ₹400 crore, about 11% of what it is worth. But it did not say whether the bag maker earns a profit, and the share has fallen about 40% from its highest price in December.",
-     "why_hi": "यह ₹400 करोड़ में बैग बनाने वाली एक कंपनी खरीद रही है, जो इसकी कुल कीमत का लगभग 11% है। पर इसने नहीं बताया कि वह कंपनी मुनाफ़ा कमाती है या नहीं, और इसका शेयर दिसंबर की सबसे ऊँची कीमत से लगभग 40% गिर चुका है।"
+     "why": "It is buying a bag maker for ₹400 crore, about 11% of what it is worth. Its own sales rose 49% in October to December. But it did not say whether the bag maker earns a profit, and the share has fallen about 40% from its highest price in December.",
+     "why_hi": "यह ₹400 करोड़ में बैग बनाने वाली एक कंपनी खरीद रही है, जो इसकी कुल कीमत का लगभग 11% है। अक्टूबर से दिसंबर में इसकी अपनी बिक्री 49% बढ़ी। पर इसने नहीं बताया कि वह कंपनी मुनाफ़ा कमाती है या नहीं, और इसका शेयर दिसंबर की सबसे ऊँची कीमत से लगभग 40% गिर चुका है।"
     },
     {
      "name": "ARSS Infrastructure",
      "why": "Its joint venture was chosen for a ₹70.56 crore bridge job in Odisha, but the share shows no trading on its latest day, so it may be hard to buy or sell.",
      "why_hi": "इसके साझे वाली कंपनी को ओडिशा में ₹70.56 करोड़ के पुल के काम के लिए चुना गया है, पर सबसे ताज़ा दिन इस शेयर में कोई खरीद-बिक्री नहीं दिखी, इसलिए इसे खरीदना या बेचना मुश्किल हो सकता है।"
+    },
+    {
+     "name": "V2 Retail",
+     "why": "Its sales rose 46% in October to December, mostly from new shops. This is a sales number, not profit.",
+     "why_hi": "अक्टूबर से दिसंबर में इसकी बिक्री 46% बढ़ी, ज़्यादातर नई दुकानों से। यह बिक्री का आँकड़ा है, मुनाफ़ा नहीं।"
     }
    ]
   },
@@ -6356,7 +6361,7 @@
   "quiet": []
  },
  "market": {
-  "checked": "2027-01-02T15:53",
+  "checked": "2027-01-02T18:53",
   "days": {
    "2027-01-02": {
     "open": false
