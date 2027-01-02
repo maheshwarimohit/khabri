@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-02T00:04",
+ "checked": "2027-01-02T08:50",
  "prices": {
   "AEROFLEX": {
    "price": 508.15,
@@ -6346,7 +6346,7 @@
   "quiet": []
  },
  "market": {
-  "checked": "2027-01-02T00:05",
+  "checked": "2027-01-02T08:52",
   "days": {
    "2027-01-02": {
     "open": false
