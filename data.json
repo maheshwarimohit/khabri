@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-02T18:50",
+ "checked": "2027-01-02T20:50",
  "prices": {
   "AEROFLEX": {
    "price": 508.15,
@@ -1229,8 +1229,8 @@
     },
     {
      "name": "LCC Projects",
-     "why": "It won two metro orders on 1 and 2 January, in Ahmedabad and Surat. Its share is about ₹618 crore, about 18% of what the company is worth. Left out because too few of its shares are traded in a day (under ₹1 crore), so they can be hard to sell.",
-     "why_hi": "इसे 1 और 2 जनवरी को अहमदाबाद और सूरत में मेट्रो के दो ऑर्डर मिले। इसका हिस्सा लगभग ₹618 करोड़ है, जो कंपनी की कुल कीमत का लगभग 18% है। इसे छोड़ा गया क्योंकि दिन में इसके बहुत कम शेयर (₹1 करोड़ से कम के) बिकते हैं, इसलिए बेचना मुश्किल हो सकता है।"
+     "why": "It won two metro orders on 1 and 2 January, in Ahmedabad and Surat (its share is about ₹618 crore), and was chosen for ₹242 crore of wind farm work by Adani Green. Together that is about 26% of what the company is worth. Left out because too few of its shares are traded on a usual day (under ₹1 crore), so they can be hard to sell.",
+     "why_hi": "इसे 1 और 2 जनवरी को अहमदाबाद और सूरत में मेट्रो के दो ऑर्डर मिले (इसका हिस्सा लगभग ₹618 करोड़), और Adani Green ने इसे ₹242 करोड़ के पवन ऊर्जा के काम के लिए चुना। कुल मिलाकर यह कंपनी की कुल कीमत का लगभग 26% है। इसे छोड़ा गया क्योंकि आम दिन में इसके बहुत कम शेयर (₹1 करोड़ से कम के) बिकते हैं, इसलिए बेचना मुश्किल हो सकता है।"
     },
     {
      "name": "Sai Silks (Kalamandir)",
@@ -6361,7 +6361,7 @@
   "quiet": []
  },
  "market": {
-  "checked": "2027-01-02T18:53",
+  "checked": "2027-01-02T20:53",
   "days": {
    "2027-01-02": {
     "open": false
